@@ -1742,8 +1742,8 @@
       "weather"
     ],
     "made": 12,
-    "graded": 10,
-    "correct": 8
+    "graded": 12,
+    "correct": 10
   },
   {
     "date": "2026-11-28",
@@ -1757,7 +1757,7 @@
     ],
     "made": 12,
     "graded": 10,
-    "correct": 8
+    "correct": 6
   },
   {
     "date": "2026-11-29",
