@@ -1,40 +1,40 @@
 {
-  "date": "2026-11-28",
-  "fetched_at": "2026-11-28T22:18:07.316531+00:00",
+  "date": "2026-11-29",
+  "fetched_at": "2026-11-29T12:56:04.024927+00:00",
   "observations": {
     "btc": {
-      "usd": 59279,
-      "usd_24h_change": -0.59
+      "usd": 58865,
+      "usd_24h_change": -0.57
     },
     "kp": {
       "max_kp": 4.67,
-      "latest_kp": 4.67,
+      "latest_kp": 2.0,
       "samples": 8
     },
     "quakes": {
       "max_mag": 6.7,
-      "count": 288,
+      "count": 323,
       "strongest_place": "62 km NNW of Yelizovo, Russia"
     },
     "wiki": {
-      "top": "Wikipedia:Featured_pictures",
-      "views": 511715,
-      "for_date": "2026-11-27"
+      "top": "Bronson_Reed",
+      "views": 705423,
+      "for_date": "2026-11-28"
     },
     "hn": {
-      "top_id": 50676723,
-      "top_title": "Audible removes download option for purchased audiobooks",
+      "top_id": 50686688,
+      "top_title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
       "top10": [
-        50676723,
-        50681616,
-        50679708,
-        50681509,
-        50676390,
-        50682432,
-        50680175,
-        50681474,
-        50637487,
-        50658063
+        50686688,
+        50686093,
+        50685643,
+        50684400,
+        50686078,
+        50652028,
+        50629853,
+        50683972,
+        50641990,
+        50682659
       ]
     },
     "weather": {
@@ -56,11 +56,11 @@
       "call": false,
       "confidence": 0.526,
       "basis": {
-        "today_usd": 59279,
-        "change_24h": -0.59
+        "today_usd": 58865,
+        "change_24h": -0.57
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "kp_storm",
@@ -73,8 +73,8 @@
       "basis": {
         "today_max_kp": 4.67
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.62,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures"
+        "today_top": "Bronson_Reed"
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50676723,
-        "top_title": "Audible removes download option for purchased audiobooks"
+        "top_id": 50686688,
+        "top_title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token"
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "forecast_hit",
@@ -132,8 +132,8 @@
         "for_date": "2026-11-30",
         "city": "New Delhi"
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-30"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-12-01"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.584,
+      "confidence": 0.542,
       "basis": {
-        "today_usd": 59279,
-        "change_24h": -0.59,
+        "today_usd": 58865,
+        "change_24h": -0.57,
         "model": {
-          "p_event": 0.4157,
-          "n_train": 122,
+          "p_event": 0.4578,
+          "n_train": 123,
           "fallback": null,
           "features": [
-            -0.59,
-            -1.7974289311510128,
-            -1.7730202654559268,
-            2.61767779494833
+            -0.57,
+            -3.158674014970797,
+            -3.2827826429850604,
+            2.089599896828862
           ],
           "weights": [
-            -0.1725,
-            0.1461,
-            0.0168,
-            -0.3202
+            -0.1728,
+            0.1513,
+            0.0231,
+            -0.3423
           ],
-          "bias": 0.0997
+          "bias": 0.0824
         }
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": true,
-      "confidence": 0.836,
+      "confidence": 0.578,
       "basis": {
         "today_max_kp": 4.67,
         "model": {
-          "p_event": 0.8358,
-          "n_train": 125,
+          "p_event": 0.5785,
+          "n_train": 126,
           "fallback": null,
           "features": [
             4.67,
-            3.0,
-            2.5242857142857145,
-            6.0
+            3.89,
+            2.858571428571428,
+            3.0
           ],
           "weights": [
-            0.8656,
-            -0.3089,
-            -0.1381,
-            0.3438
+            0.8788,
+            -0.3144,
+            -0.1446,
+            0.3672
           ],
-          "bias": -0.6047
+          "bias": -0.582
         }
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9921,
-          "n_train": 125,
+          "p_event": 0.9922,
+          "n_train": 126,
           "fallback": "laplace",
           "features": [
             6.7,
-            227.0,
-            5.928571428571429,
+            244.0,
+            6.114285714285714,
             1.0
           ]
         }
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.628,
+      "confidence": 0.648,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures",
+        "today_top": "Bronson_Reed",
         "model": {
-          "p_event": 0.6284,
-          "n_train": 115,
+          "p_event": 0.6484,
+          "n_train": 116,
           "fallback": null,
           "features": [
-            7.0,
-            13.145525062625621,
-            0.9757105080224974,
-            0.0
+            1.0,
+            13.46655431945453,
+            1.2790855683401803,
+            1.0
           ],
           "weights": [
-            -0.2383,
-            -0.4746,
-            0.396,
-            -0.2867
+            -0.3094,
+            -0.4471,
+            0.3684,
+            -0.3133
           ],
-          "bias": 0.4869
+          "bias": 0.4644
         }
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.937,
+      "confidence": 0.941,
       "basis": {
-        "top_id": 50676723,
-        "top_title": "Audible removes download option for purchased audiobooks",
+        "top_id": 50686688,
+        "top_title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
         "model": {
-          "p_event": 0.9369,
-          "n_train": 125,
+          "p_event": 0.9406,
+          "n_train": 126,
           "fallback": null,
           "features": [
             0.0,
             11.0,
-            5.0
+            6.0
           ],
           "weights": [
-            0.4194,
-            -0.2063,
-            0.0849
+            0.4171,
+            -0.2052,
+            0.0931
           ],
-          "bias": 2.7746
+          "bias": 2.783
         }
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-29"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-11-30"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,18 +295,18 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.809,
+      "confidence": 0.815,
       "basis": {
         "forecast_c": 22.8,
         "for_date": "2026-11-30",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8091,
+          "p_event": 0.8149,
           "n_train": 109,
           "fallback": null,
           "features": [
             0.3999999999999986,
-            0.2960647243216491,
+            0.3813556067051218,
             0.3999999999999986,
             0.3999999999999986
           ],
@@ -319,8 +319,8 @@
           "bias": 2.6944
         }
       },
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-30"
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-12-01"
     }
   ]
 }
