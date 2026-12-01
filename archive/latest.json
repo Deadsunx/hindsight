@@ -1,20 +1,20 @@
 {
-  "date": "2026-11-30",
-  "fetched_at": "2026-11-30T14:53:22.747984+00:00",
+  "date": "2026-12-01",
+  "fetched_at": "2026-12-01T06:18:25.742851+00:00",
   "observations": {
     "btc": {
-      "usd": 59159,
-      "usd_24h_change": -1.24
+      "usd": 60325,
+      "usd_24h_change": 0.64
     },
     "kp": {
-      "max_kp": 3.0,
-      "latest_kp": 1.33,
+      "max_kp": 1.67,
+      "latest_kp": 0.33,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 7.4,
-      "count": 266,
-      "strongest_place": "295 km ESE of Attu Station, Alaska"
+      "max_mag": 6.8,
+      "count": 285,
+      "strongest_place": "4 km ESE of Nueva Palestina, Mexico"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,28 +22,28 @@
       "for_date": "2026-11-29"
     },
     "hn": {
-      "top_id": 50699217,
-      "top_title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+      "top_id": 50707834,
+      "top_title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
       "top10": [
-        50699217,
-        50698834,
-        50699057,
-        50698797,
-        50698903,
-        50697631,
-        50698780,
-        50681949,
-        50695539,
-        50699325
+        50707834,
+        50707866,
+        50710269,
+        50707904,
+        50709211,
+        50705136,
+        50706614,
+        50686422,
+        50708657,
+        50707490
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 23.2,
-      "actual_prev_date": "2026-11-29",
-      "today": 23.4,
-      "forecast_next": 22.9,
-      "forecast_next_date": "2026-12-01"
+      "actual_prev": 23.4,
+      "actual_prev_date": "2026-11-30",
+      "today": 22.7,
+      "forecast_next": 22.0,
+      "forecast_next_date": "2026-12-02"
     }
   },
   "predictions": [
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.532,
+      "call": true,
+      "confidence": 0.526,
       "basis": {
-        "today_usd": 59159,
-        "change_24h": -1.24
+        "today_usd": 60325,
+        "change_24h": 0.64
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.0
+        "today_max_kp": 1.67
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.62,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50699217,
-        "top_title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)"
+        "top_id": 50707834,
+        "top_title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.9,
-        "for_date": "2026-12-01",
+        "forecast_c": 22.0,
+        "for_date": "2026-12-02",
         "city": "New Delhi"
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-02"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-03"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.518,
+      "confidence": 0.504,
       "basis": {
-        "today_usd": 59159,
-        "change_24h": -1.24,
+        "today_usd": 60325,
+        "change_24h": 0.64,
         "model": {
-          "p_event": 0.5179,
-          "n_train": 124,
+          "p_event": 0.5041,
+          "n_train": 125,
           "fallback": null,
           "features": [
-            -1.24,
-            -1.1033283739280142,
-            -6.0863905513311,
-            1.9427546330531937
+            0.64,
+            1.7645371885490535,
+            -0.06129684238428412,
+            2.0396370051917185
           ],
           "weights": [
-            -0.1791,
-            0.1515,
-            0.0096,
-            -0.3008
+            -0.1877,
+            0.168,
+            -0.0148,
+            -0.2901
           ],
-          "bias": 0.098
+          "bias": 0.1135
         }
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.772,
+      "confidence": 0.795,
       "basis": {
-        "today_max_kp": 3.0,
+        "today_max_kp": 1.67,
         "model": {
-          "p_event": 0.2278,
-          "n_train": 127,
+          "p_event": 0.2047,
+          "n_train": 128,
           "fallback": null,
           "features": [
-            3.0,
-            3.78,
+            1.67,
+            2.78,
             2.9057142857142857,
-            2.0
+            3.33
           ],
           "weights": [
-            0.873,
-            -0.3376,
-            -0.1227,
-            0.373
+            0.8769,
+            -0.3583,
+            -0.1134,
+            0.3839
           ],
-          "bias": -0.5969
+          "bias": -0.612
         }
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9922,
-          "n_train": 127,
+          "p_event": 0.9923,
+          "n_train": 128,
           "fallback": "laplace",
           "features": [
-            7.4,
-            246.0,
-            6.057142857142857,
+            6.8,
+            253.42857142857142,
+            6.114285714285714,
             1.0
           ]
         }
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "wiki_hold_ml",
@@ -236,13 +236,13 @@
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6398,
+          "p_event": 0.64,
           "n_train": 117,
           "fallback": null,
           "features": [
             1.0,
             13.160379519198901,
-            0.9444749835426588,
+            0.9461025564157092,
             1.0
           ],
           "weights": [
@@ -254,8 +254,8 @@
           "bias": 0.4419
         }
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.922,
+      "confidence": 0.928,
       "basis": {
-        "top_id": 50699217,
-        "top_title": "I built an LLM where Gemini 4 wrote the initial weights as code (97% of bytes)",
+        "top_id": 50707834,
+        "top_title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
         "model": {
-          "p_event": 0.9224,
-          "n_train": 127,
+          "p_event": 0.9275,
+          "n_train": 128,
           "fallback": null,
           "features": [
             0.0,
             11.0,
-            0.0
+            1.0
           ],
           "weights": [
-            0.4147,
-            -0.204,
-            0.1045
+            0.4135,
+            -0.2036,
+            0.0924
           ],
-          "bias": 2.7918
+          "bias": 2.7984
         }
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-01"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-02"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,32 +295,32 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.84,
+      "confidence": 0.846,
       "basis": {
-        "forecast_c": 22.9,
-        "for_date": "2026-12-01",
+        "forecast_c": 22.0,
+        "for_date": "2026-12-02",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8405,
-          "n_train": 110,
+          "p_event": 0.8461,
+          "n_train": 111,
           "fallback": null,
           "features": [
-            0.5,
-            0.561743318211757,
-            0.5,
-            0.5
+            0.6999999999999993,
+            0.5559998223643023,
+            0.5499999999999989,
+            0.5999999999999979
           ],
           "weights": [
-            -0.6743,
-            0.2872,
-            -0.3507,
-            0.8256
+            -0.6857,
+            0.2645,
+            -0.3402,
+            0.8056
           ],
-          "bias": 2.6929
+          "bias": 2.6954
         }
       },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-02"
+      "made_on": "2026-12-01",
+      "resolve_on": "2026-12-03"
     }
   ]
 }
