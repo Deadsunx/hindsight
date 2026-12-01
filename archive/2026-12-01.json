@@ -1,49 +1,49 @@
 {
   "date": "2026-12-01",
-  "fetched_at": "2026-12-01T06:18:25.742851+00:00",
+  "fetched_at": "2026-12-01T22:12:58.489252+00:00",
   "observations": {
     "btc": {
-      "usd": 60325,
-      "usd_24h_change": 0.64
+      "usd": 60220,
+      "usd_24h_change": 2.0
     },
     "kp": {
       "max_kp": 1.67,
-      "latest_kp": 0.33,
+      "latest_kp": 1.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 6.8,
-      "count": 285,
-      "strongest_place": "4 km ESE of Nueva Palestina, Mexico"
+      "max_mag": 5,
+      "count": 247,
+      "strongest_place": "south of the Fiji Islands"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 519373,
-      "for_date": "2026-11-29"
+      "views": 520342,
+      "for_date": "2026-11-30"
     },
     "hn": {
-      "top_id": 50707834,
-      "top_title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+      "top_id": 50718402,
+      "top_title": "Amazon Ergo: A fast, cost-effective open-weights model",
       "top10": [
-        50707834,
-        50707866,
-        50710269,
-        50707904,
-        50709211,
-        50705136,
-        50706614,
-        50686422,
-        50708657,
-        50707490
+        50718402,
+        50698717,
+        50717444,
+        50719485,
+        50717029,
+        50717614,
+        50716305,
+        50687515,
+        50715275,
+        50720969
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 23.4,
-      "actual_prev_date": "2026-11-30",
-      "today": 22.7,
-      "forecast_next": 22.0,
-      "forecast_next_date": "2026-12-02"
+      "actual_prev": 22.8,
+      "actual_prev_date": "2026-12-01",
+      "today": 22.3,
+      "forecast_next": 22.2,
+      "forecast_next_date": "2026-12-03"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.526,
+      "confidence": 0.54,
       "basis": {
-        "today_usd": 60325,
-        "change_24h": 0.64
+        "today_usd": 60220,
+        "change_24h": 2.0
       },
       "made_on": "2026-12-01",
       "resolve_on": "2026-12-02"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50707834,
-        "top_title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
+        "top_id": 50718402,
+        "top_title": "Amazon Ergo: A fast, cost-effective open-weights model"
       },
       "made_on": "2026-12-01",
       "resolve_on": "2026-12-02"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.0,
-        "for_date": "2026-12-02",
+        "forecast_c": 22.2,
+        "for_date": "2026-12-03",
         "city": "New Delhi"
       },
       "made_on": "2026-12-01",
@@ -141,20 +141,20 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.504,
+      "call": false,
+      "confidence": 0.525,
       "basis": {
-        "today_usd": 60325,
-        "change_24h": 0.64,
+        "today_usd": 60220,
+        "change_24h": 2.0,
         "model": {
-          "p_event": 0.5041,
+          "p_event": 0.4754,
           "n_train": 125,
           "fallback": null,
           "features": [
-            0.64,
-            1.7645371885490535,
-            -0.06129684238428412,
-            2.0396370051917185
+            2.0,
+            1.5874086944786425,
+            -0.2352473410423772,
+            2.0205017517069073
           ],
           "weights": [
             -0.1877,
@@ -215,9 +215,9 @@
           "n_train": 128,
           "fallback": "laplace",
           "features": [
-            6.8,
-            253.42857142857142,
-            6.114285714285714,
+            5.0,
+            248.0,
+            5.857142857142857,
             1.0
           ]
         }
@@ -232,26 +232,26 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.64,
+      "confidence": 0.758,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.64,
-          "n_train": 117,
+          "p_event": 0.7576,
+          "n_train": 118,
           "fallback": null,
           "features": [
-            1.0,
-            13.160379519198901,
-            0.9461025564157092,
-            1.0
+            2.0,
+            13.162243488491615,
+            0.9476287518279946,
+            0.0
           ],
           "weights": [
-            -0.2923,
-            -0.3854,
-            0.3155,
-            -0.3336
+            -0.3032,
+            -0.4251,
+            0.3419,
+            -0.3237
           ],
-          "bias": 0.4419
+          "bias": 0.4562
         }
       },
       "made_on": "2026-12-01",
@@ -266,8 +266,8 @@
       "call": true,
       "confidence": 0.928,
       "basis": {
-        "top_id": 50707834,
-        "top_title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "top_id": 50718402,
+        "top_title": "Amazon Ergo: A fast, cost-effective open-weights model",
         "model": {
           "p_event": 0.9275,
           "n_train": 128,
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.846,
+      "confidence": 0.89,
       "basis": {
-        "forecast_c": 22.0,
-        "for_date": "2026-12-02",
+        "forecast_c": 22.2,
+        "for_date": "2026-12-03",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8461,
-          "n_train": 111,
+          "p_event": 0.8901,
+          "n_train": 112,
           "fallback": null,
           "features": [
-            0.6999999999999993,
-            0.5559998223643023,
-            0.5499999999999989,
-            0.5999999999999979
+            0.10000000000000142,
+            0.6471208790471569,
+            0.5,
+            0.5
           ],
           "weights": [
-            -0.6857,
-            0.2645,
-            -0.3402,
-            0.8056
+            -0.6944,
+            0.2562,
+            -0.3296,
+            0.7901
           ],
-          "bias": 2.6954
+          "bias": 2.7018
         }
       },
       "made_on": "2026-12-01",

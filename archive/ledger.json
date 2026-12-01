@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-01T06:18:30.083220+00:00",
+  "updated": "2026-12-01T22:12:59.973870+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -72,25 +72,25 @@
     },
     "wiki_hold": {
       "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
-      "shared_days": 92,
+      "shared_days": 93,
       "rule_correct": 51,
-      "model_correct": 52,
-      "rule_accuracy": 0.5543,
-      "model_accuracy": 0.5652,
-      "rule_brier": 0.2565,
-      "model_brier": 0.265,
-      "rule_log_loss": 0.7079,
-      "model_log_loss": 0.7353,
+      "model_correct": 53,
+      "rule_accuracy": 0.5484,
+      "model_accuracy": 0.5699,
+      "rule_brier": 0.2579,
+      "model_brier": 0.2636,
+      "rule_log_loss": 0.7107,
+      "model_log_loss": 0.7322,
       "coin_flip": {
-        "n": 92,
+        "n": 93,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 209,
-        "rate": 0.5933,
-        "majority_accuracy": 0.5933
+        "n": 211,
+        "rate": 0.5972,
+        "majority_accuracy": 0.5972
       }
     },
     "hn_fade": {
@@ -118,49 +118,49 @@
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "shared_days": 85,
-      "rule_correct": 76,
-      "model_correct": 76,
-      "rule_accuracy": 0.8941,
-      "model_accuracy": 0.8941,
-      "rule_brier": 0.1035,
-      "model_brier": 0.0907,
-      "rule_log_loss": 0.3699,
-      "model_log_loss": 0.3279,
+      "shared_days": 86,
+      "rule_correct": 77,
+      "model_correct": 77,
+      "rule_accuracy": 0.8953,
+      "model_accuracy": 0.8953,
+      "rule_brier": 0.1028,
+      "model_brier": 0.0897,
+      "rule_log_loss": 0.3682,
+      "model_log_loss": 0.3254,
       "coin_flip": {
-        "n": 85,
+        "n": 86,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 196,
-        "rate": 0.9031,
-        "majority_accuracy": 0.9031
+        "n": 198,
+        "rate": 0.904,
+        "majority_accuracy": 0.904
       }
     }
   },
   "totals": {
-    "graded": 1324,
-    "correct": 1012,
-    "accuracy": 0.7644,
+    "graded": 1328,
+    "correct": 1015,
+    "accuracy": 0.7643,
     "brier": 0.1463,
     "log_loss": 0.4456,
-    "open": 14,
-    "void": 49,
+    "open": 12,
+    "void": 47,
     "days": 129
   },
   "baselines": {
     "coin_flip": {
-      "n": 1324,
+      "n": 1328,
       "accuracy": 0.5,
       "brier": 0.25,
       "log_loss": 0.6931
     },
     "base_rate": {
-      "n": 1324,
-      "rate": 0.7168,
-      "majority_accuracy": 0.7168
+      "n": 1328,
+      "rate": 0.7176,
+      "majority_accuracy": 0.7176
     }
   },
   "by_predictor": {
@@ -208,13 +208,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "graded": 117,
+      "graded": 118,
       "correct": 66,
-      "accuracy": 0.5641,
-      "brier": 0.2511,
-      "log_loss": 0.6962,
-      "base_rate": 0.6068,
-      "majority_accuracy": 0.6068
+      "accuracy": 0.5593,
+      "brier": 0.2522,
+      "log_loss": 0.6985,
+      "base_rate": 0.6102,
+      "majority_accuracy": 0.6102
     },
     "hn_fade": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
@@ -234,13 +234,13 @@
       "rule": "trust the forecaster",
       "family": "forecast_hit",
       "variant": "rule",
-      "graded": 111,
-      "correct": 101,
-      "accuracy": 0.9099,
-      "brier": 0.0941,
-      "log_loss": 0.348,
-      "base_rate": 0.9099,
-      "majority_accuracy": 0.9099
+      "graded": 112,
+      "correct": 102,
+      "accuracy": 0.9107,
+      "brier": 0.0936,
+      "log_loss": 0.3469,
+      "base_rate": 0.9107,
+      "majority_accuracy": 0.9107
     },
     "btc_up_ml": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -286,13 +286,13 @@
       "rule": "logistic regression",
       "family": "wiki_hold",
       "variant": "model",
-      "graded": 92,
-      "correct": 52,
-      "accuracy": 0.5652,
-      "brier": 0.265,
-      "log_loss": 0.7353,
-      "base_rate": 0.5761,
-      "majority_accuracy": 0.5761
+      "graded": 93,
+      "correct": 53,
+      "accuracy": 0.5699,
+      "brier": 0.2636,
+      "log_loss": 0.7322,
+      "base_rate": 0.5806,
+      "majority_accuracy": 0.5806
     },
     "hn_fade_ml": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
@@ -312,13 +312,13 @@
       "rule": "logistic regression",
       "family": "forecast_hit",
       "variant": "model",
-      "graded": 85,
-      "correct": 76,
-      "accuracy": 0.8941,
-      "brier": 0.0907,
-      "log_loss": 0.3279,
-      "base_rate": 0.8941,
-      "majority_accuracy": 0.8941
+      "graded": 86,
+      "correct": 77,
+      "accuracy": 0.8953,
+      "brier": 0.0897,
+      "log_loss": 0.3254,
+      "base_rate": 0.8953,
+      "majority_accuracy": 0.8953
     }
   },
   "calibration": [
@@ -330,9 +330,9 @@
     },
     {
       "label": "60\u201370%",
-      "n": 132,
-      "claimed": 0.6407,
-      "actual": 0.5379
+      "n": 134,
+      "claimed": 0.6405,
+      "actual": 0.5373
     },
     {
       "label": "70\u201380%",
@@ -342,9 +342,9 @@
     },
     {
       "label": "80\u201390%",
-      "n": 299,
+      "n": 301,
       "claimed": 0.8443,
-      "actual": 0.8863
+      "actual": 0.887
     },
     {
       "label": "90\u2013100%",
@@ -355,66 +355,16 @@
   ],
   "open_bets": [
     {
-      "id": "forecast_hit",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "trust the forecaster",
-      "family": "forecast_hit",
-      "variant": "rule",
-      "call": true,
-      "confidence": 0.8,
-      "basis": {
-        "forecast_c": 22.9,
-        "for_date": "2026-12-01",
-        "city": "New Delhi"
-      },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-02"
-    },
-    {
-      "id": "forecast_hit_ml",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "logistic regression",
-      "family": "forecast_hit",
-      "variant": "model",
-      "call": true,
-      "confidence": 0.84,
-      "basis": {
-        "forecast_c": 22.9,
-        "for_date": "2026-12-01",
-        "city": "New Delhi",
-        "model": {
-          "p_event": 0.8405,
-          "n_train": 110,
-          "fallback": null,
-          "features": [
-            0.5,
-            0.561743318211757,
-            0.5,
-            0.5
-          ],
-          "weights": [
-            -0.6743,
-            0.2872,
-            -0.3507,
-            0.8256
-          ],
-          "bias": 2.6929
-        }
-      },
-      "made_on": "2026-11-30",
-      "resolve_on": "2026-12-02"
-    },
-    {
       "id": "btc_up",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.526,
+      "confidence": 0.54,
       "basis": {
-        "today_usd": 60325,
-        "change_24h": 0.64
+        "today_usd": 60220,
+        "change_24h": 2.0
       },
       "made_on": "2026-12-01",
       "resolve_on": "2026-12-02"
@@ -470,8 +420,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50707834,
-        "top_title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography"
+        "top_id": 50718402,
+        "top_title": "Amazon Ergo: A fast, cost-effective open-weights model"
       },
       "made_on": "2026-12-01",
       "resolve_on": "2026-12-02"
@@ -485,8 +435,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.0,
-        "for_date": "2026-12-02",
+        "forecast_c": 22.2,
+        "for_date": "2026-12-03",
         "city": "New Delhi"
       },
       "made_on": "2026-12-01",
@@ -498,20 +448,20 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.504,
+      "call": false,
+      "confidence": 0.525,
       "basis": {
-        "today_usd": 60325,
-        "change_24h": 0.64,
+        "today_usd": 60220,
+        "change_24h": 2.0,
         "model": {
-          "p_event": 0.5041,
+          "p_event": 0.4754,
           "n_train": 125,
           "fallback": null,
           "features": [
-            0.64,
-            1.7645371885490535,
-            -0.06129684238428412,
-            2.0396370051917185
+            2.0,
+            1.5874086944786425,
+            -0.2352473410423772,
+            2.0205017517069073
           ],
           "weights": [
             -0.1877,
@@ -572,9 +522,9 @@
           "n_train": 128,
           "fallback": "laplace",
           "features": [
-            6.8,
-            253.42857142857142,
-            6.114285714285714,
+            5.0,
+            248.0,
+            5.857142857142857,
             1.0
           ]
         }
@@ -589,26 +539,26 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.64,
+      "confidence": 0.758,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.64,
-          "n_train": 117,
+          "p_event": 0.7576,
+          "n_train": 118,
           "fallback": null,
           "features": [
-            1.0,
-            13.160379519198901,
-            0.9461025564157092,
-            1.0
+            2.0,
+            13.162243488491615,
+            0.9476287518279946,
+            0.0
           ],
           "weights": [
-            -0.2923,
-            -0.3854,
-            0.3155,
-            -0.3336
+            -0.3032,
+            -0.4251,
+            0.3419,
+            -0.3237
           ],
-          "bias": 0.4419
+          "bias": 0.4562
         }
       },
       "made_on": "2026-12-01",
@@ -623,8 +573,8 @@
       "call": true,
       "confidence": 0.928,
       "basis": {
-        "top_id": 50707834,
-        "top_title": "Initial Assessment of Anthropic's Findings on Lattice Cryptography",
+        "top_id": 50718402,
+        "top_title": "Amazon Ergo: A fast, cost-effective open-weights model",
         "model": {
           "p_event": 0.9275,
           "n_train": 128,
@@ -652,28 +602,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.846,
+      "confidence": 0.89,
       "basis": {
-        "forecast_c": 22.0,
-        "for_date": "2026-12-02",
+        "forecast_c": 22.2,
+        "for_date": "2026-12-03",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8461,
-          "n_train": 111,
+          "p_event": 0.8901,
+          "n_train": 112,
           "fallback": null,
           "features": [
-            0.6999999999999993,
-            0.5559998223643023,
-            0.5499999999999989,
-            0.5999999999999979
+            0.10000000000000142,
+            0.6471208790471569,
+            0.5,
+            0.5
           ],
           "weights": [
-            -0.6857,
-            0.2645,
-            -0.3402,
-            0.8056
+            -0.6944,
+            0.2562,
+            -0.3296,
+            0.7901
           ],
-          "bias": 2.6954
+          "bias": 2.7018
         }
       },
       "made_on": "2026-12-01",
@@ -17569,19 +17519,6 @@
       "correct": true
     },
     {
-      "id": "forecast_hit",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "trust the forecaster",
-      "family": "forecast_hit",
-      "variant": "rule",
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-30",
-      "call": true,
-      "confidence": 0.8,
-      "actual": true,
-      "correct": true
-    },
-    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -17643,19 +17580,6 @@
       "resolve_on": "2026-11-29",
       "call": true,
       "confidence": 0.937,
-      "actual": true,
-      "correct": true
-    },
-    {
-      "id": "forecast_hit_ml",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "logistic regression",
-      "family": "forecast_hit",
-      "variant": "model",
-      "made_on": "2026-11-28",
-      "resolve_on": "2026-11-30",
-      "call": true,
-      "confidence": 0.809,
       "actual": true,
       "correct": true
     },
@@ -17725,6 +17649,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-12-01",
+      "call": true,
+      "confidence": 0.8,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -17790,6 +17727,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-11-29",
+      "resolve_on": "2026-12-01",
+      "call": true,
+      "confidence": 0.855,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "momentum",
@@ -17829,6 +17779,19 @@
       "correct": true
     },
     {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "made_on": "2026-11-30",
+      "resolve_on": "2026-12-01",
+      "call": false,
+      "confidence": 0.62,
+      "actual": true,
+      "correct": false
+    },
+    {
       "id": "hn_fade",
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
       "rule": "decay",
@@ -17838,6 +17801,19 @@
       "resolve_on": "2026-12-01",
       "call": true,
       "confidence": 0.88,
+      "actual": true,
+      "correct": true
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-11-30",
+      "resolve_on": "2026-12-02",
+      "call": true,
+      "confidence": 0.8,
       "actual": true,
       "correct": true
     },
@@ -17881,6 +17857,19 @@
       "correct": true
     },
     {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "made_on": "2026-11-30",
+      "resolve_on": "2026-12-01",
+      "call": true,
+      "confidence": 0.64,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "hn_fade_ml",
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
       "rule": "logistic regression",
@@ -17890,6 +17879,19 @@
       "resolve_on": "2026-12-01",
       "call": true,
       "confidence": 0.922,
+      "actual": true,
+      "correct": true
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-11-30",
+      "resolve_on": "2026-12-02",
+      "call": true,
+      "confidence": 0.84,
       "actual": true,
       "correct": true
     }
