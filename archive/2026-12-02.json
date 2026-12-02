@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-02",
+  "fetched_at": "2026-12-02T13:24:07.321632+00:00",
+  "observations": {
+    "btc": {
+      "usd": 59896,
+      "usd_24h_change": -1.58
+    },
+    "kp": {
+      "max_kp": 2.0,
+      "latest_kp": 1.0,
+      "samples": 8
+    },
+    "quakes": {
+      "max_mag": 5.3,
+      "count": 222,
+      "strongest_place": "71 km N of Isangel, Vanuatu"
+    },
+    "wiki": {
+      "top": "Michael_Caine",
+      "views": 2148566,
+      "for_date": "2026-12-01"
+    },
+    "hn": {
+      "top_id": 50726701,
+      "top_title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+      "top10": [
+        50726701,
+        50727922,
+        50718402,
+        50724771,
+        50698717,
+        50724381,
+        50724017,
+        50727375,
+        50727977,
+        50720734
+      ]
+    },
+    "weather": {
+      "city": "New Delhi",
+      "actual_prev": 22.8,
+      "actual_prev_date": "2026-12-01",
+      "today": 22.7,
+      "forecast_next": 22.2,
+      "forecast_next_date": "2026-12-03"
+    }
+  },
+  "predictions": [
+    {
+      "id": "btc_up",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "momentum",
+      "family": "btc_up",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.536,
+      "basis": {
+        "today_usd": 59896,
+        "change_24h": -1.58
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "kp_storm",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "persistence",
+      "family": "kp_storm",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.78,
+      "basis": {
+        "today_max_kp": 2.0
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "quake_m5",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "base rate",
+      "family": "quake_m5",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.62,
+      "basis": {
+        "today_top": "Michael_Caine"
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "hn_fade",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "decay",
+      "family": "hn_fade",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.88,
+      "basis": {
+        "top_id": 50726701,
+        "top_title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies"
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.8,
+      "basis": {
+        "forecast_c": 22.2,
+        "for_date": "2026-12-03",
+        "city": "New Delhi"
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-04"
+    },
+    {
+      "id": "btc_up_ml",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "logistic regression",
+      "family": "btc_up",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.593,
+      "basis": {
+        "today_usd": 59896,
+        "change_24h": -1.58,
+        "model": {
+          "p_event": 0.593,
+          "n_train": 126,
+          "fallback": null,
+          "features": [
+            -1.58,
+            0.9522846404071972,
+            -0.7752965343582274,
+            1.5700476067083753
+          ],
+          "weights": [
+            -0.2031,
+            0.1628,
+            -0.0024,
+            -0.297
+          ],
+          "bias": 0.0963
+        }
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "kp_storm_ml",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "logistic regression",
+      "family": "kp_storm",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.789,
+      "basis": {
+        "today_max_kp": 2.0,
+        "model": {
+          "p_event": 0.2106,
+          "n_train": 129,
+          "fallback": null,
+          "features": [
+            2.0,
+            2.223333333333333,
+            2.762857142857143,
+            2.0
+          ],
+          "weights": [
+            0.8927,
+            -0.3629,
+            -0.1132,
+            0.3778
+          ],
+          "bias": -0.6268
+        }
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "quake_m5_ml",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "logistic regression",
+      "family": "quake_m5",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0,
+        "model": {
+          "p_event": 0.9924,
+          "n_train": 129,
+          "fallback": "laplace",
+          "features": [
+            5.3,
+            251.42857142857142,
+            5.771428571428571,
+            1.0
+          ]
+        }
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.599,
+      "basis": {
+        "today_top": "Michael_Caine",
+        "model": {
+          "p_event": 0.5986,
+          "n_train": 119,
+          "fallback": null,
+          "features": [
+            1.0,
+            14.580311666258318,
+            2.7521699469236096,
+            1.0
+          ],
+          "weights": [
+            -0.2409,
+            -0.3355,
+            0.2673,
+            -0.2659
+          ],
+          "bias": 0.432
+        }
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "hn_fade_ml",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "logistic regression",
+      "family": "hn_fade",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "top_id": 50726701,
+        "top_title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+        "model": {
+          "p_event": 0.9963,
+          "n_train": 129,
+          "fallback": null,
+          "features": [
+            0.2,
+            3.0,
+            2.0
+          ],
+          "weights": [
+            0.4281,
+            -0.2067,
+            0.1797
+          ],
+          "bias": 2.6961
+        }
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-03"
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.888,
+      "basis": {
+        "forecast_c": 22.2,
+        "for_date": "2026-12-03",
+        "city": "New Delhi",
+        "model": {
+          "p_event": 0.8882,
+          "n_train": 112,
+          "fallback": null,
+          "features": [
+            0.5,
+            0.6999118110232717,
+            0.23333333333333192,
+            0.5
+          ],
+          "weights": [
+            -0.6944,
+            0.2562,
+            -0.3296,
+            0.7901
+          ],
+          "bias": 2.7018
+        }
+      },
+      "made_on": "2026-12-02",
+      "resolve_on": "2026-12-04"
+    }
+  ]
+}
