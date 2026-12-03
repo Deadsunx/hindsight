@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-02",
-  "fetched_at": "2026-12-02T13:24:07.321632+00:00",
+  "date": "2026-12-03",
+  "fetched_at": "2026-12-03T03:25:45.232820+00:00",
   "observations": {
     "btc": {
-      "usd": 59896,
-      "usd_24h_change": -1.58
+      "usd": 59366,
+      "usd_24h_change": -0.58
     },
     "kp": {
       "max_kp": 2.0,
@@ -12,38 +12,38 @@
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.3,
-      "count": 222,
-      "strongest_place": "71 km N of Isangel, Vanuatu"
+      "max_mag": 5.6,
+      "count": 257,
+      "strongest_place": "southeast of Easter Island"
     },
     "wiki": {
-      "top": "Michael_Caine",
-      "views": 2148566,
-      "for_date": "2026-12-01"
+      "top": "Warren_Buffett",
+      "views": 1903088,
+      "for_date": "2026-12-02"
     },
     "hn": {
-      "top_id": 50726701,
-      "top_title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+      "top_id": 50730738,
+      "top_title": "NSA advises immediate transition to post-quantum cryptography",
       "top10": [
-        50726701,
-        50727922,
-        50718402,
-        50724771,
-        50698717,
-        50724381,
-        50724017,
-        50727375,
-        50727977,
-        50720734
+        50730738,
+        50736464,
+        50734452,
+        50732864,
+        50705804,
+        50730556,
+        50719276,
+        50736864,
+        50733552,
+        50733624
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 22.8,
-      "actual_prev_date": "2026-12-01",
-      "today": 22.7,
-      "forecast_next": 22.2,
-      "forecast_next_date": "2026-12-03"
+      "actual_prev": 22.7,
+      "actual_prev_date": "2026-12-02",
+      "today": 22.3,
+      "forecast_next": 22.1,
+      "forecast_next_date": "2026-12-04"
     }
   },
   "predictions": [
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.536,
+      "confidence": 0.526,
       "basis": {
-        "today_usd": 59896,
-        "change_24h": -1.58
+        "today_usd": 59366,
+        "change_24h": -0.58
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "kp_storm",
@@ -73,8 +73,8 @@
       "basis": {
         "today_max_kp": 2.0
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "wiki_hold",
@@ -99,10 +99,10 @@
       "call": false,
       "confidence": 0.62,
       "basis": {
-        "today_top": "Michael_Caine"
+        "today_top": "Warren_Buffett"
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50726701,
-        "top_title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies"
+        "top_id": 50730738,
+        "top_title": "NSA advises immediate transition to post-quantum cryptography"
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.2,
-        "for_date": "2026-12-03",
+        "forecast_c": 22.1,
+        "for_date": "2026-12-04",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.593,
+      "confidence": 0.625,
       "basis": {
-        "today_usd": 59896,
-        "change_24h": -1.58,
+        "today_usd": 59366,
+        "change_24h": -0.58,
         "model": {
-          "p_event": 0.593,
-          "n_train": 126,
+          "p_event": 0.6245,
+          "n_train": 127,
           "fallback": null,
           "features": [
-            -1.58,
-            0.9522846404071972,
-            -0.7752965343582274,
-            1.5700476067083753
+            -0.58,
+            0.3499044946669194,
+            -2.3344575141893587,
+            0.9377903188498548
           ],
           "weights": [
-            -0.2031,
-            0.1628,
-            -0.0024,
-            -0.297
+            -0.1783,
+            0.1367,
+            0.0053,
+            -0.2897
           ],
-          "bias": 0.0963
+          "bias": 0.0794
         }
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.789,
+      "confidence": 0.727,
       "basis": {
         "today_max_kp": 2.0,
         "model": {
-          "p_event": 0.2106,
-          "n_train": 129,
+          "p_event": 0.2735,
+          "n_train": 130,
           "fallback": null,
           "features": [
             2.0,
-            2.223333333333333,
+            1.89,
             2.762857142857143,
-            2.0
+            2.67
           ],
           "weights": [
-            0.8927,
-            -0.3629,
-            -0.1132,
-            0.3778
+            0.895,
+            -0.3586,
+            -0.1139,
+            0.3832
           ],
-          "bias": -0.6268
+          "bias": -0.6414
         }
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9924,
-          "n_train": 129,
+          "n_train": 130,
           "fallback": "laplace",
           "features": [
-            5.3,
-            251.42857142857142,
-            5.771428571428571,
+            5.6,
+            254.85714285714286,
+            5.785714285714286,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.599,
+      "confidence": 0.512,
       "basis": {
-        "today_top": "Michael_Caine",
+        "today_top": "Warren_Buffett",
         "model": {
-          "p_event": 0.5986,
-          "n_train": 119,
+          "p_event": 0.5119,
+          "n_train": 120,
           "fallback": null,
           "features": [
             1.0,
-            14.580311666258318,
-            2.7521699469236096,
+            14.458988913445326,
+            1.9474324273949455,
             1.0
           ],
           "weights": [
-            -0.2409,
-            -0.3355,
-            0.2673,
-            -0.2659
+            -0.2338,
+            -0.3081,
+            0.1998,
+            -0.2766
           ],
-          "bias": 0.432
+          "bias": 0.4111
         }
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.927,
       "basis": {
-        "top_id": 50726701,
-        "top_title": "CellGemma \u2013 Model built to help accelerate discovery of new cancer therapies",
+        "top_id": 50730738,
+        "top_title": "NSA advises immediate transition to post-quantum cryptography",
         "model": {
-          "p_event": 0.9963,
-          "n_train": 129,
+          "p_event": 0.9267,
+          "n_train": 130,
           "fallback": null,
           "features": [
-            0.2,
-            3.0,
-            2.0
+            0.0,
+            11.0,
+            3.0
           ],
           "weights": [
-            0.4281,
-            -0.2067,
-            0.1797
+            0.4402,
+            -0.2202,
+            0.1795
           ],
-          "bias": 2.6961
+          "bias": 2.7134
         }
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-03"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-04"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,18 +295,18 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.888,
+      "confidence": 0.907,
       "basis": {
-        "forecast_c": 22.2,
-        "for_date": "2026-12-03",
+        "forecast_c": 22.1,
+        "for_date": "2026-12-04",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8882,
+          "p_event": 0.9066,
           "n_train": 112,
           "fallback": null,
           "features": [
-            0.5,
-            0.6999118110232717,
+            0.1999999999999993,
+            0.7176780116424506,
             0.23333333333333192,
             0.5
           ],
@@ -319,8 +319,8 @@
           "bias": 2.7018
         }
       },
-      "made_on": "2026-12-02",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-03",
+      "resolve_on": "2026-12-05"
     }
   ]
 }
