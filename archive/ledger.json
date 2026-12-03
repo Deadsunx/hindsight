@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-03T03:25:46.268022+00:00",
+  "updated": "2026-12-03T17:39:32.175064+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -411,10 +411,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.526,
+      "confidence": 0.6,
       "basis": {
-        "today_usd": 59366,
-        "change_24h": -0.58
+        "today_usd": 53250,
+        "change_24h": -10.42
       },
       "made_on": "2026-12-03",
       "resolve_on": "2026-12-04"
@@ -428,7 +428,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.0
+        "today_max_kp": 2.33
       },
       "made_on": "2026-12-03",
       "resolve_on": "2026-12-04"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50730738,
-        "top_title": "NSA advises immediate transition to post-quantum cryptography"
+        "top_id": 50748433,
+        "top_title": "Laravel for COBOL"
       },
       "made_on": "2026-12-03",
       "resolve_on": "2026-12-04"
@@ -485,7 +485,7 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.1,
+        "forecast_c": 22.3,
         "for_date": "2026-12-04",
         "city": "New Delhi"
       },
@@ -498,20 +498,20 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.625,
+      "call": false,
+      "confidence": 0.557,
       "basis": {
-        "today_usd": 59366,
-        "change_24h": -0.58,
+        "today_usd": 53250,
+        "change_24h": -10.42,
         "model": {
-          "p_event": 0.6245,
+          "p_event": 0.4426,
           "n_train": 127,
           "fallback": null,
           "features": [
-            -0.58,
-            0.3499044946669194,
-            -2.3344575141893587,
-            0.9377903188498548
+            -10.42,
+            -9.98833651684443,
+            -12.396150366044257,
+            3.5743491471474362
           ],
           "weights": [
             -0.1783,
@@ -532,17 +532,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.727,
+      "confidence": 0.688,
       "basis": {
-        "today_max_kp": 2.0,
+        "today_max_kp": 2.33,
         "model": {
-          "p_event": 0.2735,
+          "p_event": 0.3121,
           "n_train": 130,
           "fallback": null,
           "features": [
+            2.33,
             2.0,
-            1.89,
-            2.762857142857143,
+            2.81,
             2.67
           ],
           "weights": [
@@ -572,9 +572,9 @@
           "n_train": 130,
           "fallback": "laplace",
           "features": [
-            5.6,
-            254.85714285714286,
-            5.785714285714286,
+            5.7,
+            247.85714285714286,
+            5.8,
             1.0
           ]
         }
@@ -623,8 +623,8 @@
       "call": true,
       "confidence": 0.927,
       "basis": {
-        "top_id": 50730738,
-        "top_title": "NSA advises immediate transition to post-quantum cryptography",
+        "top_id": 50748433,
+        "top_title": "Laravel for COBOL",
         "model": {
           "p_event": 0.9267,
           "n_train": 130,
@@ -652,17 +652,17 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.907,
+      "confidence": 0.895,
       "basis": {
-        "forecast_c": 22.1,
+        "forecast_c": 22.3,
         "for_date": "2026-12-04",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9066,
+          "p_event": 0.8951,
           "n_train": 112,
           "fallback": null,
           "features": [
-            0.1999999999999993,
+            0.3999999999999986,
             0.7176780116424506,
             0.23333333333333192,
             0.5
