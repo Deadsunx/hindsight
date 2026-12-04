@@ -1,10 +1,10 @@
 {
-  "date": "2026-12-03",
-  "fetched_at": "2026-12-03T17:39:30.562885+00:00",
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T04:57:19.950442+00:00",
   "observations": {
     "btc": {
-      "usd": 53250,
-      "usd_24h_change": -10.42
+      "usd": 51706,
+      "usd_24h_change": -11.86
     },
     "kp": {
       "max_kp": 2.33,
@@ -13,37 +13,37 @@
     },
     "quakes": {
       "max_mag": 5.7,
-      "count": 208,
+      "count": 288,
       "strongest_place": "262 km WSW of Adak, Alaska"
     },
     "wiki": {
-      "top": "Warren_Buffett",
-      "views": 1903088,
-      "for_date": "2026-12-02"
+      "top": "Wikipedia:Featured_pictures",
+      "views": 563483,
+      "for_date": "2026-12-03"
     },
     "hn": {
-      "top_id": 50748433,
-      "top_title": "Laravel for COBOL",
+      "top_id": 50756380,
+      "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
       "top10": [
-        50748433,
-        50744609,
-        50747624,
+        50756380,
+        50754860,
+        50755448,
+        50751970,
         50748168,
-        50713045,
-        50745210,
-        50744748,
-        50746447,
-        50706368,
-        50746009
+        50749139,
+        50750276,
+        50755775,
+        50744609,
+        50748433
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 22.7,
-      "actual_prev_date": "2026-12-02",
-      "today": 22.7,
-      "forecast_next": 22.3,
-      "forecast_next_date": "2026-12-04"
+      "actual_prev_date": "2026-12-03",
+      "today": 21.9,
+      "forecast_next": 22.8,
+      "forecast_next_date": "2026-12-05"
     }
   },
   "predictions": [
@@ -56,11 +56,11 @@
       "call": false,
       "confidence": 0.6,
       "basis": {
-        "today_usd": 53250,
-        "change_24h": -10.42
+        "today_usd": 51706,
+        "change_24h": -11.86
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "kp_storm",
@@ -73,8 +73,8 @@
       "basis": {
         "today_max_kp": 2.33
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "wiki_hold",
@@ -99,10 +99,10 @@
       "call": false,
       "confidence": 0.62,
       "basis": {
-        "today_top": "Warren_Buffett"
+        "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50748433,
-        "top_title": "Laravel for COBOL"
+        "top_id": 50756380,
+        "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers"
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.3,
-        "for_date": "2026-12-04",
+        "forecast_c": 22.8,
+        "for_date": "2026-12-05",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.557,
+      "confidence": 0.662,
       "basis": {
-        "today_usd": 53250,
-        "change_24h": -10.42,
+        "today_usd": 51706,
+        "change_24h": -11.86,
         "model": {
-          "p_event": 0.4426,
-          "n_train": 127,
+          "p_event": 0.3383,
+          "n_train": 128,
           "fallback": null,
           "features": [
-            -10.42,
-            -9.98833651684443,
-            -12.396150366044257,
-            3.5743491471474362
+            -11.86,
+            -14.13816007970774,
+            -13.562580451027262,
+            3.5718190109318826
           ],
           "weights": [
-            -0.1783,
-            0.1367,
-            0.0053,
-            -0.2897
+            -0.1342,
+            0.1327,
+            0.0198,
+            -0.3369
           ],
-          "bias": 0.0794
+          "bias": 0.0633
         }
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.688,
+      "confidence": 0.665,
       "basis": {
         "today_max_kp": 2.33,
         "model": {
-          "p_event": 0.3121,
-          "n_train": 130,
+          "p_event": 0.3354,
+          "n_train": 131,
           "fallback": null,
           "features": [
             2.33,
-            2.0,
+            2.22,
             2.81,
-            2.67
+            3.33
           ],
           "weights": [
-            0.895,
-            -0.3586,
-            -0.1139,
-            0.3832
+            0.8908,
+            -0.3406,
+            -0.1199,
+            0.3826
           ],
-          "bias": -0.6414
+          "bias": -0.6553
         }
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9924,
-          "n_train": 130,
+          "p_event": 0.9925,
+          "n_train": 131,
           "fallback": "laplace",
           "features": [
             5.7,
-            247.85714285714286,
-            5.8,
+            258.14285714285717,
+            5.885714285714286,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.512,
+      "confidence": 0.582,
       "basis": {
-        "today_top": "Warren_Buffett",
+        "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.5119,
-          "n_train": 120,
+          "p_event": 0.5815,
+          "n_train": 121,
           "fallback": null,
           "features": [
             1.0,
-            14.458988913445326,
-            1.9474324273949455,
+            13.24189421809257,
+            0.5739794440911584,
             1.0
           ],
           "weights": [
-            -0.2338,
-            -0.3081,
-            0.1998,
-            -0.2766
+            -0.2391,
+            -0.3335,
+            0.2004,
+            -0.2954
           ],
-          "bias": 0.4111
+          "bias": 0.3913
         }
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.927,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 50748433,
-        "top_title": "Laravel for COBOL",
+        "top_id": 50756380,
+        "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
         "model": {
-          "p_event": 0.9267,
-          "n_train": 130,
+          "p_event": 0.9962,
+          "n_train": 131,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            3.0
+            0.3,
+            10.0,
+            4.0
           ],
           "weights": [
-            0.4402,
-            -0.2202,
-            0.1795
+            0.4608,
+            -0.2273,
+            0.1615
           ],
-          "bias": 2.7134
+          "bias": 2.6104
         }
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-04"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,32 +295,32 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.895,
+      "confidence": 0.86,
       "basis": {
-        "forecast_c": 22.3,
-        "for_date": "2026-12-04",
+        "forecast_c": 22.8,
+        "for_date": "2026-12-05",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8951,
-          "n_train": 112,
+          "p_event": 0.8601,
+          "n_train": 114,
           "fallback": null,
           "features": [
-            0.3999999999999986,
-            0.7176780116424506,
-            0.23333333333333192,
+            0.9000000000000021,
+            0.7241546796092669,
+            0.33999999999999914,
             0.5
           ],
           "weights": [
-            -0.6944,
-            0.2562,
-            -0.3296,
-            0.7901
+            -0.7088,
+            0.2394,
+            -0.3298,
+            0.7761
           ],
-          "bias": 2.7018
+          "bias": 2.7142
         }
       },
-      "made_on": "2026-12-03",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-06"
     }
   ]
 }

@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-04",
+  "fetched_at": "2026-12-04T04:57:19.950442+00:00",
+  "observations": {
+    "btc": {
+      "usd": 51706,
+      "usd_24h_change": -11.86
+    },
+    "kp": {
+      "max_kp": 2.33,
+      "latest_kp": 2.33,
+      "samples": 8
+    },
+    "quakes": {
+      "max_mag": 5.7,
+      "count": 288,
+      "strongest_place": "262 km WSW of Adak, Alaska"
+    },
+    "wiki": {
+      "top": "Wikipedia:Featured_pictures",
+      "views": 563483,
+      "for_date": "2026-12-03"
+    },
+    "hn": {
+      "top_id": 50756380,
+      "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "top10": [
+        50756380,
+        50754860,
+        50755448,
+        50751970,
+        50748168,
+        50749139,
+        50750276,
+        50755775,
+        50744609,
+        50748433
+      ]
+    },
+    "weather": {
+      "city": "New Delhi",
+      "actual_prev": 22.7,
+      "actual_prev_date": "2026-12-03",
+      "today": 21.9,
+      "forecast_next": 22.8,
+      "forecast_next_date": "2026-12-05"
+    }
+  },
+  "predictions": [
+    {
+      "id": "btc_up",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "momentum",
+      "family": "btc_up",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.6,
+      "basis": {
+        "today_usd": 51706,
+        "change_24h": -11.86
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "kp_storm",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "persistence",
+      "family": "kp_storm",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.78,
+      "basis": {
+        "today_max_kp": 2.33
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "quake_m5",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "base rate",
+      "family": "quake_m5",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.62,
+      "basis": {
+        "today_top": "Wikipedia:Featured_pictures"
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "hn_fade",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "decay",
+      "family": "hn_fade",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.88,
+      "basis": {
+        "top_id": 50756380,
+        "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers"
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.8,
+      "basis": {
+        "forecast_c": 22.8,
+        "for_date": "2026-12-05",
+        "city": "New Delhi"
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-06"
+    },
+    {
+      "id": "btc_up_ml",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "logistic regression",
+      "family": "btc_up",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.662,
+      "basis": {
+        "today_usd": 51706,
+        "change_24h": -11.86,
+        "model": {
+          "p_event": 0.3383,
+          "n_train": 128,
+          "fallback": null,
+          "features": [
+            -11.86,
+            -14.13816007970774,
+            -13.562580451027262,
+            3.5718190109318826
+          ],
+          "weights": [
+            -0.1342,
+            0.1327,
+            0.0198,
+            -0.3369
+          ],
+          "bias": 0.0633
+        }
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "kp_storm_ml",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "logistic regression",
+      "family": "kp_storm",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.665,
+      "basis": {
+        "today_max_kp": 2.33,
+        "model": {
+          "p_event": 0.3354,
+          "n_train": 131,
+          "fallback": null,
+          "features": [
+            2.33,
+            2.22,
+            2.81,
+            3.33
+          ],
+          "weights": [
+            0.8908,
+            -0.3406,
+            -0.1199,
+            0.3826
+          ],
+          "bias": -0.6553
+        }
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "quake_m5_ml",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "logistic regression",
+      "family": "quake_m5",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0,
+        "model": {
+          "p_event": 0.9925,
+          "n_train": 131,
+          "fallback": "laplace",
+          "features": [
+            5.7,
+            258.14285714285717,
+            5.885714285714286,
+            1.0
+          ]
+        }
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.582,
+      "basis": {
+        "today_top": "Wikipedia:Featured_pictures",
+        "model": {
+          "p_event": 0.5815,
+          "n_train": 121,
+          "fallback": null,
+          "features": [
+            1.0,
+            13.24189421809257,
+            0.5739794440911584,
+            1.0
+          ],
+          "weights": [
+            -0.2391,
+            -0.3335,
+            0.2004,
+            -0.2954
+          ],
+          "bias": 0.3913
+        }
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "hn_fade_ml",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "logistic regression",
+      "family": "hn_fade",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "top_id": 50756380,
+        "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "model": {
+          "p_event": 0.9962,
+          "n_train": 131,
+          "fallback": null,
+          "features": [
+            0.3,
+            10.0,
+            4.0
+          ],
+          "weights": [
+            0.4608,
+            -0.2273,
+            0.1615
+          ],
+          "bias": 2.6104
+        }
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-05"
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.86,
+      "basis": {
+        "forecast_c": 22.8,
+        "for_date": "2026-12-05",
+        "city": "New Delhi",
+        "model": {
+          "p_event": 0.8601,
+          "n_train": 114,
+          "fallback": null,
+          "features": [
+            0.9000000000000021,
+            0.7241546796092669,
+            0.33999999999999914,
+            0.5
+          ],
+          "weights": [
+            -0.7088,
+            0.2394,
+            -0.3298,
+            0.7761
+          ],
+          "bias": 2.7142
+        }
+      },
+      "made_on": "2026-12-04",
+      "resolve_on": "2026-12-06"
+    }
+  ]
+}
