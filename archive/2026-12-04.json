@@ -1,20 +1,20 @@
 {
   "date": "2026-12-04",
-  "fetched_at": "2026-12-04T04:57:19.950442+00:00",
+  "fetched_at": "2026-12-04T22:54:38.727658+00:00",
   "observations": {
     "btc": {
-      "usd": 51706,
-      "usd_24h_change": -11.86
+      "usd": 45834,
+      "usd_24h_change": -14.47
     },
     "kp": {
-      "max_kp": 2.33,
-      "latest_kp": 2.33,
+      "max_kp": 3.33,
+      "latest_kp": 3.33,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.7,
-      "count": 288,
-      "strongest_place": "262 km WSW of Adak, Alaska"
+      "max_mag": 6.4,
+      "count": 323,
+      "strongest_place": "Fiji region"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-03"
     },
     "hn": {
-      "top_id": 50756380,
-      "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+      "top_id": 50762585,
+      "top_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
       "top10": [
-        50756380,
-        50754860,
-        50755448,
-        50751970,
-        50748168,
-        50749139,
-        50750276,
-        50755775,
-        50744609,
-        50748433
+        50762585,
+        50764475,
+        50764235,
+        50764364,
+        50762368,
+        50765700,
+        50764602,
+        50767789,
+        50764457,
+        50757517
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 22.7,
-      "actual_prev_date": "2026-12-03",
-      "today": 21.9,
-      "forecast_next": 22.8,
-      "forecast_next_date": "2026-12-05"
+      "actual_prev": 22.4,
+      "actual_prev_date": "2026-12-04",
+      "today": 23.5,
+      "forecast_next": 23.9,
+      "forecast_next_date": "2026-12-06"
     }
   },
   "predictions": [
@@ -56,8 +56,8 @@
       "call": false,
       "confidence": 0.6,
       "basis": {
-        "today_usd": 51706,
-        "change_24h": -11.86
+        "today_usd": 45834,
+        "change_24h": -14.47
       },
       "made_on": "2026-12-04",
       "resolve_on": "2026-12-05"
@@ -68,10 +68,10 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.78,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
-        "today_max_kp": 2.33
+        "today_max_kp": 3.33
       },
       "made_on": "2026-12-04",
       "resolve_on": "2026-12-05"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50756380,
-        "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers"
+        "top_id": 50762585,
+        "top_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
       },
       "made_on": "2026-12-04",
       "resolve_on": "2026-12-05"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.8,
-        "for_date": "2026-12-05",
+        "forecast_c": 23.9,
+        "for_date": "2026-12-06",
         "city": "New Delhi"
       },
       "made_on": "2026-12-04",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.662,
+      "confidence": 0.85,
       "basis": {
-        "today_usd": 51706,
-        "change_24h": -11.86,
+        "today_usd": 45834,
+        "change_24h": -14.47,
         "model": {
-          "p_event": 0.3383,
+          "p_event": 0.1503,
           "n_train": 128,
           "fallback": null,
           "features": [
-            -11.86,
-            -14.13816007970774,
-            -13.562580451027262,
-            3.5718190109318826
+            -14.47,
+            -23.889073397542347,
+            -23.37885955967167,
+            5.27831196339508
           ],
           "weights": [
             -0.1342,
@@ -175,26 +175,26 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.665,
+      "confidence": 0.511,
       "basis": {
-        "today_max_kp": 2.33,
+        "today_max_kp": 3.33,
         "model": {
-          "p_event": 0.3354,
+          "p_event": 0.4886,
           "n_train": 131,
           "fallback": null,
           "features": [
-            2.33,
-            2.22,
-            2.81,
+            3.33,
+            2.5533333333333332,
+            2.9528571428571433,
             3.33
           ],
           "weights": [
-            0.8908,
-            -0.3406,
-            -0.1199,
-            0.3826
+            0.8976,
+            -0.3995,
+            -0.0997,
+            0.3808
           ],
-          "bias": -0.6553
+          "bias": -0.6151
         }
       },
       "made_on": "2026-12-04",
@@ -215,9 +215,9 @@
           "n_train": 131,
           "fallback": "laplace",
           "features": [
-            5.7,
-            258.14285714285717,
-            5.885714285714286,
+            6.4,
+            263.14285714285717,
+            5.985714285714286,
             1.0
           ]
         }
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.933,
       "basis": {
-        "top_id": 50756380,
-        "top_title": "Memtest86 v9.10 adds NUMA support for multi-socket servers",
+        "top_id": 50762585,
+        "top_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
         "model": {
-          "p_event": 0.9962,
+          "p_event": 0.9332,
           "n_train": 131,
           "fallback": null,
           "features": [
-            0.3,
-            10.0,
+            0.0,
+            11.0,
             4.0
           ],
           "weights": [
-            0.4608,
-            -0.2273,
-            0.1615
+            0.4383,
+            -0.2193,
+            0.1805
           ],
-          "bias": 2.6104
+          "bias": 2.721
         }
       },
       "made_on": "2026-12-04",
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.86,
+      "confidence": 0.9,
       "basis": {
-        "forecast_c": 22.8,
-        "for_date": "2026-12-05",
+        "forecast_c": 23.9,
+        "for_date": "2026-12-06",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8601,
-          "n_train": 114,
+          "p_event": 0.9005,
+          "n_train": 113,
           "fallback": null,
           "features": [
-            0.9000000000000021,
-            0.7241546796092669,
-            0.33999999999999914,
+            0.3999999999999986,
+            0.7595393340703298,
+            0.23333333333333192,
             0.5
           ],
           "weights": [
-            -0.7088,
-            0.2394,
-            -0.3298,
-            0.7761
+            -0.7003,
+            0.2491,
+            -0.338,
+            0.7884
           ],
-          "bias": 2.7142
+          "bias": 2.7078
         }
       },
       "made_on": "2026-12-04",
