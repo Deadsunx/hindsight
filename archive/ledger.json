@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-05T12:54:59.174290+00:00",
+  "updated": "2026-12-05T22:32:20.865267+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -27,14 +27,14 @@
     "kp_storm": {
       "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
       "shared_days": 107,
-      "rule_correct": 77,
-      "model_correct": 76,
-      "rule_accuracy": 0.7196,
-      "model_accuracy": 0.7103,
-      "rule_brier": 0.1985,
-      "model_brier": 0.2083,
-      "rule_log_loss": 0.5851,
-      "model_log_loss": 0.6253,
+      "rule_correct": 76,
+      "model_correct": 77,
+      "rule_accuracy": 0.7103,
+      "model_accuracy": 0.7196,
+      "rule_brier": 0.2023,
+      "model_brier": 0.2081,
+      "rule_log_loss": 0.593,
+      "model_log_loss": 0.6249,
       "coin_flip": {
         "n": 107,
         "accuracy": 0.5,
@@ -43,8 +43,8 @@
       },
       "base_rate": {
         "n": 239,
-        "rate": 0.3724,
-        "majority_accuracy": 0.6276
+        "rate": 0.364,
+        "majority_accuracy": 0.636
       }
     },
     "quake_m5": {
@@ -96,14 +96,14 @@
     "hn_fade": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
       "shared_days": 107,
-      "rule_correct": 99,
-      "model_correct": 99,
-      "rule_accuracy": 0.9252,
-      "model_accuracy": 0.9252,
-      "rule_brier": 0.0712,
-      "model_brier": 0.0703,
-      "rule_log_loss": 0.2768,
-      "model_log_loss": 0.2747,
+      "rule_correct": 100,
+      "model_correct": 100,
+      "rule_accuracy": 0.9346,
+      "model_accuracy": 0.9346,
+      "rule_brier": 0.0641,
+      "model_brier": 0.0622,
+      "rule_log_loss": 0.2582,
+      "model_log_loss": 0.2501,
       "coin_flip": {
         "n": 107,
         "accuracy": 0.5,
@@ -112,8 +112,8 @@
       },
       "base_rate": {
         "n": 239,
-        "rate": 0.9247,
-        "majority_accuracy": 0.9247
+        "rate": 0.9331,
+        "majority_accuracy": 0.9331
       }
     },
     "forecast_hit": {
@@ -142,10 +142,10 @@
   },
   "totals": {
     "graded": 1370,
-    "correct": 1043,
-    "accuracy": 0.7613,
-    "brier": 0.1485,
-    "log_loss": 0.4516,
+    "correct": 1045,
+    "accuracy": 0.7628,
+    "brier": 0.1476,
+    "log_loss": 0.4488,
     "open": 14,
     "void": 51,
     "days": 133
@@ -183,12 +183,12 @@
       "family": "kp_storm",
       "variant": "rule",
       "graded": 132,
-      "correct": 95,
-      "accuracy": 0.7197,
-      "brier": 0.1987,
-      "log_loss": 0.5855,
-      "base_rate": 0.3712,
-      "majority_accuracy": 0.6288
+      "correct": 94,
+      "accuracy": 0.7121,
+      "brier": 0.2017,
+      "log_loss": 0.592,
+      "base_rate": 0.3636,
+      "majority_accuracy": 0.6364
     },
     "quake_m5": {
       "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
@@ -222,12 +222,12 @@
       "family": "hn_fade",
       "variant": "rule",
       "graded": 132,
-      "correct": 122,
-      "accuracy": 0.9242,
-      "brier": 0.072,
-      "log_loss": 0.2788,
-      "base_rate": 0.9242,
-      "majority_accuracy": 0.9242
+      "correct": 123,
+      "accuracy": 0.9318,
+      "brier": 0.0662,
+      "log_loss": 0.2637,
+      "base_rate": 0.9318,
+      "majority_accuracy": 0.9318
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
@@ -261,12 +261,12 @@
       "family": "kp_storm",
       "variant": "model",
       "graded": 107,
-      "correct": 76,
-      "accuracy": 0.7103,
-      "brier": 0.2083,
-      "log_loss": 0.6253,
-      "base_rate": 0.3738,
-      "majority_accuracy": 0.6262
+      "correct": 77,
+      "accuracy": 0.7196,
+      "brier": 0.2081,
+      "log_loss": 0.6249,
+      "base_rate": 0.3645,
+      "majority_accuracy": 0.6355
     },
     "quake_m5_ml": {
       "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
@@ -300,12 +300,12 @@
       "family": "hn_fade",
       "variant": "model",
       "graded": 107,
-      "correct": 99,
-      "accuracy": 0.9252,
-      "brier": 0.0703,
-      "log_loss": 0.2747,
-      "base_rate": 0.9252,
-      "majority_accuracy": 0.9252
+      "correct": 100,
+      "accuracy": 0.9346,
+      "brier": 0.0622,
+      "log_loss": 0.2501,
+      "base_rate": 0.9346,
+      "majority_accuracy": 0.9346
     },
     "forecast_hit_ml": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
@@ -326,7 +326,7 @@
       "label": "50\u201360%",
       "n": 223,
       "claimed": 0.5431,
-      "actual": 0.4664
+      "actual": 0.4709
     },
     {
       "label": "60\u201370%",
@@ -338,19 +338,19 @@
       "label": "70\u201380%",
       "n": 289,
       "claimed": 0.7373,
-      "actual": 0.6817
+      "actual": 0.6782
     },
     {
       "label": "80\u201390%",
       "n": 308,
       "claimed": 0.8448,
-      "actual": 0.8831
+      "actual": 0.8864
     },
     {
       "label": "90\u2013100%",
       "n": 410,
       "claimed": 0.9441,
-      "actual": 0.961
+      "actual": 0.9634
     }
   ],
   "open_bets": [
@@ -413,8 +413,8 @@
       "call": false,
       "confidence": 0.6,
       "basis": {
-        "today_usd": 41930,
-        "change_24h": -19.32
+        "today_usd": 43730,
+        "change_24h": -9.09
       },
       "made_on": "2026-12-05",
       "resolve_on": "2026-12-06"
@@ -425,10 +425,10 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.33
+        "today_max_kp": 3.0
       },
       "made_on": "2026-12-05",
       "resolve_on": "2026-12-06"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50772169,
-        "top_title": "Attention Costs $100k"
+        "top_id": 50775641,
+        "top_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
       },
       "made_on": "2026-12-05",
       "resolve_on": "2026-12-06"
@@ -485,8 +485,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 23.1,
-        "for_date": "2026-12-06",
+        "forecast_c": 22.0,
+        "for_date": "2026-12-07",
         "city": "New Delhi"
       },
       "made_on": "2026-12-05",
@@ -499,19 +499,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.887,
+      "confidence": 0.911,
       "basis": {
-        "today_usd": 41930,
-        "change_24h": -19.32,
+        "today_usd": 43730,
+        "change_24h": -9.09,
         "model": {
-          "p_event": 0.1129,
+          "p_event": 0.0886,
           "n_train": 129,
           "fallback": null,
           "features": [
-            -19.32,
-            -29.99532523039936,
-            -29.266688034548494,
-            5.381191822359978
+            -9.09,
+            -26.99011620141579,
+            -26.230199564769986,
+            5.141869939081892
           ],
           "weights": [
             -0.1348,
@@ -532,26 +532,26 @@
       "family": "kp_storm",
       "variant": "model",
       "call": true,
-      "confidence": 0.621,
+      "confidence": 0.562,
       "basis": {
-        "today_max_kp": 3.33,
+        "today_max_kp": 3.0,
         "model": {
-          "p_event": 0.6206,
+          "p_event": 0.5624,
           "n_train": 132,
           "fallback": null,
           "features": [
-            3.33,
-            2.9966666666666666,
-            2.761428571428571,
+            3.0,
+            2.8866666666666667,
+            2.7142857142857144,
             5.33
           ],
           "weights": [
-            0.9118,
-            -0.4246,
-            -0.0911,
-            0.3848
+            0.8792,
+            -0.3741,
+            -0.1072,
+            0.3745
           ],
-          "bias": -0.5924
+          "bias": -0.6285
         }
       },
       "made_on": "2026-12-05",
@@ -572,9 +572,9 @@
           "n_train": 132,
           "fallback": "laplace",
           "features": [
-            6.4,
-            260.42857142857144,
-            5.942857142857143,
+            6.1,
+            256.7142857142857,
+            5.8999999999999995,
             1.0
           ]
         }
@@ -621,25 +621,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.939,
       "basis": {
-        "top_id": 50772169,
-        "top_title": "Attention Costs $100k",
+        "top_id": 50775641,
+        "top_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "model": {
-          "p_event": 0.9817,
+          "p_event": 0.9394,
           "n_train": 132,
           "fallback": null,
           "features": [
-            0.1,
-            8.0,
+            0.0,
+            11.0,
             5.0
           ],
           "weights": [
-            0.462,
-            -0.2281,
-            0.117
+            0.4362,
+            -0.2183,
+            0.185
           ],
-          "bias": 2.6127
+          "bias": 2.7291
         }
       },
       "made_on": "2026-12-05",
@@ -652,19 +652,19 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.923,
+      "confidence": 0.802,
       "basis": {
-        "forecast_c": 23.1,
-        "for_date": "2026-12-06",
+        "forecast_c": 22.0,
+        "for_date": "2026-12-07",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9229,
+          "p_event": 0.8015,
           "n_train": 113,
           "fallback": null,
           "features": [
-            0.0,
-            0.7354590403278762,
-            0.1999999999999984,
+            1.6000000000000014,
+            0.686731388535576,
+            0.23333333333333192,
             0.5
           ],
           "weights": [
@@ -18384,8 +18384,8 @@
       "resolve_on": "2026-12-05",
       "call": true,
       "confidence": 0.7,
-      "actual": true,
-      "correct": true
+      "actual": false,
+      "correct": false
     },
     {
       "id": "quake_m5",
@@ -18423,8 +18423,8 @@
       "resolve_on": "2026-12-05",
       "call": true,
       "confidence": 0.88,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     },
     {
       "id": "btc_up_ml",
@@ -18449,8 +18449,8 @@
       "resolve_on": "2026-12-05",
       "call": false,
       "confidence": 0.511,
-      "actual": true,
-      "correct": false
+      "actual": false,
+      "correct": true
     },
     {
       "id": "quake_m5_ml",
@@ -18488,8 +18488,8 @@
       "resolve_on": "2026-12-05",
       "call": true,
       "confidence": 0.933,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     }
   ]
 }

@@ -1,20 +1,20 @@
 {
   "date": "2026-12-05",
-  "fetched_at": "2026-12-05T12:54:57.817639+00:00",
+  "fetched_at": "2026-12-05T22:32:19.485771+00:00",
   "observations": {
     "btc": {
-      "usd": 41930,
-      "usd_24h_change": -19.32
+      "usd": 43730,
+      "usd_24h_change": -9.09
     },
     "kp": {
-      "max_kp": 3.33,
-      "latest_kp": 1.33,
+      "max_kp": 3.0,
+      "latest_kp": 2.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 6.4,
-      "count": 269,
-      "strongest_place": "Fiji region"
+      "max_mag": 6.1,
+      "count": 243,
+      "strongest_place": "southern East Pacific Rise"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-04"
     },
     "hn": {
-      "top_id": 50772169,
-      "top_title": "Attention Costs $100k",
+      "top_id": 50775641,
+      "top_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
       "top10": [
-        50772169,
-        50770970,
-        50771319,
-        50768834,
-        50770393,
-        50772179,
-        50770294,
-        50762585,
-        50770896,
-        50770612
+        50775641,
+        50778105,
+        50777949,
+        50778049,
+        50776787,
+        50777899,
+        50772977,
+        50774578,
+        50777858,
+        50778103
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 22.4,
-      "actual_prev_date": "2026-12-04",
-      "today": 23.1,
-      "forecast_next": 23.1,
-      "forecast_next_date": "2026-12-06"
+      "actual_prev": 23.1,
+      "actual_prev_date": "2026-12-05",
+      "today": 23.6,
+      "forecast_next": 22.0,
+      "forecast_next_date": "2026-12-07"
     }
   },
   "predictions": [
@@ -56,8 +56,8 @@
       "call": false,
       "confidence": 0.6,
       "basis": {
-        "today_usd": 41930,
-        "change_24h": -19.32
+        "today_usd": 43730,
+        "change_24h": -9.09
       },
       "made_on": "2026-12-05",
       "resolve_on": "2026-12-06"
@@ -68,10 +68,10 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.33
+        "today_max_kp": 3.0
       },
       "made_on": "2026-12-05",
       "resolve_on": "2026-12-06"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50772169,
-        "top_title": "Attention Costs $100k"
+        "top_id": 50775641,
+        "top_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
       },
       "made_on": "2026-12-05",
       "resolve_on": "2026-12-06"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 23.1,
-        "for_date": "2026-12-06",
+        "forecast_c": 22.0,
+        "for_date": "2026-12-07",
         "city": "New Delhi"
       },
       "made_on": "2026-12-05",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.887,
+      "confidence": 0.911,
       "basis": {
-        "today_usd": 41930,
-        "change_24h": -19.32,
+        "today_usd": 43730,
+        "change_24h": -9.09,
         "model": {
-          "p_event": 0.1129,
+          "p_event": 0.0886,
           "n_train": 129,
           "fallback": null,
           "features": [
-            -19.32,
-            -29.99532523039936,
-            -29.266688034548494,
-            5.381191822359978
+            -9.09,
+            -26.99011620141579,
+            -26.230199564769986,
+            5.141869939081892
           ],
           "weights": [
             -0.1348,
@@ -175,26 +175,26 @@
       "family": "kp_storm",
       "variant": "model",
       "call": true,
-      "confidence": 0.621,
+      "confidence": 0.562,
       "basis": {
-        "today_max_kp": 3.33,
+        "today_max_kp": 3.0,
         "model": {
-          "p_event": 0.6206,
+          "p_event": 0.5624,
           "n_train": 132,
           "fallback": null,
           "features": [
-            3.33,
-            2.9966666666666666,
-            2.761428571428571,
+            3.0,
+            2.8866666666666667,
+            2.7142857142857144,
             5.33
           ],
           "weights": [
-            0.9118,
-            -0.4246,
-            -0.0911,
-            0.3848
+            0.8792,
+            -0.3741,
+            -0.1072,
+            0.3745
           ],
-          "bias": -0.5924
+          "bias": -0.6285
         }
       },
       "made_on": "2026-12-05",
@@ -215,9 +215,9 @@
           "n_train": 132,
           "fallback": "laplace",
           "features": [
-            6.4,
-            260.42857142857144,
-            5.942857142857143,
+            6.1,
+            256.7142857142857,
+            5.8999999999999995,
             1.0
           ]
         }
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.939,
       "basis": {
-        "top_id": 50772169,
-        "top_title": "Attention Costs $100k",
+        "top_id": 50775641,
+        "top_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
         "model": {
-          "p_event": 0.9817,
+          "p_event": 0.9394,
           "n_train": 132,
           "fallback": null,
           "features": [
-            0.1,
-            8.0,
+            0.0,
+            11.0,
             5.0
           ],
           "weights": [
-            0.462,
-            -0.2281,
-            0.117
+            0.4362,
+            -0.2183,
+            0.185
           ],
-          "bias": 2.6127
+          "bias": 2.7291
         }
       },
       "made_on": "2026-12-05",
@@ -295,19 +295,19 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.923,
+      "confidence": 0.802,
       "basis": {
-        "forecast_c": 23.1,
-        "for_date": "2026-12-06",
+        "forecast_c": 22.0,
+        "for_date": "2026-12-07",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9229,
+          "p_event": 0.8015,
           "n_train": 113,
           "fallback": null,
           "features": [
-            0.0,
-            0.7354590403278762,
-            0.1999999999999984,
+            1.6000000000000014,
+            0.686731388535576,
+            0.23333333333333192,
             0.5
           ],
           "weights": [
