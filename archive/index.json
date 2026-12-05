@@ -1840,6 +1840,20 @@
       "weather"
     ],
     "made": 12,
+    "graded": 10,
+    "correct": 6
+  },
+  {
+    "date": "2026-12-05",
+    "captured": [
+      "btc",
+      "kp",
+      "quakes",
+      "wiki",
+      "hn",
+      "weather"
+    ],
+    "made": 12,
     "graded": 0,
     "correct": 0
   }

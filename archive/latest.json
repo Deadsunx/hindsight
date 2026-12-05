@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-04",
-  "fetched_at": "2026-12-04T22:54:38.727658+00:00",
+  "date": "2026-12-05",
+  "fetched_at": "2026-12-05T12:54:57.817639+00:00",
   "observations": {
     "btc": {
-      "usd": 45834,
-      "usd_24h_change": -14.47
+      "usd": 41930,
+      "usd_24h_change": -19.32
     },
     "kp": {
       "max_kp": 3.33,
-      "latest_kp": 3.33,
+      "latest_kp": 1.33,
       "samples": 8
     },
     "quakes": {
       "max_mag": 6.4,
-      "count": 323,
+      "count": 269,
       "strongest_place": "Fiji region"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 563483,
-      "for_date": "2026-12-03"
+      "views": 540817,
+      "for_date": "2026-12-04"
     },
     "hn": {
-      "top_id": 50762585,
-      "top_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+      "top_id": 50772169,
+      "top_title": "Attention Costs $100k",
       "top10": [
+        50772169,
+        50770970,
+        50771319,
+        50768834,
+        50770393,
+        50772179,
+        50770294,
         50762585,
-        50764475,
-        50764235,
-        50764364,
-        50762368,
-        50765700,
-        50764602,
-        50767789,
-        50764457,
-        50757517
+        50770896,
+        50770612
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 22.4,
       "actual_prev_date": "2026-12-04",
-      "today": 23.5,
-      "forecast_next": 23.9,
+      "today": 23.1,
+      "forecast_next": 23.1,
       "forecast_next_date": "2026-12-06"
     }
   },
@@ -56,11 +56,11 @@
       "call": false,
       "confidence": 0.6,
       "basis": {
-        "today_usd": 45834,
-        "change_24h": -14.47
+        "today_usd": 41930,
+        "change_24h": -19.32
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "kp_storm",
@@ -73,8 +73,8 @@
       "basis": {
         "today_max_kp": 3.33
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.62,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50762585,
-        "top_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?"
+        "top_id": 50772169,
+        "top_title": "Attention Costs $100k"
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 23.9,
+        "forecast_c": 23.1,
         "for_date": "2026-12-06",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.85,
+      "confidence": 0.887,
       "basis": {
-        "today_usd": 45834,
-        "change_24h": -14.47,
+        "today_usd": 41930,
+        "change_24h": -19.32,
         "model": {
-          "p_event": 0.1503,
-          "n_train": 128,
+          "p_event": 0.1129,
+          "n_train": 129,
           "fallback": null,
           "features": [
-            -14.47,
-            -23.889073397542347,
-            -23.37885955967167,
-            5.27831196339508
+            -19.32,
+            -29.99532523039936,
+            -29.266688034548494,
+            5.381191822359978
           ],
           "weights": [
-            -0.1342,
-            0.1327,
-            0.0198,
-            -0.3369
+            -0.1348,
+            0.163,
+            0.0228,
+            -0.3914
           ],
-          "bias": 0.0633
+          "bias": 0.0436
         }
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "kp_storm_ml",
@@ -174,31 +174,31 @@
       "rule": "logistic regression",
       "family": "kp_storm",
       "variant": "model",
-      "call": false,
-      "confidence": 0.511,
+      "call": true,
+      "confidence": 0.621,
       "basis": {
         "today_max_kp": 3.33,
         "model": {
-          "p_event": 0.4886,
-          "n_train": 131,
+          "p_event": 0.6206,
+          "n_train": 132,
           "fallback": null,
           "features": [
             3.33,
-            2.5533333333333332,
-            2.9528571428571433,
-            3.33
+            2.9966666666666666,
+            2.761428571428571,
+            5.33
           ],
           "weights": [
-            0.8976,
-            -0.3995,
-            -0.0997,
-            0.3808
+            0.9118,
+            -0.4246,
+            -0.0911,
+            0.3848
           ],
-          "bias": -0.6151
+          "bias": -0.5924
         }
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9925,
-          "n_train": 131,
+          "n_train": 132,
           "fallback": "laplace",
           "features": [
             6.4,
-            263.14285714285717,
-            5.985714285714286,
+            260.42857142857144,
+            5.942857142857143,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.582,
+      "confidence": 0.697,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.5815,
-          "n_train": 121,
+          "p_event": 0.6969,
+          "n_train": 122,
           "fallback": null,
           "features": [
-            1.0,
-            13.24189421809257,
-            0.5739794440911584,
-            1.0
+            2.0,
+            13.200838087180658,
+            0.5485681106700215,
+            0.0
           ],
           "weights": [
-            -0.2391,
-            -0.3335,
-            0.2004,
-            -0.2954
+            -0.243,
+            -0.3451,
+            0.1957,
+            -0.2784
           ],
-          "bias": 0.3913
+          "bias": 0.405
         }
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.933,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 50762585,
-        "top_title": "Did AI rediscover a cryptographic attack NSA had known since 2015?",
+        "top_id": 50772169,
+        "top_title": "Attention Costs $100k",
         "model": {
-          "p_event": 0.9332,
-          "n_train": 131,
+          "p_event": 0.9817,
+          "n_train": 132,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            4.0
+            0.1,
+            8.0,
+            5.0
           ],
           "weights": [
-            0.4383,
-            -0.2193,
-            0.1805
+            0.462,
+            -0.2281,
+            0.117
           ],
-          "bias": 2.721
+          "bias": 2.6127
         }
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-05"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-06"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,19 +295,19 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.9,
+      "confidence": 0.923,
       "basis": {
-        "forecast_c": 23.9,
+        "forecast_c": 23.1,
         "for_date": "2026-12-06",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9005,
+          "p_event": 0.9229,
           "n_train": 113,
           "fallback": null,
           "features": [
-            0.3999999999999986,
-            0.7595393340703298,
-            0.23333333333333192,
+            0.0,
+            0.7354590403278762,
+            0.1999999999999984,
             0.5
           ],
           "weights": [
@@ -319,8 +319,8 @@
           "bias": 2.7078
         }
       },
-      "made_on": "2026-12-04",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-05",
+      "resolve_on": "2026-12-07"
     }
   ]
 }
