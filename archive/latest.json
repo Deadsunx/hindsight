@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-05",
-  "fetched_at": "2026-12-05T22:32:19.485771+00:00",
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-06T12:52:39.293850+00:00",
   "observations": {
     "btc": {
-      "usd": 43730,
-      "usd_24h_change": -9.09
+      "usd": 46816,
+      "usd_24h_change": 12.24
     },
     "kp": {
-      "max_kp": 3.0,
-      "latest_kp": 2.0,
+      "max_kp": 3.33,
+      "latest_kp": 0.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 6.1,
-      "count": 243,
-      "strongest_place": "southern East Pacific Rise"
+      "max_mag": 5.6,
+      "count": 240,
+      "strongest_place": "D'Entrecasteaux Islands region"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 540817,
-      "for_date": "2026-12-04"
+      "views": 538659,
+      "for_date": "2026-12-05"
     },
     "hn": {
-      "top_id": 50775641,
-      "top_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+      "top_id": 50781297,
+      "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
       "top10": [
+        50781297,
+        50781892,
+        50780836,
         50775641,
-        50778105,
-        50777949,
-        50778049,
-        50776787,
-        50777899,
-        50772977,
-        50774578,
-        50777858,
-        50778103
+        50781605,
+        50728683,
+        50722008,
+        50780204,
+        50779419,
+        50765632
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 23.1,
       "actual_prev_date": "2026-12-05",
-      "today": 23.6,
-      "forecast_next": 22.0,
+      "today": 23.9,
+      "forecast_next": 21.5,
       "forecast_next_date": "2026-12-07"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
+      "call": true,
       "confidence": 0.6,
       "basis": {
-        "today_usd": 43730,
-        "change_24h": -9.09
+        "today_usd": 46816,
+        "change_24h": 12.24
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "kp_storm",
@@ -68,13 +68,13 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.78,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
-        "today_max_kp": 3.0
+        "today_max_kp": 3.33
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50775641,
-        "top_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography"
+        "top_id": 50781297,
+        "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.0,
+        "forecast_c": 21.5,
         "for_date": "2026-12-07",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.911,
+      "confidence": 0.881,
       "basis": {
-        "today_usd": 43730,
-        "change_24h": -9.09,
+        "today_usd": 46816,
+        "change_24h": 12.24,
         "model": {
-          "p_event": 0.0886,
-          "n_train": 129,
+          "p_event": 0.1194,
+          "n_train": 130,
           "fallback": null,
           "features": [
-            -9.09,
-            -26.99011620141579,
-            -26.230199564769986,
-            5.141869939081892
+            12.24,
+            -12.082629107981225,
+            -21.093526149904772,
+            6.115371726992033
           ],
           "weights": [
-            -0.1348,
-            0.163,
-            0.0228,
-            -0.3914
+            -0.0909,
+            -0.0019,
+            0.0178,
+            -0.2946
           ],
-          "bias": 0.0436
+          "bias": 0.0614
         }
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "kp_storm_ml",
@@ -174,31 +174,31 @@
       "rule": "logistic regression",
       "family": "kp_storm",
       "variant": "model",
-      "call": true,
-      "confidence": 0.562,
+      "call": false,
+      "confidence": 0.571,
       "basis": {
-        "today_max_kp": 3.0,
+        "today_max_kp": 3.33,
         "model": {
-          "p_event": 0.5624,
-          "n_train": 132,
+          "p_event": 0.4295,
+          "n_train": 133,
           "fallback": null,
           "features": [
-            3.0,
-            2.8866666666666667,
-            2.7142857142857144,
-            5.33
+            3.33,
+            3.22,
+            2.665714285714286,
+            3.33
           ],
           "weights": [
-            0.8792,
-            -0.3741,
-            -0.1072,
-            0.3745
+            0.867,
+            -0.3754,
+            -0.1143,
+            0.4153
           ],
-          "bias": -0.6285
+          "bias": -0.6072
         }
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9925,
-          "n_train": 132,
+          "p_event": 0.9926,
+          "n_train": 133,
           "fallback": "laplace",
           "features": [
-            6.1,
-            256.7142857142857,
-            5.8999999999999995,
+            5.6,
+            249.85714285714286,
+            5.928571428571429,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.697,
+      "confidence": 0.675,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6969,
-          "n_train": 122,
+          "p_event": 0.6754,
+          "n_train": 123,
           "fallback": null,
           "features": [
-            2.0,
-            13.200838087180658,
-            0.5485681106700215,
+            3.0,
+            13.196839853080858,
+            0.5599093183462404,
             0.0
           ],
           "weights": [
-            -0.243,
-            -0.3451,
-            0.1957,
-            -0.2784
+            -0.2609,
+            -0.3585,
+            0.2006,
+            -0.2969
           ],
-          "bias": 0.405
+          "bias": 0.4197
         }
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.939,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 50775641,
-        "top_title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+        "top_id": 50781297,
+        "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
         "model": {
-          "p_event": 0.9394,
-          "n_train": 132,
+          "p_event": 0.9902,
+          "n_train": 133,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            5.0
+            0.1,
+            4.0,
+            6.0
           ],
           "weights": [
-            0.4362,
-            -0.2183,
-            0.185
+            0.463,
+            -0.2287,
+            0.0762
           ],
-          "bias": 2.7291
+          "bias": 2.6168
         }
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-06"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,18 +295,18 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.802,
+      "confidence": 0.698,
       "basis": {
-        "forecast_c": 22.0,
+        "forecast_c": 21.5,
         "for_date": "2026-12-07",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8015,
+          "p_event": 0.6978,
           "n_train": 113,
           "fallback": null,
           "features": [
-            1.6000000000000014,
-            0.686731388535576,
+            2.3999999999999986,
+            0.5766281297335404,
             0.23333333333333192,
             0.5
           ],
@@ -319,8 +319,8 @@
           "bias": 2.7078
         }
       },
-      "made_on": "2026-12-05",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-08"
     }
   ]
 }

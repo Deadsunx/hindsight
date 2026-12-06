@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-06",
+  "fetched_at": "2026-12-06T12:52:39.293850+00:00",
+  "observations": {
+    "btc": {
+      "usd": 46816,
+      "usd_24h_change": 12.24
+    },
+    "kp": {
+      "max_kp": 3.33,
+      "latest_kp": 0.67,
+      "samples": 8
+    },
+    "quakes": {
+      "max_mag": 5.6,
+      "count": 240,
+      "strongest_place": "D'Entrecasteaux Islands region"
+    },
+    "wiki": {
+      "top": "Wikipedia:Featured_pictures",
+      "views": 538659,
+      "for_date": "2026-12-05"
+    },
+    "hn": {
+      "top_id": 50781297,
+      "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "top10": [
+        50781297,
+        50781892,
+        50780836,
+        50775641,
+        50781605,
+        50728683,
+        50722008,
+        50780204,
+        50779419,
+        50765632
+      ]
+    },
+    "weather": {
+      "city": "New Delhi",
+      "actual_prev": 23.1,
+      "actual_prev_date": "2026-12-05",
+      "today": 23.9,
+      "forecast_next": 21.5,
+      "forecast_next_date": "2026-12-07"
+    }
+  },
+  "predictions": [
+    {
+      "id": "btc_up",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "momentum",
+      "family": "btc_up",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.6,
+      "basis": {
+        "today_usd": 46816,
+        "change_24h": 12.24
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "kp_storm",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "persistence",
+      "family": "kp_storm",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.7,
+      "basis": {
+        "today_max_kp": 3.33
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "quake_m5",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "base rate",
+      "family": "quake_m5",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.7,
+      "basis": {
+        "today_top": "Wikipedia:Featured_pictures"
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "hn_fade",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "decay",
+      "family": "hn_fade",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.88,
+      "basis": {
+        "top_id": 50781297,
+        "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.8,
+      "basis": {
+        "forecast_c": 21.5,
+        "for_date": "2026-12-07",
+        "city": "New Delhi"
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-08"
+    },
+    {
+      "id": "btc_up_ml",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "logistic regression",
+      "family": "btc_up",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.881,
+      "basis": {
+        "today_usd": 46816,
+        "change_24h": 12.24,
+        "model": {
+          "p_event": 0.1194,
+          "n_train": 130,
+          "fallback": null,
+          "features": [
+            12.24,
+            -12.082629107981225,
+            -21.093526149904772,
+            6.115371726992033
+          ],
+          "weights": [
+            -0.0909,
+            -0.0019,
+            0.0178,
+            -0.2946
+          ],
+          "bias": 0.0614
+        }
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "kp_storm_ml",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "logistic regression",
+      "family": "kp_storm",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.571,
+      "basis": {
+        "today_max_kp": 3.33,
+        "model": {
+          "p_event": 0.4295,
+          "n_train": 133,
+          "fallback": null,
+          "features": [
+            3.33,
+            3.22,
+            2.665714285714286,
+            3.33
+          ],
+          "weights": [
+            0.867,
+            -0.3754,
+            -0.1143,
+            0.4153
+          ],
+          "bias": -0.6072
+        }
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "quake_m5_ml",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "logistic regression",
+      "family": "quake_m5",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0,
+        "model": {
+          "p_event": 0.9926,
+          "n_train": 133,
+          "fallback": "laplace",
+          "features": [
+            5.6,
+            249.85714285714286,
+            5.928571428571429,
+            1.0
+          ]
+        }
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.675,
+      "basis": {
+        "today_top": "Wikipedia:Featured_pictures",
+        "model": {
+          "p_event": 0.6754,
+          "n_train": 123,
+          "fallback": null,
+          "features": [
+            3.0,
+            13.196839853080858,
+            0.5599093183462404,
+            0.0
+          ],
+          "weights": [
+            -0.2609,
+            -0.3585,
+            0.2006,
+            -0.2969
+          ],
+          "bias": 0.4197
+        }
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "hn_fade_ml",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "logistic regression",
+      "family": "hn_fade",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "top_id": 50781297,
+        "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "model": {
+          "p_event": 0.9902,
+          "n_train": 133,
+          "fallback": null,
+          "features": [
+            0.1,
+            4.0,
+            6.0
+          ],
+          "weights": [
+            0.463,
+            -0.2287,
+            0.0762
+          ],
+          "bias": 2.6168
+        }
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-07"
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.698,
+      "basis": {
+        "forecast_c": 21.5,
+        "for_date": "2026-12-07",
+        "city": "New Delhi",
+        "model": {
+          "p_event": 0.6978,
+          "n_train": 113,
+          "fallback": null,
+          "features": [
+            2.3999999999999986,
+            0.5766281297335404,
+            0.23333333333333192,
+            0.5
+          ],
+          "weights": [
+            -0.7003,
+            0.2491,
+            -0.338,
+            0.7884
+          ],
+          "bias": 2.7078
+        }
+      },
+      "made_on": "2026-12-06",
+      "resolve_on": "2026-12-08"
+    }
+  ]
+}
