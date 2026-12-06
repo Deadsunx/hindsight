@@ -36,9 +36,9 @@ test.
 <!-- LEDGER:START -->
 ### Standing — 2026-12-06
 
-**1050 right / 1380 settled (76%)** · Brier 0.149 · log loss 0.454 · 14 still open
+**1054 right / 1382 settled (76%)** · Brier 0.148 · log loss 0.450 · 14 still open
 
-Saying "50%" to all 1380 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
+Saying "50%" to all 1382 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
 
 | Call | Answered by | Settled | Right | Brier | Log loss |
 | --- | --- | --- | --- | --- | --- |
@@ -46,32 +46,32 @@ Saying "50%" to all 1380 of them instead would score Brier 0.250, log loss 0.693
 | Geomagnetic Kp will exceed 3 within the next 24 hours. | persistence | n=133 | 94/133 (71%) | 0.205 | 0.599 |
 | A magnitude 5.0+ earthquake will strike somewhere tomorrow. | base rate | n=133 | 133/133 (100%) | 0.003 | 0.055 |
 | Today's most-read Wikipedia article will still be #1 tomorrow. | persistence | n=123 | 69/123 (56%) | 0.252 | 0.699 |
-| The current #1 story on Hacker News will fall out of the top 10. | decay | n=133 | 123/133 (92%) | 0.071 | 0.278 |
-| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | trust the forecaster | n=113 | 103/113 (91%) | 0.093 | 0.346 |
+| The current #1 story on Hacker News will fall out of the top 10. | decay | n=133 | 124/133 (93%) | 0.066 | 0.263 |
+| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | trust the forecaster | n=114 | 104/114 (91%) | 0.093 | 0.345 |
 | Bitcoin will be higher tomorrow than it is today. | logistic regression | n=105 | 49/105 (47%) | 0.286 | 0.787 |
 | Geomagnetic Kp will exceed 3 within the next 24 hours. | logistic regression | n=108 | 78/108 (72%) | 0.208 | 0.624 |
 | A magnitude 5.0+ earthquake will strike somewhere tomorrow. | logistic regression | n=108 | 108/108 (100%) | 0.003 | 0.051 |
 | Today's most-read Wikipedia article will still be #1 tomorrow. | logistic regression | n=98 | 55/98 (56%) | 0.265 | 0.735 |
-| The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=108 | 100/108 (93%) | 0.070 | 0.274 |
-| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | logistic regression | n=87 | 78/87 (90%) | 0.089 | 0.323 |
-| _coin flip — the baseline_ | _50% to everything_ | n=1380 | _50%_ | _0.250_ | _0.693_ |
+| The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=108 | 101/108 (94%) | 0.062 | 0.248 |
+| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | logistic regression | n=88 | 79/88 (90%) | 0.088 | 0.321 |
+| _coin flip — the baseline_ | _50% to everything_ | n=1382 | _50%_ | _0.250_ | _0.693_ |
 
-_Sample is 1380 settled bets across 134 days. Nothing here is significant yet, and it is published daily precisely so that it becomes so._
+_Sample is 1382 settled bets across 134 days. Nothing here is significant yet, and it is published daily precisely so that it becomes so._
 
 **Open bets, placed today:**
 
-- **yes** — Bitcoin will be higher tomorrow than it is today. _(60% confident, momentum)_
+- **yes** — Bitcoin will be higher tomorrow than it is today. _(57% confident, momentum)_
 - **yes** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(70% confident, persistence)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, base rate)_
 - **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(70% confident, persistence)_
 - **yes** — The current #1 story on Hacker News will fall out of the top 10. _(88% confident, decay)_
 - **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(80% confident, trust the forecaster)_
-- **no** — Bitcoin will be higher tomorrow than it is today. _(88% confident, logistic regression)_
+- **no** — Bitcoin will be higher tomorrow than it is today. _(84% confident, logistic regression)_
 - **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(57% confident, logistic regression)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, logistic regression)_
 - **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(68% confident, logistic regression)_
-- **yes** — The current #1 story on Hacker News will fall out of the top 10. _(95% confident, logistic regression)_
-- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(70% confident, logistic regression)_
+- **yes** — The current #1 story on Hacker News will fall out of the top 10. _(94% confident, logistic regression)_
+- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(85% confident, logistic regression)_
 
 <!-- LEDGER:END -->
 
@@ -94,15 +94,15 @@ weather service**, which nobody publishes.
 <!-- VERDICT:START -->
 ## Where it does not beat the baseline
 
-Judged against the coin flip's Brier of 0.250, over 1380 settled bets:
+Judged against the coin flip's Brier of 0.250, over 1382 settled bets:
 
 - **Bitcoin will be higher tomorrow than it is today.** scores Brier **0.254** against the coin flip's 0.250 over n=131. It is worse than shrugging.
 - **Today's most-read Wikipedia article will still be #1 tomorrow.** scores Brier **0.252** against the coin flip's 0.250 over n=123. It is worse than shrugging.
 - **A magnitude 5.0+ earthquake will strike somewhere tomorrow.** is effectively one-sided: the event happened 100% of the time, so always calling the majority side would have scored 100% against this rule's 100%. Accuracy here measures the question, not the predictor.
-- **The current #1 story on Hacker News will fall out of the top 10.** is effectively one-sided: the event happened 92% of the time, so always calling the majority side would have scored 92% against this rule's 92%. Accuracy here measures the question, not the predictor.
+- **The current #1 story on Hacker News will fall out of the top 10.** is effectively one-sided: the event happened 93% of the time, so always calling the majority side would have scored 93% against this rule's 93%. Accuracy here measures the question, not the predictor.
 - **Tomorrow's high in New Delhi will land within 2°C of today's forecast.** is effectively one-sided: the event happened 91% of the time, so always calling the majority side would have scored 91% against this rule's 91%. Accuracy here measures the question, not the predictor.
 
-_Derived from the 1380 settled bets in the ledger on every run, not written by hand. At this sample size none of it is significant; it is published daily so that one day it might be._
+_Derived from the 1382 settled bets in the ledger on every run, not written by hand. At this sample size none of it is significant; it is published daily so that one day it might be._
 
 <!-- VERDICT:END -->
 

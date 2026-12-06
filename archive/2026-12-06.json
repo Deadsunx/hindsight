@@ -1,19 +1,19 @@
 {
   "date": "2026-12-06",
-  "fetched_at": "2026-12-06T12:52:39.293850+00:00",
+  "fetched_at": "2026-12-06T22:31:49.024120+00:00",
   "observations": {
     "btc": {
-      "usd": 46816,
-      "usd_24h_change": 12.24
+      "usd": 46084,
+      "usd_24h_change": 5.41
     },
     "kp": {
       "max_kp": 3.33,
-      "latest_kp": 0.67,
+      "latest_kp": 1.67,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.6,
-      "count": 240,
+      "count": 229,
       "strongest_place": "D'Entrecasteaux Islands region"
     },
     "wiki": {
@@ -22,28 +22,28 @@
       "for_date": "2026-12-05"
     },
     "hn": {
-      "top_id": 50781297,
-      "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+      "top_id": 50784883,
+      "top_title": "Making open-source models reliable research assistants for mathematicians",
       "top10": [
-        50781297,
-        50781892,
-        50780836,
-        50775641,
-        50781605,
-        50728683,
-        50722008,
-        50780204,
-        50779419,
-        50765632
+        50784883,
+        50788058,
+        50785014,
+        50785772,
+        50787332,
+        50716851,
+        50783703,
+        50787125,
+        50784058,
+        50736518
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 23.1,
-      "actual_prev_date": "2026-12-05",
-      "today": 23.9,
-      "forecast_next": 21.5,
-      "forecast_next_date": "2026-12-07"
+      "actual_prev": 23.9,
+      "actual_prev_date": "2026-12-06",
+      "today": 21.5,
+      "forecast_next": 22.6,
+      "forecast_next_date": "2026-12-08"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.6,
+      "confidence": 0.574,
       "basis": {
-        "today_usd": 46816,
-        "change_24h": 12.24
+        "today_usd": 46084,
+        "change_24h": 5.41
       },
       "made_on": "2026-12-06",
       "resolve_on": "2026-12-07"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50781297,
-        "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384"
+        "top_id": 50784883,
+        "top_title": "Making open-source models reliable research assistants for mathematicians"
       },
       "made_on": "2026-12-06",
       "resolve_on": "2026-12-07"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 21.5,
-        "for_date": "2026-12-07",
+        "forecast_c": 22.6,
+        "for_date": "2026-12-08",
         "city": "New Delhi"
       },
       "made_on": "2026-12-06",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.881,
+      "confidence": 0.842,
       "basis": {
-        "today_usd": 46816,
-        "change_24h": 12.24,
+        "today_usd": 46084,
+        "change_24h": 5.41,
         "model": {
-          "p_event": 0.1194,
+          "p_event": 0.1579,
           "n_train": 130,
           "fallback": null,
           "features": [
-            12.24,
-            -12.082629107981225,
-            -21.093526149904772,
-            6.115371726992033
+            5.41,
+            -13.457276995305168,
+            -22.327282533582782,
+            5.841525636506643
           ],
           "weights": [
             -0.0909,
@@ -216,7 +216,7 @@
           "fallback": "laplace",
           "features": [
             5.6,
-            249.85714285714286,
+            248.28571428571428,
             5.928571428571429,
             1.0
           ]
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.945,
       "basis": {
-        "top_id": 50781297,
-        "top_title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+        "top_id": 50784883,
+        "top_title": "Making open-source models reliable research assistants for mathematicians",
         "model": {
-          "p_event": 0.9902,
+          "p_event": 0.9455,
           "n_train": 133,
           "fallback": null,
           "features": [
-            0.1,
-            4.0,
+            0.0,
+            11.0,
             6.0
           ],
           "weights": [
-            0.463,
-            -0.2287,
-            0.0762
+            0.4341,
+            -0.2173,
+            0.1928
           ],
-          "bias": 2.6168
+          "bias": 2.7377
         }
       },
       "made_on": "2026-12-06",
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.698,
+      "confidence": 0.85,
       "basis": {
-        "forecast_c": 21.5,
-        "for_date": "2026-12-07",
+        "forecast_c": 22.6,
+        "for_date": "2026-12-08",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.6978,
-          "n_train": 113,
+          "p_event": 0.8501,
+          "n_train": 114,
           "fallback": null,
           "features": [
-            2.3999999999999986,
-            0.5766281297335404,
+            1.1000000000000014,
+            0.618142378421024,
             0.23333333333333192,
             0.5
           ],
           "weights": [
-            -0.7003,
-            0.2491,
-            -0.338,
-            0.7884
+            -0.7057,
+            0.2432,
+            -0.3459,
+            0.7866
           ],
-          "bias": 2.7078
+          "bias": 2.7142
         }
       },
       "made_on": "2026-12-06",
