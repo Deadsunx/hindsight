@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-06",
-  "fetched_at": "2026-12-06T22:31:49.024120+00:00",
+  "date": "2026-12-07",
+  "fetched_at": "2026-12-07T14:40:33.813595+00:00",
   "observations": {
     "btc": {
-      "usd": 46084,
-      "usd_24h_change": 5.41
+      "usd": 46331,
+      "usd_24h_change": 0.12
     },
     "kp": {
-      "max_kp": 3.33,
+      "max_kp": 3.0,
       "latest_kp": 1.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.6,
-      "count": 229,
-      "strongest_place": "D'Entrecasteaux Islands region"
+      "max_mag": 5.2,
+      "count": 218,
+      "strongest_place": "57 km NW of Baa, Indonesia"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 538659,
-      "for_date": "2026-12-05"
+      "views": 546550,
+      "for_date": "2026-12-06"
     },
     "hn": {
-      "top_id": 50784883,
-      "top_title": "Making open-source models reliable research assistants for mathematicians",
+      "top_id": 50793983,
+      "top_title": "RCE Exploit in TeamViewer",
       "top10": [
-        50784883,
-        50788058,
-        50785014,
-        50785772,
-        50787332,
-        50716851,
-        50783703,
-        50787125,
-        50784058,
-        50736518
+        50793983,
+        50793627,
+        50794140,
+        50792971,
+        50753954,
+        50795410,
+        50723401,
+        50724117,
+        50761432,
+        50792109
       ]
     },
     "weather": {
@@ -42,7 +42,7 @@
       "actual_prev": 23.9,
       "actual_prev_date": "2026-12-06",
       "today": 21.5,
-      "forecast_next": 22.6,
+      "forecast_next": 22.2,
       "forecast_next_date": "2026-12-08"
     }
   },
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.574,
+      "confidence": 0.521,
       "basis": {
-        "today_usd": 46084,
-        "change_24h": 5.41
+        "today_usd": 46331,
+        "change_24h": 0.12
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "kp_storm",
@@ -68,13 +68,13 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.33
+        "today_max_kp": 3.0
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50784883,
-        "top_title": "Making open-source models reliable research assistants for mathematicians"
+        "top_id": 50793983,
+        "top_title": "RCE Exploit in TeamViewer"
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.6,
+        "forecast_c": 22.2,
         "for_date": "2026-12-08",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-08"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-09"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.842,
+      "confidence": 0.65,
       "basis": {
-        "today_usd": 46084,
-        "change_24h": 5.41,
+        "today_usd": 46331,
+        "change_24h": 0.12,
         "model": {
-          "p_event": 0.1579,
-          "n_train": 130,
+          "p_event": 0.3499,
+          "n_train": 131,
           "fallback": null,
           "features": [
-            5.41,
-            -13.457276995305168,
-            -22.327282533582782,
-            5.841525636506643
+            0.12,
+            1.0843478640310655,
+            -21.683936510083,
+            5.9071678082746475
           ],
           "weights": [
-            -0.0909,
-            -0.0019,
-            0.0178,
-            -0.2946
+            0.0677,
+            -0.0637,
+            -0.0752,
+            -0.1874
           ],
-          "bias": 0.0614
+          "bias": 0.0764
         }
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.571,
+      "confidence": 0.651,
       "basis": {
-        "today_max_kp": 3.33,
+        "today_max_kp": 3.0,
         "model": {
-          "p_event": 0.4295,
-          "n_train": 133,
+          "p_event": 0.3494,
+          "n_train": 134,
           "fallback": null,
           "features": [
-            3.33,
-            3.22,
+            3.0,
+            3.11,
             2.665714285714286,
-            3.33
+            3.0
           ],
           "weights": [
-            0.867,
-            -0.3754,
-            -0.1143,
-            0.4153
+            0.8641,
+            -0.3882,
+            -0.0973,
+            0.4131
           ],
-          "bias": -0.6072
+          "bias": -0.621
         }
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9926,
-          "n_train": 133,
+          "n_train": 134,
           "fallback": "laplace",
           "features": [
-            5.6,
-            248.28571428571428,
-            5.928571428571429,
+            5.2,
+            241.42857142857142,
+            5.614285714285714,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.675,
+      "confidence": 0.646,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6754,
-          "n_train": 123,
+          "p_event": 0.6458,
+          "n_train": 124,
           "fallback": null,
           "features": [
-            3.0,
-            13.196839853080858,
-            0.5599093183462404,
+            4.0,
+            13.211382903379077,
+            0.5658281699118761,
             0.0
           ],
           "weights": [
-            -0.2609,
-            -0.3585,
-            0.2006,
-            -0.2969
+            -0.2682,
+            -0.3681,
+            0.2025,
+            -0.3091
           ],
-          "bias": 0.4197
+          "bias": 0.434
         }
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.945,
+      "confidence": 0.906,
       "basis": {
-        "top_id": 50784883,
-        "top_title": "Making open-source models reliable research assistants for mathematicians",
+        "top_id": 50793983,
+        "top_title": "RCE Exploit in TeamViewer",
         "model": {
-          "p_event": 0.9455,
-          "n_train": 133,
+          "p_event": 0.9063,
+          "n_train": 134,
           "fallback": null,
           "features": [
             0.0,
             11.0,
-            6.0
+            0.0
           ],
           "weights": [
-            0.4341,
-            -0.2173,
-            0.1928
+            0.4321,
+            -0.2162,
+            0.2033
           ],
-          "bias": 2.7377
+          "bias": 2.7467
         }
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-07"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-08"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,20 +295,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.85,
+      "confidence": 0.834,
       "basis": {
-        "forecast_c": 22.6,
+        "forecast_c": 22.2,
         "for_date": "2026-12-08",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8501,
+          "p_event": 0.8344,
           "n_train": 114,
           "fallback": null,
           "features": [
-            1.1000000000000014,
-            0.618142378421024,
-            0.23333333333333192,
-            0.5
+            0.6999999999999993,
+            0.484148737476408,
+            0.06666666666666525,
+            0.09999999999999787
           ],
           "weights": [
             -0.7057,
@@ -319,8 +319,8 @@
           "bias": 2.7142
         }
       },
-      "made_on": "2026-12-06",
-      "resolve_on": "2026-12-08"
+      "made_on": "2026-12-07",
+      "resolve_on": "2026-12-09"
     }
   ]
 }
