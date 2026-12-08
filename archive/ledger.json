@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-08T04:43:43.209591+00:00",
+  "updated": "2026-12-08T15:09:39.839326+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -410,11 +410,11 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.525,
+      "call": true,
+      "confidence": 0.52,
       "basis": {
-        "today_usd": 47141,
-        "change_24h": -0.48
+        "today_usd": 46825,
+        "change_24h": 0.01
       },
       "made_on": "2026-12-08",
       "resolve_on": "2026-12-09"
@@ -428,7 +428,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.0
+        "today_max_kp": 2.67
       },
       "made_on": "2026-12-08",
       "resolve_on": "2026-12-09"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50800677,
-        "top_title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11"
+        "top_id": 50807594,
+        "top_title": "HashiCorp Has Been Breached"
       },
       "made_on": "2026-12-08",
       "resolve_on": "2026-12-09"
@@ -485,7 +485,7 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.1,
+        "forecast_c": 23.2,
         "for_date": "2026-12-09",
         "city": "New Delhi"
       },
@@ -499,19 +499,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.567,
+      "confidence": 0.572,
       "basis": {
-        "today_usd": 47141,
-        "change_24h": -0.48,
+        "today_usd": 46825,
+        "change_24h": 0.01,
         "model": {
-          "p_event": 0.5674,
+          "p_event": 0.5723,
           "n_train": 132,
           "fallback": null,
           "features": [
-            -0.48,
-            7.8001372055796825,
-            -21.718698106941215,
-            6.010628929265645
+            0.01,
+            7.077521152526867,
+            -22.243440717369644,
+            5.96282650366089
           ],
           "weights": [
             0.059,
@@ -532,17 +532,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.689,
+      "confidence": 0.726,
       "basis": {
-        "today_max_kp": 3.0,
+        "today_max_kp": 2.67,
         "model": {
-          "p_event": 0.3108,
+          "p_event": 0.2738,
           "n_train": 135,
           "fallback": null,
           "features": [
+            2.67,
             3.0,
-            3.11,
-            2.855714285714286,
+            2.8085714285714287,
             2.67
           ],
           "weights": [
@@ -573,7 +573,7 @@
           "fallback": "laplace",
           "features": [
             5.0,
-            239.42857142857142,
+            238.71428571428572,
             5.614285714285714,
             1.0
           ]
@@ -623,8 +623,8 @@
       "call": true,
       "confidence": 0.916,
       "basis": {
-        "top_id": 50800677,
-        "top_title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+        "top_id": 50807594,
+        "top_title": "HashiCorp Has Been Breached",
         "model": {
           "p_event": 0.9162,
           "n_train": 135,
@@ -652,17 +652,17 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.926,
+      "confidence": 0.881,
       "basis": {
-        "forecast_c": 22.1,
+        "forecast_c": 23.2,
         "for_date": "2026-12-09",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.926,
+          "p_event": 0.8808,
           "n_train": 115,
           "fallback": null,
           "features": [
-            0.10000000000000142,
+            0.8999999999999986,
             0.6682065548915243,
             0.17499999999999893,
             0.5
