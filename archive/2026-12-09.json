@@ -1,48 +1,48 @@
 {
   "date": "2026-12-09",
-  "fetched_at": "2026-12-09T01:30:43.844916+00:00",
+  "fetched_at": "2026-12-09T17:37:18.267167+00:00",
   "observations": {
     "btc": {
-      "usd": 47421,
-      "usd_24h_change": 1.1
+      "usd": 50447,
+      "usd_24h_change": 7.57
     },
     "kp": {
       "max_kp": 2.0,
-      "latest_kp": 0.67,
+      "latest_kp": 2.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.4,
-      "count": 241,
-      "strongest_place": "262 km SE of Attu Station, Alaska"
+      "max_mag": 5.9,
+      "count": 260,
+      "strongest_place": "western Indian-Antarctic Ridge"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 546746,
-      "for_date": "2026-12-07"
+      "views": 556765,
+      "for_date": "2026-12-08"
     },
     "hn": {
-      "top_id": 50810966,
-      "top_title": "Nano Banana 3",
+      "top_id": 50823377,
+      "top_title": "Theta. The first foundation model of neural networks",
       "top10": [
+        50823377,
+        50822944,
+        50818064,
+        50818663,
+        50774622,
+        50822639,
         50810966,
-        50813672,
-        50813095,
-        50809071,
-        50810899,
-        50765947,
-        50814491,
-        50804628,
-        50773150,
-        50816784
+        50825328,
+        50780575,
+        50823972
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 22.3,
       "actual_prev_date": "2026-12-08",
-      "today": 22.8,
-      "forecast_next": 24.1,
+      "today": 23.3,
+      "forecast_next": 23.3,
       "forecast_next_date": "2026-12-10"
     }
   },
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.531,
+      "confidence": 0.596,
       "basis": {
-        "today_usd": 47421,
-        "change_24h": 1.1
+        "today_usd": 50447,
+        "change_24h": 7.57
       },
       "made_on": "2026-12-09",
       "resolve_on": "2026-12-10"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50810966,
-        "top_title": "Nano Banana 3"
+        "top_id": 50823377,
+        "top_title": "Theta. The first foundation model of neural networks"
       },
       "made_on": "2026-12-09",
       "resolve_on": "2026-12-10"
@@ -128,7 +128,7 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 24.1,
+        "forecast_c": 23.3,
         "for_date": "2026-12-10",
         "city": "New Delhi"
       },
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.667,
+      "confidence": 0.684,
       "basis": {
-        "today_usd": 47421,
-        "change_24h": 1.1,
+        "today_usd": 50447,
+        "change_24h": 7.57,
         "model": {
-          "p_event": 0.6666,
+          "p_event": 0.6845,
           "n_train": 133,
           "fallback": null,
           "features": [
-            1.1,
-            2.9012238520961686,
-            -20.827768131427803,
-            6.044144243188536
+            7.57,
+            9.467494141133592,
+            -15.775677841592096,
+            6.759540886713825
           ],
           "weights": [
             0.043,
@@ -215,9 +215,9 @@
           "n_train": 136,
           "fallback": "laplace",
           "features": [
-            5.4,
-            241.42857142857142,
-            5.628571428571428,
+            5.9,
+            244.14285714285714,
+            5.7,
             1.0
           ]
         }
@@ -232,26 +232,26 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.63,
+      "confidence": 0.604,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6296,
-          "n_train": 125,
+          "p_event": 0.6037,
+          "n_train": 126,
           "fallback": null,
           "features": [
-            5.0,
-            13.211741451555511,
-            0.7379784650822614,
+            6.0,
+            13.229900322919521,
+            0.7500527317753981,
             0.0
           ],
           "weights": [
-            -0.2638,
-            -0.3717,
-            0.1994,
-            -0.3139
+            -0.2464,
+            -0.3691,
+            0.1912,
+            -0.31
           ],
-          "bias": 0.4478
+          "bias": 0.4611
         }
       },
       "made_on": "2026-12-09",
@@ -266,8 +266,8 @@
       "call": true,
       "confidence": 0.924,
       "basis": {
-        "top_id": 50810966,
-        "top_title": "Nano Banana 3",
+        "top_id": 50823377,
+        "top_title": "Theta. The first foundation model of neural networks",
         "model": {
           "p_event": 0.9241,
           "n_train": 136,
@@ -295,17 +295,17 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.862,
+      "confidence": 0.937,
       "basis": {
-        "forecast_c": 24.1,
+        "forecast_c": 23.3,
         "for_date": "2026-12-10",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8619,
+          "p_event": 0.937,
           "n_train": 117,
           "fallback": null,
           "features": [
-            1.3000000000000007,
+            0.0,
             0.6887670143089022,
             0.2,
             0.5
