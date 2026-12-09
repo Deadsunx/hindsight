@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-08",
-  "fetched_at": "2026-12-08T15:09:38.216493+00:00",
+  "date": "2026-12-09",
+  "fetched_at": "2026-12-09T01:30:43.844916+00:00",
   "observations": {
     "btc": {
-      "usd": 46825,
-      "usd_24h_change": 0.01
+      "usd": 47421,
+      "usd_24h_change": 1.1
     },
     "kp": {
-      "max_kp": 2.67,
-      "latest_kp": 1.67,
+      "max_kp": 2.0,
+      "latest_kp": 0.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5,
-      "count": 228,
-      "strongest_place": "120 km SSW of Kokopo, Papua New Guinea"
+      "max_mag": 5.4,
+      "count": 241,
+      "strongest_place": "262 km SE of Attu Station, Alaska"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-07"
     },
     "hn": {
-      "top_id": 50807594,
-      "top_title": "HashiCorp Has Been Breached",
+      "top_id": 50810966,
+      "top_title": "Nano Banana 3",
       "top10": [
-        50807594,
-        50805617,
-        50807349,
-        50807506,
-        50778436,
-        50798828,
-        50775173,
-        50800677,
-        50797973,
-        50805459
+        50810966,
+        50813672,
+        50813095,
+        50809071,
+        50810899,
+        50765947,
+        50814491,
+        50804628,
+        50773150,
+        50816784
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 21.5,
-      "actual_prev_date": "2026-12-07",
-      "today": 22.3,
-      "forecast_next": 23.2,
-      "forecast_next_date": "2026-12-09"
+      "actual_prev": 22.3,
+      "actual_prev_date": "2026-12-08",
+      "today": 22.8,
+      "forecast_next": 24.1,
+      "forecast_next_date": "2026-12-10"
     }
   },
   "predictions": [
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.52,
+      "confidence": 0.531,
       "basis": {
-        "today_usd": 46825,
-        "change_24h": 0.01
+        "today_usd": 47421,
+        "change_24h": 1.1
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.67
+        "today_max_kp": 2.0
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50807594,
-        "top_title": "HashiCorp Has Been Breached"
+        "top_id": 50810966,
+        "top_title": "Nano Banana 3"
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 23.2,
-        "for_date": "2026-12-09",
+        "forecast_c": 24.1,
+        "for_date": "2026-12-10",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.572,
+      "confidence": 0.667,
       "basis": {
-        "today_usd": 46825,
-        "change_24h": 0.01,
+        "today_usd": 47421,
+        "change_24h": 1.1,
         "model": {
-          "p_event": 0.5723,
-          "n_train": 132,
+          "p_event": 0.6666,
+          "n_train": 133,
           "fallback": null,
           "features": [
-            0.01,
-            7.077521152526867,
-            -22.243440717369644,
-            5.96282650366089
+            1.1,
+            2.9012238520961686,
+            -20.827768131427803,
+            6.044144243188536
           ],
           "weights": [
-            0.059,
-            0.0693,
-            -0.2068,
-            -0.1049
+            0.043,
+            0.1641,
+            -0.2923,
+            -0.0604
           ],
-          "bias": 0.0909
+          "bias": 0.1058
         }
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.726,
+      "confidence": 0.837,
       "basis": {
-        "today_max_kp": 2.67,
+        "today_max_kp": 2.0,
         "model": {
-          "p_event": 0.2738,
-          "n_train": 135,
+          "p_event": 0.1629,
+          "n_train": 136,
           "fallback": null,
           "features": [
-            2.67,
-            3.0,
+            2.0,
+            2.5566666666666666,
             2.8085714285714287,
-            2.67
+            1.67
           ],
           "weights": [
-            0.8649,
-            -0.3992,
-            -0.0847,
-            0.414
+            0.8679,
+            -0.4058,
+            -0.0797,
+            0.4166
           ],
-          "bias": -0.6347
+          "bias": -0.6484
         }
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9927,
-          "n_train": 135,
+          "p_event": 0.9928,
+          "n_train": 136,
           "fallback": "laplace",
           "features": [
-            5.0,
-            238.71428571428572,
-            5.614285714285714,
+            5.4,
+            241.42857142857142,
+            5.628571428571428,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,17 +232,17 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.617,
+      "confidence": 0.63,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6171,
+          "p_event": 0.6296,
           "n_train": 125,
           "fallback": null,
           "features": [
             5.0,
             13.211741451555511,
-            0.5638293029561828,
+            0.7379784650822614,
             0.0
           ],
           "weights": [
@@ -254,8 +254,8 @@
           "bias": 0.4478
         }
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.916,
+      "confidence": 0.924,
       "basis": {
-        "top_id": 50807594,
-        "top_title": "HashiCorp Has Been Breached",
+        "top_id": 50810966,
+        "top_title": "Nano Banana 3",
         "model": {
-          "p_event": 0.9162,
-          "n_train": 135,
+          "p_event": 0.9241,
+          "n_train": 136,
           "fallback": null,
           "features": [
             0.0,
             11.0,
-            1.0
+            2.0
           ],
           "weights": [
-            0.4307,
-            -0.2158,
-            0.191
+            0.4291,
+            -0.2151,
+            0.1837
           ],
-          "bias": 2.7519
+          "bias": 2.7579
         }
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-09"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-10"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,32 +295,32 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.881,
+      "confidence": 0.862,
       "basis": {
-        "forecast_c": 23.2,
-        "for_date": "2026-12-09",
+        "forecast_c": 24.1,
+        "for_date": "2026-12-10",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8808,
-          "n_train": 115,
+          "p_event": 0.8619,
+          "n_train": 117,
           "fallback": null,
           "features": [
-            0.8999999999999986,
-            0.6682065548915243,
-            0.17499999999999893,
+            1.3000000000000007,
+            0.6887670143089022,
+            0.2,
             0.5
           ],
           "weights": [
-            -0.7027,
-            0.2309,
-            -0.3606,
-            0.7779
+            -0.7079,
+            0.2094,
+            -0.3776,
+            0.7604
           ],
-          "bias": 2.7142
+          "bias": 2.7194
         }
       },
-      "made_on": "2026-12-08",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-09",
+      "resolve_on": "2026-12-11"
     }
   ]
 }
