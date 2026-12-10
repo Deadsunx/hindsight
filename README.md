@@ -36,31 +36,31 @@ test.
 <!-- LEDGER:START -->
 ### Standing — 2026-12-10
 
-**1095 right / 1428 settled (77%)** · Brier 0.146 · log loss 0.447 · 14 still open
+**1097 right / 1430 settled (77%)** · Brier 0.146 · log loss 0.446 · 12 still open
 
-Saying "50%" to all 1428 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
+Saying "50%" to all 1430 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
 
 | Call | Answered by | Settled | Right | Brier | Log loss |
 | --- | --- | --- | --- | --- | --- |
 | Bitcoin will be higher tomorrow than it is today. | momentum | n=135 | 63/135 (47%) | 0.254 | 0.701 |
 | Geomagnetic Kp will exceed 3 within the next 24 hours. | persistence | n=137 | 97/137 (71%) | 0.203 | 0.596 |
 | A magnitude 5.0+ earthquake will strike somewhere tomorrow. | base rate | n=137 | 137/137 (100%) | 0.003 | 0.054 |
-| Today's most-read Wikipedia article will still be #1 tomorrow. | persistence | n=126 | 72/126 (57%) | 0.248 | 0.690 |
+| Today's most-read Wikipedia article will still be #1 tomorrow. | persistence | n=127 | 73/127 (57%) | 0.247 | 0.688 |
 | The current #1 story on Hacker News will fall out of the top 10. | decay | n=137 | 128/137 (93%) | 0.064 | 0.259 |
 | Tomorrow's high in New Delhi will land within 2°C of today's forecast. | trust the forecaster | n=118 | 108/118 (92%) | 0.091 | 0.341 |
 | Bitcoin will be higher tomorrow than it is today. | logistic regression | n=109 | 50/109 (46%) | 0.292 | 0.800 |
 | Geomagnetic Kp will exceed 3 within the next 24 hours. | logistic regression | n=112 | 82/112 (73%) | 0.204 | 0.615 |
 | A magnitude 5.0+ earthquake will strike somewhere tomorrow. | logistic regression | n=112 | 112/112 (100%) | 0.003 | 0.051 |
-| Today's most-read Wikipedia article will still be #1 tomorrow. | logistic regression | n=101 | 58/101 (57%) | 0.261 | 0.726 |
+| Today's most-read Wikipedia article will still be #1 tomorrow. | logistic regression | n=102 | 59/102 (58%) | 0.260 | 0.724 |
 | The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=112 | 105/112 (94%) | 0.060 | 0.242 |
-| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | logistic regression | n=92 | 83/92 (90%) | 0.085 | 0.314 |
-| _coin flip — the baseline_ | _50% to everything_ | n=1428 | _50%_ | _0.250_ | _0.693_ |
+| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | logistic regression | n=92 | 83/92 (90%) | 0.085 | 0.313 |
+| _coin flip — the baseline_ | _50% to everything_ | n=1430 | _50%_ | _0.250_ | _0.693_ |
 
-_Sample is 1428 settled bets across 138 days. Nothing here is significant yet, and it is published daily precisely so that it becomes so._
+_Sample is 1430 settled bets across 138 days. Nothing here is significant yet, and it is published daily precisely so that it becomes so._
 
 **Open bets, placed today:**
 
-- **yes** — Bitcoin will be higher tomorrow than it is today. _(54% confident, momentum)_
+- **no** — Bitcoin will be higher tomorrow than it is today. _(57% confident, momentum)_
 - **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(78% confident, persistence)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, base rate)_
 - **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(70% confident, persistence)_
@@ -69,9 +69,9 @@ _Sample is 1428 settled bets across 138 days. Nothing here is significant yet, a
 - **no** — Bitcoin will be higher tomorrow than it is today. _(57% confident, logistic regression)_
 - **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(75% confident, logistic regression)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, logistic regression)_
-- **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(62% confident, logistic regression)_
+- **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(61% confident, logistic regression)_
 - **yes** — The current #1 story on Hacker News will fall out of the top 10. _(93% confident, logistic regression)_
-- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(87% confident, logistic regression)_
+- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(59% confident, logistic regression)_
 
 <!-- LEDGER:END -->
 
@@ -94,14 +94,14 @@ weather service**, which nobody publishes.
 <!-- VERDICT:START -->
 ## Where it does not beat the baseline
 
-Judged against the coin flip's Brier of 0.250, over 1428 settled bets:
+Judged against the coin flip's Brier of 0.250, over 1430 settled bets:
 
 - **Bitcoin will be higher tomorrow than it is today.** scores Brier **0.254** against the coin flip's 0.250 over n=135. It is worse than shrugging.
 - **A magnitude 5.0+ earthquake will strike somewhere tomorrow.** is effectively one-sided: the event happened 100% of the time, so always calling the majority side would have scored 100% against this rule's 100%. Accuracy here measures the question, not the predictor.
 - **The current #1 story on Hacker News will fall out of the top 10.** is effectively one-sided: the event happened 93% of the time, so always calling the majority side would have scored 93% against this rule's 93%. Accuracy here measures the question, not the predictor.
 - **Tomorrow's high in New Delhi will land within 2°C of today's forecast.** is effectively one-sided: the event happened 92% of the time, so always calling the majority side would have scored 92% against this rule's 92%. Accuracy here measures the question, not the predictor.
 
-_Derived from the 1428 settled bets in the ledger on every run, not written by hand. At this sample size none of it is significant; it is published daily so that one day it might be._
+_Derived from the 1430 settled bets in the ledger on every run, not written by hand. At this sample size none of it is significant; it is published daily so that one day it might be._
 
 <!-- VERDICT:END -->
 

@@ -1,10 +1,10 @@
 {
   "date": "2026-12-10",
-  "fetched_at": "2026-12-10T06:00:18.831667+00:00",
+  "fetched_at": "2026-12-10T19:12:39.966464+00:00",
   "observations": {
     "btc": {
-      "usd": 48604,
-      "usd_24h_change": 2.21
+      "usd": 47457,
+      "usd_24h_change": -4.64
     },
     "kp": {
       "max_kp": 2.67,
@@ -12,38 +12,38 @@
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.9,
-      "count": 216,
-      "strongest_place": "western Indian-Antarctic Ridge"
+      "max_mag": 5.1,
+      "count": 227,
+      "strongest_place": "Pulau Pulau Tanimbar, Indonesia"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 556765,
-      "for_date": "2026-12-08"
+      "views": 554860,
+      "for_date": "2026-12-09"
     },
     "hn": {
-      "top_id": 50832741,
-      "top_title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+      "top_id": 50841026,
+      "top_title": "Gemini Transcribe 1",
       "top10": [
-        50832741,
-        50833569,
-        50826306,
-        50831882,
-        50807851,
-        50829167,
-        50831338,
-        50804005,
-        50833907,
-        50833479
+        50841026,
+        50836606,
+        50837516,
+        50838361,
+        50837118,
+        50836021,
+        50798046,
+        50821619,
+        50842243,
+        50842022
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 23.3,
-      "actual_prev_date": "2026-12-09",
-      "today": 23.5,
-      "forecast_next": 24.7,
-      "forecast_next_date": "2026-12-11"
+      "actual_prev": 24.0,
+      "actual_prev_date": "2026-12-10",
+      "today": 24.5,
+      "forecast_next": 21.0,
+      "forecast_next_date": "2026-12-12"
     }
   },
   "predictions": [
@@ -53,11 +53,11 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.542,
+      "call": false,
+      "confidence": 0.566,
       "basis": {
-        "today_usd": 48604,
-        "change_24h": 2.21
+        "today_usd": 47457,
+        "change_24h": -4.64
       },
       "made_on": "2026-12-10",
       "resolve_on": "2026-12-11"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50832741,
-        "top_title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
+        "top_id": 50841026,
+        "top_title": "Gemini Transcribe 1"
       },
       "made_on": "2026-12-10",
       "resolve_on": "2026-12-11"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 24.7,
-        "for_date": "2026-12-11",
+        "forecast_c": 21.0,
+        "for_date": "2026-12-12",
         "city": "New Delhi"
       },
       "made_on": "2026-12-10",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.566,
+      "confidence": 0.567,
       "basis": {
-        "today_usd": 48604,
-        "change_24h": 2.21,
+        "today_usd": 47457,
+        "change_24h": -4.64,
         "model": {
-          "p_event": 0.434,
+          "p_event": 0.4328,
           "n_train": 134,
           "fallback": null,
           "features": [
-            2.21,
-            4.90600246055557,
-            -8.724882629107977,
-            6.6795699646213045
+            -4.64,
+            2.4303382184714284,
+            -10.878873239436615,
+            6.775082238381032
           ],
           "weights": [
             0.0018,
@@ -215,9 +215,9 @@
           "n_train": 137,
           "fallback": "laplace",
           "features": [
-            5.9,
-            245.28571428571428,
-            5.728571428571429,
+            5.1,
+            246.85714285714286,
+            5.614285714285714,
             1.0
           ]
         }
@@ -232,26 +232,26 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.622,
+      "confidence": 0.609,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.622,
-          "n_train": 126,
+          "p_event": 0.609,
+          "n_train": 127,
           "fallback": null,
           "features": [
-            6.0,
-            13.229900322919521,
-            1.0123565341960656,
+            7.0,
+            13.22647291091017,
+            1.0093921847874674,
             0.0
           ],
           "weights": [
-            -0.2464,
-            -0.3691,
-            0.1912,
-            -0.31
+            -0.2183,
+            -0.3694,
+            0.1892,
+            -0.2987
           ],
-          "bias": 0.4611
+          "bias": 0.4741
         }
       },
       "made_on": "2026-12-10",
@@ -266,8 +266,8 @@
       "call": true,
       "confidence": 0.931,
       "basis": {
-        "top_id": 50832741,
-        "top_title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
+        "top_id": 50841026,
+        "top_title": "Gemini Transcribe 1",
         "model": {
           "p_event": 0.9308,
           "n_train": 137,
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.874,
+      "confidence": 0.592,
       "basis": {
-        "forecast_c": 24.7,
-        "for_date": "2026-12-11",
+        "forecast_c": 21.0,
+        "for_date": "2026-12-12",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.874,
+          "p_event": 0.5915,
           "n_train": 118,
           "fallback": null,
           "features": [
-            1.1999999999999993,
-            0.6943342134735978,
-            0.2000000000000007,
+            3.5,
+            0.7657675887630656,
+            0.22500000000000053,
             0.5
           ],
           "weights": [
-            -0.7096,
-            0.2027,
-            -0.3889,
-            0.7596
+            -0.714,
+            0.2054,
+            -0.3833,
+            0.7606
           ],
-          "bias": 2.725
+          "bias": 2.7277
         }
       },
       "made_on": "2026-12-10",
