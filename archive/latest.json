@@ -1,19 +1,19 @@
 {
-  "date": "2026-12-09",
-  "fetched_at": "2026-12-09T17:37:18.267167+00:00",
+  "date": "2026-12-10",
+  "fetched_at": "2026-12-10T06:00:18.831667+00:00",
   "observations": {
     "btc": {
-      "usd": 50447,
-      "usd_24h_change": 7.57
+      "usd": 48604,
+      "usd_24h_change": 2.21
     },
     "kp": {
-      "max_kp": 2.0,
+      "max_kp": 2.67,
       "latest_kp": 2.0,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.9,
-      "count": 260,
+      "count": 216,
       "strongest_place": "western Indian-Antarctic Ridge"
     },
     "wiki": {
@@ -22,28 +22,28 @@
       "for_date": "2026-12-08"
     },
     "hn": {
-      "top_id": 50823377,
-      "top_title": "Theta. The first foundation model of neural networks",
+      "top_id": 50832741,
+      "top_title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
       "top10": [
-        50823377,
-        50822944,
-        50818064,
-        50818663,
-        50774622,
-        50822639,
-        50810966,
-        50825328,
-        50780575,
-        50823972
+        50832741,
+        50833569,
+        50826306,
+        50831882,
+        50807851,
+        50829167,
+        50831338,
+        50804005,
+        50833907,
+        50833479
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 22.3,
-      "actual_prev_date": "2026-12-08",
-      "today": 23.3,
-      "forecast_next": 23.3,
-      "forecast_next_date": "2026-12-10"
+      "actual_prev": 23.3,
+      "actual_prev_date": "2026-12-09",
+      "today": 23.5,
+      "forecast_next": 24.7,
+      "forecast_next_date": "2026-12-11"
     }
   },
   "predictions": [
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.596,
+      "confidence": 0.542,
       "basis": {
-        "today_usd": 50447,
-        "change_24h": 7.57
+        "today_usd": 48604,
+        "change_24h": 2.21
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.0
+        "today_max_kp": 2.67
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50823377,
-        "top_title": "Theta. The first foundation model of neural networks"
+        "top_id": 50832741,
+        "top_title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours"
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 23.3,
-        "for_date": "2026-12-10",
+        "forecast_c": 24.7,
+        "for_date": "2026-12-11",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-11"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-12"
     },
     {
       "id": "btc_up_ml",
@@ -141,32 +141,32 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.684,
+      "call": false,
+      "confidence": 0.566,
       "basis": {
-        "today_usd": 50447,
-        "change_24h": 7.57,
+        "today_usd": 48604,
+        "change_24h": 2.21,
         "model": {
-          "p_event": 0.6845,
-          "n_train": 133,
+          "p_event": 0.434,
+          "n_train": 134,
           "fallback": null,
           "features": [
-            7.57,
-            9.467494141133592,
-            -15.775677841592096,
-            6.759540886713825
+            2.21,
+            4.90600246055557,
+            -8.724882629107977,
+            6.6795699646213045
           ],
           "weights": [
-            0.043,
-            0.1641,
-            -0.2923,
-            -0.0604
+            0.0018,
+            0.0937,
+            -0.2155,
+            -0.1468
           ],
-          "bias": 0.1058
+          "bias": 0.0896
         }
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.837,
+      "confidence": 0.754,
       "basis": {
-        "today_max_kp": 2.0,
+        "today_max_kp": 2.67,
         "model": {
-          "p_event": 0.1629,
-          "n_train": 136,
+          "p_event": 0.246,
+          "n_train": 137,
           "fallback": null,
           "features": [
-            2.0,
-            2.5566666666666666,
-            2.8085714285714287,
+            2.67,
+            2.4466666666666668,
+            2.857142857142857,
             1.67
           ],
           "weights": [
-            0.8679,
-            -0.4058,
-            -0.0797,
-            0.4166
+            0.8716,
+            -0.4071,
+            -0.0788,
+            0.4241
           ],
-          "bias": -0.6484
+          "bias": -0.6629
         }
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9928,
-          "n_train": 136,
+          "n_train": 137,
           "fallback": "laplace",
           "features": [
             5.9,
-            244.14285714285714,
-            5.7,
+            245.28571428571428,
+            5.728571428571429,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,17 +232,17 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.604,
+      "confidence": 0.622,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6037,
+          "p_event": 0.622,
           "n_train": 126,
           "fallback": null,
           "features": [
             6.0,
             13.229900322919521,
-            0.7500527317753981,
+            1.0123565341960656,
             0.0
           ],
           "weights": [
@@ -254,8 +254,8 @@
           "bias": 0.4611
         }
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.924,
+      "confidence": 0.931,
       "basis": {
-        "top_id": 50823377,
-        "top_title": "Theta. The first foundation model of neural networks",
+        "top_id": 50832741,
+        "top_title": "Meta's Universal Brain Model: one encoder for five brain devices, 113k hours",
         "model": {
-          "p_event": 0.9241,
-          "n_train": 136,
+          "p_event": 0.9308,
+          "n_train": 137,
           "fallback": null,
           "features": [
             0.0,
             11.0,
-            2.0
+            3.0
           ],
           "weights": [
-            0.4291,
-            -0.2151,
-            0.1837
+            0.4273,
+            -0.2144,
+            0.1808
           ],
-          "bias": 2.7579
+          "bias": 2.7646
         }
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-10"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-11"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,32 +295,32 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.937,
+      "confidence": 0.874,
       "basis": {
-        "forecast_c": 23.3,
-        "for_date": "2026-12-10",
+        "forecast_c": 24.7,
+        "for_date": "2026-12-11",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.937,
-          "n_train": 117,
+          "p_event": 0.874,
+          "n_train": 118,
           "fallback": null,
           "features": [
-            0.0,
-            0.6887670143089022,
-            0.2,
+            1.1999999999999993,
+            0.6943342134735978,
+            0.2000000000000007,
             0.5
           ],
           "weights": [
-            -0.7079,
-            0.2094,
-            -0.3776,
-            0.7604
+            -0.7096,
+            0.2027,
+            -0.3889,
+            0.7596
           ],
-          "bias": 2.7194
+          "bias": 2.725
         }
       },
-      "made_on": "2026-12-09",
-      "resolve_on": "2026-12-11"
+      "made_on": "2026-12-10",
+      "resolve_on": "2026-12-12"
     }
   ]
 }

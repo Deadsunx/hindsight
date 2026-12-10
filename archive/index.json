@@ -1896,11 +1896,25 @@
       "weather"
     ],
     "made": 12,
-    "graded": 10,
-    "correct": 10
+    "graded": 12,
+    "correct": 12
   },
   {
     "date": "2026-12-09",
+    "captured": [
+      "btc",
+      "kp",
+      "quakes",
+      "wiki",
+      "hn",
+      "weather"
+    ],
+    "made": 12,
+    "graded": 8,
+    "correct": 6
+  },
+  {
+    "date": "2026-12-10",
     "captured": [
       "btc",
       "kp",
