@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-12T07:56:45.878204+00:00",
+  "observations": {
+    "btc": {
+      "usd": 47472,
+      "usd_24h_change": 2.64
+    },
+    "kp": {
+      "max_kp": 3.67,
+      "latest_kp": 3.67,
+      "samples": 8
+    },
+    "quakes": {
+      "max_mag": 5.1,
+      "count": 240,
+      "strongest_place": "238 km W of Adak, Alaska"
+    },
+    "wiki": {
+      "top": "Wikipedia:Featured_pictures",
+      "views": 536289,
+      "for_date": "2026-12-11"
+    },
+    "hn": {
+      "top_id": 50857431,
+      "top_title": "GPT-6.3 Astra",
+      "top10": [
+        50857431,
+        50862859,
+        50860580,
+        50859578,
+        50838363,
+        50861500,
+        50859662,
+        50863065,
+        50857365,
+        50825488
+      ]
+    },
+    "weather": {
+      "city": "New Delhi",
+      "actual_prev": 24.8,
+      "actual_prev_date": "2026-12-11",
+      "today": 21.2,
+      "forecast_next": 20.2,
+      "forecast_next_date": "2026-12-13"
+    }
+  },
+  "predictions": [
+    {
+      "id": "btc_up",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "momentum",
+      "family": "btc_up",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.546,
+      "basis": {
+        "today_usd": 47472,
+        "change_24h": 2.64
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "kp_storm",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "persistence",
+      "family": "kp_storm",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.7,
+      "basis": {
+        "today_max_kp": 3.67
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "quake_m5",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "base rate",
+      "family": "quake_m5",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.7,
+      "basis": {
+        "today_top": "Wikipedia:Featured_pictures"
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "hn_fade",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "decay",
+      "family": "hn_fade",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.88,
+      "basis": {
+        "top_id": 50857431,
+        "top_title": "GPT-6.3 Astra"
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.8,
+      "basis": {
+        "forecast_c": 20.2,
+        "for_date": "2026-12-13",
+        "city": "New Delhi"
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-14"
+    },
+    {
+      "id": "btc_up_ml",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "logistic regression",
+      "family": "btc_up",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.633,
+      "basis": {
+        "today_usd": 47472,
+        "change_24h": 2.64,
+        "model": {
+          "p_event": 0.3667,
+          "n_train": 136,
+          "fallback": null,
+          "features": [
+            2.64,
+            -5.897278331714473,
+            8.557054653555918,
+            6.129562036086306
+          ],
+          "weights": [
+            0.0262,
+            0.0367,
+            -0.1572,
+            -0.1273
+          ],
+          "bias": 0.0883
+        }
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "kp_storm_ml",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "logistic regression",
+      "family": "kp_storm",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.633,
+      "basis": {
+        "today_max_kp": 3.67,
+        "model": {
+          "p_event": 0.3675,
+          "n_train": 139,
+          "fallback": null,
+          "features": [
+            3.67,
+            3.1133333333333333,
+            2.9057142857142857,
+            2.0
+          ],
+          "weights": [
+            0.8831,
+            -0.414,
+            -0.0815,
+            0.4009
+          ],
+          "bias": -0.6497
+        }
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "quake_m5_ml",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "logistic regression",
+      "family": "quake_m5",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0,
+        "model": {
+          "p_event": 0.9929,
+          "n_train": 139,
+          "fallback": "laplace",
+          "features": [
+            5.1,
+            236.85714285714286,
+            5.3,
+            1.0
+          ]
+        }
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.63,
+      "basis": {
+        "today_top": "Wikipedia:Featured_pictures",
+        "model": {
+          "p_event": 0.6296,
+          "n_train": 129,
+          "fallback": null,
+          "features": [
+            9.0,
+            13.192430338517106,
+            0.9811756053115932,
+            0.0
+          ],
+          "weights": [
+            -0.1374,
+            -0.3822,
+            0.2055,
+            -0.2588
+          ],
+          "bias": 0.4996
+        }
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "hn_fade_ml",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "logistic regression",
+      "family": "hn_fade",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "top_id": 50857431,
+        "top_title": "GPT-6.3 Astra",
+        "model": {
+          "p_event": 0.9977,
+          "n_train": 139,
+          "fallback": null,
+          "features": [
+            0.2,
+            1.0,
+            5.0
+          ],
+          "weights": [
+            0.4486,
+            -0.2221,
+            0.1181
+          ],
+          "bias": 2.6631
+        }
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.894,
+      "basis": {
+        "forecast_c": 20.2,
+        "for_date": "2026-12-13",
+        "city": "New Delhi",
+        "model": {
+          "p_event": 0.8942,
+          "n_train": 118,
+          "fallback": null,
+          "features": [
+            1.0,
+            1.055651457631732,
+            0.22500000000000053,
+            0.5
+          ],
+          "weights": [
+            -0.714,
+            0.2054,
+            -0.3833,
+            0.7606
+          ],
+          "bias": 2.7277
+        }
+      },
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-14"
+    }
+  ]
+}

@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-11",
-  "fetched_at": "2026-12-11T20:26:19.821190+00:00",
+  "date": "2026-12-12",
+  "fetched_at": "2026-12-12T07:56:45.878204+00:00",
   "observations": {
     "btc": {
-      "usd": 46519,
-      "usd_24h_change": -1.95
+      "usd": 47472,
+      "usd_24h_change": 2.64
     },
     "kp": {
-      "max_kp": 3.0,
-      "latest_kp": 2.67,
+      "max_kp": 3.67,
+      "latest_kp": 3.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.2,
-      "count": 256,
-      "strongest_place": "8 km NNW of Minto, Alaska"
+      "max_mag": 5.1,
+      "count": 240,
+      "strongest_place": "238 km W of Adak, Alaska"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 546177,
-      "for_date": "2026-12-10"
+      "views": 536289,
+      "for_date": "2026-12-11"
     },
     "hn": {
       "top_id": 50857431,
       "top_title": "GPT-6.3 Astra",
       "top10": [
         50857431,
-        50856029,
-        50856761,
+        50862859,
+        50860580,
+        50859578,
+        50838363,
+        50861500,
+        50859662,
+        50863065,
         50857365,
-        50850418,
-        50855968,
-        50856699,
-        50857341,
-        50856949,
-        50848787
+        50825488
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 24.8,
       "actual_prev_date": "2026-12-11",
-      "today": 20.1,
-      "forecast_next": 19.7,
+      "today": 21.2,
+      "forecast_next": 20.2,
       "forecast_next_date": "2026-12-13"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.539,
+      "call": true,
+      "confidence": 0.546,
       "basis": {
-        "today_usd": 46519,
-        "change_24h": -1.95
+        "today_usd": 47472,
+        "change_24h": 2.64
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "kp_storm",
@@ -68,13 +68,13 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.78,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
-        "today_max_kp": 3.0
+        "today_max_kp": 3.67
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "hn_fade",
@@ -116,8 +116,8 @@
         "top_id": 50857431,
         "top_title": "GPT-6.3 Astra"
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.7,
+        "forecast_c": 20.2,
         "for_date": "2026-12-13",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.707,
+      "confidence": 0.633,
       "basis": {
-        "today_usd": 46519,
-        "change_24h": -1.95,
+        "today_usd": 47472,
+        "change_24h": 2.64,
         "model": {
-          "p_event": 0.2928,
-          "n_train": 135,
+          "p_event": 0.3667,
+          "n_train": 136,
           "fallback": null,
           "features": [
-            -1.95,
-            -0.6534970635344362,
-            1.4945237160186808,
-            6.746814581089145
+            2.64,
+            -5.897278331714473,
+            8.557054653555918,
+            6.129562036086306
           ],
           "weights": [
-            0.0398,
-            0.0491,
-            -0.202,
-            -0.2063
+            0.0262,
+            0.0367,
+            -0.1572,
+            -0.1273
           ],
-          "bias": 0.0738
+          "bias": 0.0883
         }
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.721,
+      "confidence": 0.633,
       "basis": {
-        "today_max_kp": 3.0,
+        "today_max_kp": 3.67,
         "model": {
-          "p_event": 0.2789,
-          "n_train": 138,
+          "p_event": 0.3675,
+          "n_train": 139,
           "fallback": null,
           "features": [
-            3.0,
-            2.5566666666666666,
-            2.81,
-            1.67
+            3.67,
+            3.1133333333333333,
+            2.9057142857142857,
+            2.0
           ],
           "weights": [
-            0.8654,
-            -0.4012,
-            -0.08,
-            0.436
+            0.8831,
+            -0.414,
+            -0.0815,
+            0.4009
           ],
-          "bias": -0.6763
+          "bias": -0.6497
         }
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9929,
-          "n_train": 138,
+          "n_train": 139,
           "fallback": "laplace",
           "features": [
-            5.2,
-            237.28571428571428,
-            5.442857142857143,
+            5.1,
+            236.85714285714286,
+            5.3,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.612,
+      "confidence": 0.63,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6115,
-          "n_train": 128,
+          "p_event": 0.6296,
+          "n_train": 129,
           "fallback": null,
           "features": [
-            8.0,
-            13.210700208924207,
-            0.9980851433753792,
+            9.0,
+            13.192430338517106,
+            0.9811756053115932,
             0.0
           ],
           "weights": [
-            -0.1829,
-            -0.3788,
-            0.2,
-            -0.2822
+            -0.1374,
+            -0.3822,
+            0.2055,
+            -0.2588
           ],
-          "bias": 0.4869
+          "bias": 0.4996
         }
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.937,
+      "confidence": 0.95,
       "basis": {
         "top_id": 50857431,
         "top_title": "GPT-6.3 Astra",
         "model": {
-          "p_event": 0.9369,
-          "n_train": 138,
+          "p_event": 0.9977,
+          "n_train": 139,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            4.0
+            0.2,
+            1.0,
+            5.0
           ],
           "weights": [
-            0.4255,
-            -0.2136,
-            0.1817
+            0.4486,
+            -0.2221,
+            0.1181
           ],
-          "bias": 2.7718
+          "bias": 2.6631
         }
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-12"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-13"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,18 +295,18 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.925,
+      "confidence": 0.894,
       "basis": {
-        "forecast_c": 19.7,
+        "forecast_c": 20.2,
         "for_date": "2026-12-13",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9247,
+          "p_event": 0.8942,
           "n_train": 118,
           "fallback": null,
           "features": [
-            0.40000000000000213,
-            0.9436100889668358,
+            1.0,
+            1.055651457631732,
             0.22500000000000053,
             0.5
           ],
@@ -319,8 +319,8 @@
           "bias": 2.7277
         }
       },
-      "made_on": "2026-12-11",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-12",
+      "resolve_on": "2026-12-14"
     }
   ]
 }
