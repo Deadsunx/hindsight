@@ -1,20 +1,20 @@
 {
   "date": "2026-12-12",
-  "fetched_at": "2026-12-12T07:56:45.878204+00:00",
+  "fetched_at": "2026-12-12T19:16:19.190277+00:00",
   "observations": {
     "btc": {
-      "usd": 47472,
-      "usd_24h_change": 2.64
+      "usd": 47740,
+      "usd_24h_change": 1.95
     },
     "kp": {
       "max_kp": 3.67,
-      "latest_kp": 3.67,
+      "latest_kp": 1.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.1,
-      "count": 240,
-      "strongest_place": "238 km W of Adak, Alaska"
+      "max_mag": 5.4,
+      "count": 206,
+      "strongest_place": "199 km NW of Tobelo, Indonesia"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-11"
     },
     "hn": {
-      "top_id": 50857431,
-      "top_title": "GPT-6.3 Astra",
+      "top_id": 50867875,
+      "top_title": "OpenAI proves the abc conjecture [pdf]",
       "top10": [
-        50857431,
-        50862859,
-        50860580,
-        50859578,
-        50838363,
-        50861500,
-        50859662,
+        50867875,
+        50867196,
+        50867581,
+        50867684,
+        50864336,
         50863065,
-        50857365,
-        50825488
+        50857431,
+        50866006,
+        50866224,
+        50864434
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 24.8,
-      "actual_prev_date": "2026-12-11",
-      "today": 21.2,
-      "forecast_next": 20.2,
-      "forecast_next_date": "2026-12-13"
+      "actual_prev": 21.6,
+      "actual_prev_date": "2026-12-12",
+      "today": 19.6,
+      "forecast_next": 19.6,
+      "forecast_next_date": "2026-12-14"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.546,
+      "confidence": 0.539,
       "basis": {
-        "today_usd": 47472,
-        "change_24h": 2.64
+        "today_usd": 47740,
+        "change_24h": 1.95
       },
       "made_on": "2026-12-12",
       "resolve_on": "2026-12-13"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50857431,
-        "top_title": "GPT-6.3 Astra"
+        "top_id": 50867875,
+        "top_title": "OpenAI proves the abc conjecture [pdf]"
       },
       "made_on": "2026-12-12",
       "resolve_on": "2026-12-13"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 20.2,
-        "for_date": "2026-12-13",
+        "forecast_c": 19.6,
+        "for_date": "2026-12-14",
         "city": "New Delhi"
       },
       "made_on": "2026-12-12",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.633,
+      "confidence": 0.637,
       "basis": {
-        "today_usd": 47472,
-        "change_24h": 2.64,
+        "today_usd": 47740,
+        "change_24h": 1.95,
         "model": {
-          "p_event": 0.3667,
+          "p_event": 0.3626,
           "n_train": 136,
           "fallback": null,
           "features": [
-            2.64,
-            -5.897278331714473,
-            8.557054653555918,
-            6.129562036086306
+            1.95,
+            -5.366027712252464,
+            9.169906242853877,
+            6.164728656885338
           ],
           "weights": [
             0.0262,
@@ -215,9 +215,9 @@
           "n_train": 139,
           "fallback": "laplace",
           "features": [
-            5.1,
-            236.85714285714286,
-            5.3,
+            5.4,
+            232.0,
+            5.3428571428571425,
             1.0
           ]
         }
@@ -266,15 +266,15 @@
       "call": true,
       "confidence": 0.95,
       "basis": {
-        "top_id": 50857431,
-        "top_title": "GPT-6.3 Astra",
+        "top_id": 50867875,
+        "top_title": "OpenAI proves the abc conjecture [pdf]",
         "model": {
-          "p_event": 0.9977,
+          "p_event": 0.9851,
           "n_train": 139,
           "fallback": null,
           "features": [
-            0.2,
-            1.0,
+            0.1,
+            7.0,
             5.0
           ],
           "weights": [
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.894,
+      "confidence": 0.945,
       "basis": {
-        "forecast_c": 20.2,
-        "for_date": "2026-12-13",
+        "forecast_c": 19.6,
+        "for_date": "2026-12-14",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8942,
-          "n_train": 118,
+          "p_event": 0.9452,
+          "n_train": 119,
           "fallback": null,
           "features": [
-            1.0,
-            1.055651457631732,
+            0.0,
+            1.0495713410721539,
             0.22500000000000053,
             0.5
           ],
           "weights": [
-            -0.714,
-            0.2054,
-            -0.3833,
-            0.7606
+            -0.6777,
+            0.1929,
+            -0.4122,
+            0.7299
           ],
-          "bias": 2.7277
+          "bias": 2.7049
         }
       },
       "made_on": "2026-12-12",
