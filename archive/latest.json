@@ -1,40 +1,40 @@
 {
-  "date": "2026-12-12",
-  "fetched_at": "2026-12-12T19:16:19.190277+00:00",
+  "date": "2026-12-13",
+  "fetched_at": "2026-12-13T06:08:54.988240+00:00",
   "observations": {
     "btc": {
-      "usd": 47740,
-      "usd_24h_change": 1.95
+      "usd": 48384,
+      "usd_24h_change": 1.97
     },
     "kp": {
-      "max_kp": 3.67,
-      "latest_kp": 1.0,
+      "max_kp": 2.33,
+      "latest_kp": 0.33,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.4,
-      "count": 206,
+      "count": 190,
       "strongest_place": "199 km NW of Tobelo, Indonesia"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 536289,
-      "for_date": "2026-12-11"
+      "views": 533102,
+      "for_date": "2026-12-12"
     },
     "hn": {
-      "top_id": 50867875,
-      "top_title": "OpenAI proves the abc conjecture [pdf]",
+      "top_id": 50870018,
+      "top_title": "I found re-used images in Alzheimer's papers",
       "top10": [
+        50870018,
+        50870672,
+        50873078,
+        50872883,
         50867875,
-        50867196,
-        50867581,
-        50867684,
-        50864336,
-        50863065,
-        50857431,
-        50866006,
-        50866224,
-        50864434
+        50871717,
+        50872367,
+        50871407,
+        50869171,
+        50872481
       ]
     },
     "weather": {
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.539,
+      "confidence": 0.54,
       "basis": {
-        "today_usd": 47740,
-        "change_24h": 1.95
+        "today_usd": 48384,
+        "change_24h": 1.97
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "kp_storm",
@@ -68,13 +68,13 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.67
+        "today_max_kp": 2.33
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50867875,
-        "top_title": "OpenAI proves the abc conjecture [pdf]"
+        "top_id": 50870018,
+        "top_title": "I found re-used images in Alzheimer's papers"
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "forecast_hit",
@@ -132,8 +132,8 @@
         "for_date": "2026-12-14",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.637,
+      "confidence": 0.509,
       "basis": {
-        "today_usd": 47740,
-        "change_24h": 1.95,
+        "today_usd": 48384,
+        "change_24h": 1.97,
         "model": {
-          "p_event": 0.3626,
-          "n_train": 136,
+          "p_event": 0.4912,
+          "n_train": 137,
           "fallback": null,
           "features": [
-            1.95,
-            -5.366027712252464,
-            9.169906242853877,
-            6.164728656885338
+            1.97,
+            1.953347240659964,
+            4.990886207794465,
+            4.14702777232046
           ],
           "weights": [
-            0.0262,
-            0.0367,
-            -0.1572,
-            -0.1273
+            0.0663,
+            -0.043,
+            -0.0852,
+            -0.0613
           ],
-          "bias": 0.0883
+          "bias": 0.1024
         }
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.633,
+      "confidence": 0.85,
       "basis": {
-        "today_max_kp": 3.67,
+        "today_max_kp": 2.33,
         "model": {
-          "p_event": 0.3675,
-          "n_train": 139,
+          "p_event": 0.15,
+          "n_train": 140,
           "fallback": null,
           "features": [
-            3.67,
-            3.1133333333333333,
-            2.9057142857142857,
-            2.0
+            2.33,
+            3.0,
+            2.762857142857143,
+            1.33
           ],
           "weights": [
-            0.8831,
-            -0.414,
-            -0.0815,
-            0.4009
+            0.8679,
+            -0.4145,
+            -0.0769,
+            0.4176
           ],
-          "bias": -0.6497
+          "bias": -0.6629
         }
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9929,
-          "n_train": 139,
+          "p_event": 0.993,
+          "n_train": 140,
           "fallback": "laplace",
           "features": [
             5.4,
-            232.0,
-            5.3428571428571425,
+            226.42857142857142,
+            5.314285714285715,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.63,
+      "confidence": 0.66,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6296,
-          "n_train": 129,
+          "p_event": 0.6605,
+          "n_train": 130,
           "fallback": null,
           "features": [
-            9.0,
-            13.192430338517106,
-            0.9811756053115932,
+            10.0,
+            13.186469930257033,
+            0.9767634457264502,
             0.0
           ],
           "weights": [
-            -0.1374,
-            -0.3822,
-            0.2055,
-            -0.2588
+            -0.0849,
+            -0.3801,
+            0.2061,
+            -0.2314
           ],
-          "bias": 0.4996
+          "bias": 0.5125
         }
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.907,
       "basis": {
-        "top_id": 50867875,
-        "top_title": "OpenAI proves the abc conjecture [pdf]",
+        "top_id": 50870018,
+        "top_title": "I found re-used images in Alzheimer's papers",
         "model": {
-          "p_event": 0.9851,
-          "n_train": 139,
+          "p_event": 0.9067,
+          "n_train": 140,
           "fallback": null,
           "features": [
             0.1,
-            7.0,
-            5.0
+            5.0,
+            6.0
           ],
           "weights": [
-            0.4486,
-            -0.2221,
-            0.1181
+            0.2623,
+            0.1937,
+            0.0399
           ],
-          "bias": 2.6631
+          "bias": 2.4721
         }
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-13"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-14"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,20 +295,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.945,
+      "confidence": 0.948,
       "basis": {
         "forecast_c": 19.6,
         "for_date": "2026-12-14",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9452,
+          "p_event": 0.948,
           "n_train": 119,
           "fallback": null,
           "features": [
             0.0,
-            1.0495713410721539,
-            0.22500000000000053,
-            0.5
+            1.1317685275708982,
+            0.3000000000000007,
+            0.6000000000000014
           ],
           "weights": [
             -0.6777,
@@ -319,8 +319,8 @@
           "bias": 2.7049
         }
       },
-      "made_on": "2026-12-12",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-13",
+      "resolve_on": "2026-12-15"
     }
   ]
 }
