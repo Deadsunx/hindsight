@@ -1,20 +1,20 @@
 {
   "date": "2026-12-13",
-  "fetched_at": "2026-12-13T06:08:54.988240+00:00",
+  "fetched_at": "2026-12-13T18:49:18.174108+00:00",
   "observations": {
     "btc": {
-      "usd": 48384,
-      "usd_24h_change": 1.97
+      "usd": 48043,
+      "usd_24h_change": 0.72
     },
     "kp": {
-      "max_kp": 2.33,
-      "latest_kp": 0.33,
+      "max_kp": 1.67,
+      "latest_kp": 0.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.4,
-      "count": 190,
-      "strongest_place": "199 km NW of Tobelo, Indonesia"
+      "max_mag": 5.3,
+      "count": 192,
+      "strongest_place": "south of the Fiji Islands"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,27 +22,27 @@
       "for_date": "2026-12-12"
     },
     "hn": {
-      "top_id": 50870018,
-      "top_title": "I found re-used images in Alzheimer's papers",
+      "top_id": 50875702,
+      "top_title": "Apple's password reset is offline with error 503",
       "top10": [
-        50870018,
-        50870672,
-        50873078,
-        50872883,
-        50867875,
-        50871717,
-        50872367,
-        50871407,
-        50869171,
-        50872481
+        50875702,
+        50876644,
+        50876782,
+        50876802,
+        50875205,
+        50872798,
+        50874752,
+        50839509,
+        50877748,
+        50812187
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 21.6,
       "actual_prev_date": "2026-12-12",
-      "today": 19.6,
-      "forecast_next": 19.6,
+      "today": 18.9,
+      "forecast_next": 19.0,
       "forecast_next_date": "2026-12-14"
     }
   },
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.54,
+      "confidence": 0.527,
       "basis": {
-        "today_usd": 48384,
-        "change_24h": 1.97
+        "today_usd": 48043,
+        "change_24h": 0.72
       },
       "made_on": "2026-12-13",
       "resolve_on": "2026-12-14"
@@ -71,7 +71,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.33
+        "today_max_kp": 1.67
       },
       "made_on": "2026-12-13",
       "resolve_on": "2026-12-14"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50870018,
-        "top_title": "I found re-used images in Alzheimer's papers"
+        "top_id": 50875702,
+        "top_title": "Apple's password reset is offline with error 503"
       },
       "made_on": "2026-12-13",
       "resolve_on": "2026-12-14"
@@ -128,7 +128,7 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.6,
+        "forecast_c": 19.0,
         "for_date": "2026-12-14",
         "city": "New Delhi"
       },
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.509,
+      "confidence": 0.513,
       "basis": {
-        "today_usd": 48384,
-        "change_24h": 1.97,
+        "today_usd": 48043,
+        "change_24h": 0.72,
         "model": {
-          "p_event": 0.4912,
+          "p_event": 0.4875,
           "n_train": 137,
           "fallback": null,
           "features": [
-            1.97,
-            1.953347240659964,
-            4.990886207794465,
-            4.14702777232046
+            0.72,
+            1.2348020313125652,
+            4.250933078725816,
+            4.140465762174358
           ],
           "weights": [
             0.0663,
@@ -175,17 +175,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.85,
+      "confidence": 0.891,
       "basis": {
-        "today_max_kp": 2.33,
+        "today_max_kp": 1.67,
         "model": {
-          "p_event": 0.15,
+          "p_event": 0.1094,
           "n_train": 140,
           "fallback": null,
           "features": [
-            2.33,
-            3.0,
-            2.762857142857143,
+            1.67,
+            2.78,
+            2.6685714285714286,
             1.33
           ],
           "weights": [
@@ -215,9 +215,9 @@
           "n_train": 140,
           "fallback": "laplace",
           "features": [
-            5.4,
-            226.42857142857142,
-            5.314285714285715,
+            5.3,
+            226.71428571428572,
+            5.3,
             1.0
           ]
         }
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.907,
+      "confidence": 0.935,
       "basis": {
-        "top_id": 50870018,
-        "top_title": "I found re-used images in Alzheimer's papers",
+        "top_id": 50875702,
+        "top_title": "Apple's password reset is offline with error 503",
         "model": {
-          "p_event": 0.9067,
+          "p_event": 0.9352,
           "n_train": 140,
           "fallback": null,
           "features": [
-            0.1,
-            5.0,
+            0.0,
+            11.0,
             6.0
           ],
           "weights": [
-            0.2623,
-            0.1937,
-            0.0399
+            0.4583,
+            -0.242,
+            0.1194
           ],
-          "bias": 2.4721
+          "bias": 2.6804
         }
       },
       "made_on": "2026-12-13",
@@ -295,17 +295,17 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.948,
+      "confidence": 0.945,
       "basis": {
-        "forecast_c": 19.6,
+        "forecast_c": 19.0,
         "for_date": "2026-12-14",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.948,
+          "p_event": 0.9448,
           "n_train": 119,
           "fallback": null,
           "features": [
-            0.0,
+            0.10000000000000142,
             1.1317685275708982,
             0.3000000000000007,
             0.6000000000000014
