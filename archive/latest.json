@@ -1,49 +1,49 @@
 {
-  "date": "2026-12-13",
-  "fetched_at": "2026-12-13T18:49:18.174108+00:00",
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T05:58:48.052313+00:00",
   "observations": {
     "btc": {
-      "usd": 48043,
-      "usd_24h_change": 0.72
+      "usd": 47381,
+      "usd_24h_change": -2.13
     },
     "kp": {
-      "max_kp": 1.67,
-      "latest_kp": 0.67,
+      "max_kp": 2.67,
+      "latest_kp": 2.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.3,
-      "count": 192,
-      "strongest_place": "south of the Fiji Islands"
+      "max_mag": 5.4,
+      "count": 219,
+      "strongest_place": "73 km ENE of Dingxi, China"
     },
     "wiki": {
-      "top": "Wikipedia:Featured_pictures",
-      "views": 533102,
-      "for_date": "2026-12-12"
+      "top": "Lee_Majors",
+      "views": 735726,
+      "for_date": "2026-12-13"
     },
     "hn": {
-      "top_id": 50875702,
-      "top_title": "Apple's password reset is offline with error 503",
+      "top_id": 50883914,
+      "top_title": "Young viewers are losing interest in AI-made content",
       "top10": [
-        50875702,
-        50876644,
-        50876782,
-        50876802,
-        50875205,
-        50872798,
-        50874752,
-        50839509,
-        50877748,
-        50812187
+        50883914,
+        50883369,
+        50882876,
+        50880229,
+        50788156,
+        50885734,
+        50880426,
+        50851402,
+        50798138,
+        50839932
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 21.6,
-      "actual_prev_date": "2026-12-12",
+      "actual_prev": 18.9,
+      "actual_prev_date": "2026-12-13",
       "today": 18.9,
-      "forecast_next": 19.0,
-      "forecast_next_date": "2026-12-14"
+      "forecast_next": 19.1,
+      "forecast_next_date": "2026-12-15"
     }
   },
   "predictions": [
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.527,
+      "call": false,
+      "confidence": 0.541,
       "basis": {
-        "today_usd": 48043,
-        "change_24h": 0.72
+        "today_usd": 47381,
+        "change_24h": -2.13
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 1.67
+        "today_max_kp": 2.67
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.62,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures"
+        "today_top": "Lee_Majors"
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50875702,
-        "top_title": "Apple's password reset is offline with error 503"
+        "top_id": 50883914,
+        "top_title": "Young viewers are losing interest in AI-made content"
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.0,
-        "for_date": "2026-12-14",
+        "forecast_c": 19.1,
+        "for_date": "2026-12-15",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.513,
+      "confidence": 0.534,
       "basis": {
-        "today_usd": 48043,
-        "change_24h": 0.72,
+        "today_usd": 47381,
+        "change_24h": -2.13,
         "model": {
-          "p_event": 0.4875,
-          "n_train": 137,
+          "p_event": 0.4659,
+          "n_train": 138,
           "fallback": null,
           "features": [
-            0.72,
-            1.2348020313125652,
-            4.250933078725816,
-            4.140465762174358
+            -2.13,
+            1.8530062985016915,
+            2.2663011806349997,
+            3.801377816128994
           ],
           "weights": [
-            0.0663,
-            -0.043,
-            -0.0852,
-            -0.0613
+            0.0635,
+            -0.0383,
+            -0.1013,
+            -0.0874
           ],
-          "bias": 0.1024
+          "bias": 0.0871
         }
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.891,
+      "confidence": 0.744,
       "basis": {
-        "today_max_kp": 1.67,
+        "today_max_kp": 2.67,
         "model": {
-          "p_event": 0.1094,
-          "n_train": 140,
+          "p_event": 0.2564,
+          "n_train": 141,
           "fallback": null,
           "features": [
-            1.67,
-            2.78,
-            2.6685714285714286,
-            1.33
+            2.67,
+            2.67,
+            2.6214285714285714,
+            2.0
           ],
           "weights": [
-            0.8679,
-            -0.4145,
-            -0.0769,
-            0.4176
+            0.8746,
+            -0.4195,
+            -0.0737,
+            0.4248
           ],
-          "bias": -0.6629
+          "bias": -0.6781
         }
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.993,
-          "n_train": 140,
+          "n_train": 141,
           "fallback": "laplace",
           "features": [
-            5.3,
-            226.71428571428572,
-            5.3,
+            5.4,
+            226.85714285714286,
+            5.328571428571428,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.66,
+      "confidence": 0.61,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures",
+        "today_top": "Lee_Majors",
         "model": {
-          "p_event": 0.6605,
-          "n_train": 130,
+          "p_event": 0.6097,
+          "n_train": 131,
           "fallback": null,
           "features": [
-            10.0,
-            13.186469930257033,
-            0.9767634457264502,
-            0.0
+            1.0,
+            13.508614404988679,
+            1.2844170273576472,
+            1.0
           ],
           "weights": [
-            -0.0849,
-            -0.3801,
-            0.2061,
-            -0.2314
+            -0.1997,
+            -0.3909,
+            0.2105,
+            -0.2832
           ],
-          "bias": 0.5125
+          "bias": 0.492
         }
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.935,
+      "confidence": 0.909,
       "basis": {
-        "top_id": 50875702,
-        "top_title": "Apple's password reset is offline with error 503",
+        "top_id": 50883914,
+        "top_title": "Young viewers are losing interest in AI-made content",
         "model": {
-          "p_event": 0.9352,
-          "n_train": 140,
+          "p_event": 0.9093,
+          "n_train": 141,
           "fallback": null,
           "features": [
             0.0,
             11.0,
-            6.0
+            0.0
           ],
           "weights": [
-            0.4583,
-            -0.242,
-            0.1194
+            0.456,
+            -0.2407,
+            0.13
           ],
-          "bias": 2.6804
+          "bias": 2.6883
         }
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-14"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,32 +295,32 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.945,
+      "confidence": 0.95,
       "basis": {
-        "forecast_c": 19.0,
-        "for_date": "2026-12-14",
+        "forecast_c": 19.1,
+        "for_date": "2026-12-15",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9448,
-          "n_train": 119,
+          "p_event": 0.9523,
+          "n_train": 120,
           "fallback": null,
           "features": [
-            0.10000000000000142,
-            1.1317685275708982,
-            0.3000000000000007,
-            0.6000000000000014
+            0.20000000000000284,
+            1.6554153557340225,
+            0.46000000000000085,
+            0.8000000000000007
           ],
           "weights": [
-            -0.6777,
-            0.1929,
-            -0.4122,
-            0.7299
+            -0.6816,
+            0.1911,
+            -0.418,
+            0.728
           ],
-          "bias": 2.7049
+          "bias": 2.7132
         }
       },
-      "made_on": "2026-12-13",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-16"
     }
   ]
 }

@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-14",
+  "fetched_at": "2026-12-14T05:58:48.052313+00:00",
+  "observations": {
+    "btc": {
+      "usd": 47381,
+      "usd_24h_change": -2.13
+    },
+    "kp": {
+      "max_kp": 2.67,
+      "latest_kp": 2.67,
+      "samples": 8
+    },
+    "quakes": {
+      "max_mag": 5.4,
+      "count": 219,
+      "strongest_place": "73 km ENE of Dingxi, China"
+    },
+    "wiki": {
+      "top": "Lee_Majors",
+      "views": 735726,
+      "for_date": "2026-12-13"
+    },
+    "hn": {
+      "top_id": 50883914,
+      "top_title": "Young viewers are losing interest in AI-made content",
+      "top10": [
+        50883914,
+        50883369,
+        50882876,
+        50880229,
+        50788156,
+        50885734,
+        50880426,
+        50851402,
+        50798138,
+        50839932
+      ]
+    },
+    "weather": {
+      "city": "New Delhi",
+      "actual_prev": 18.9,
+      "actual_prev_date": "2026-12-13",
+      "today": 18.9,
+      "forecast_next": 19.1,
+      "forecast_next_date": "2026-12-15"
+    }
+  },
+  "predictions": [
+    {
+      "id": "btc_up",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "momentum",
+      "family": "btc_up",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.541,
+      "basis": {
+        "today_usd": 47381,
+        "change_24h": -2.13
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "kp_storm",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "persistence",
+      "family": "kp_storm",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.78,
+      "basis": {
+        "today_max_kp": 2.67
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "quake_m5",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "base rate",
+      "family": "quake_m5",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.62,
+      "basis": {
+        "today_top": "Lee_Majors"
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "hn_fade",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "decay",
+      "family": "hn_fade",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.88,
+      "basis": {
+        "top_id": 50883914,
+        "top_title": "Young viewers are losing interest in AI-made content"
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.8,
+      "basis": {
+        "forecast_c": 19.1,
+        "for_date": "2026-12-15",
+        "city": "New Delhi"
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-16"
+    },
+    {
+      "id": "btc_up_ml",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "logistic regression",
+      "family": "btc_up",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.534,
+      "basis": {
+        "today_usd": 47381,
+        "change_24h": -2.13,
+        "model": {
+          "p_event": 0.4659,
+          "n_train": 138,
+          "fallback": null,
+          "features": [
+            -2.13,
+            1.8530062985016915,
+            2.2663011806349997,
+            3.801377816128994
+          ],
+          "weights": [
+            0.0635,
+            -0.0383,
+            -0.1013,
+            -0.0874
+          ],
+          "bias": 0.0871
+        }
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "kp_storm_ml",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "logistic regression",
+      "family": "kp_storm",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.744,
+      "basis": {
+        "today_max_kp": 2.67,
+        "model": {
+          "p_event": 0.2564,
+          "n_train": 141,
+          "fallback": null,
+          "features": [
+            2.67,
+            2.67,
+            2.6214285714285714,
+            2.0
+          ],
+          "weights": [
+            0.8746,
+            -0.4195,
+            -0.0737,
+            0.4248
+          ],
+          "bias": -0.6781
+        }
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "quake_m5_ml",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "logistic regression",
+      "family": "quake_m5",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0,
+        "model": {
+          "p_event": 0.993,
+          "n_train": 141,
+          "fallback": "laplace",
+          "features": [
+            5.4,
+            226.85714285714286,
+            5.328571428571428,
+            1.0
+          ]
+        }
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.61,
+      "basis": {
+        "today_top": "Lee_Majors",
+        "model": {
+          "p_event": 0.6097,
+          "n_train": 131,
+          "fallback": null,
+          "features": [
+            1.0,
+            13.508614404988679,
+            1.2844170273576472,
+            1.0
+          ],
+          "weights": [
+            -0.1997,
+            -0.3909,
+            0.2105,
+            -0.2832
+          ],
+          "bias": 0.492
+        }
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "hn_fade_ml",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "logistic regression",
+      "family": "hn_fade",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.909,
+      "basis": {
+        "top_id": 50883914,
+        "top_title": "Young viewers are losing interest in AI-made content",
+        "model": {
+          "p_event": 0.9093,
+          "n_train": 141,
+          "fallback": null,
+          "features": [
+            0.0,
+            11.0,
+            0.0
+          ],
+          "weights": [
+            0.456,
+            -0.2407,
+            0.13
+          ],
+          "bias": 2.6883
+        }
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-15"
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "forecast_c": 19.1,
+        "for_date": "2026-12-15",
+        "city": "New Delhi",
+        "model": {
+          "p_event": 0.9523,
+          "n_train": 120,
+          "fallback": null,
+          "features": [
+            0.20000000000000284,
+            1.6554153557340225,
+            0.46000000000000085,
+            0.8000000000000007
+          ],
+          "weights": [
+            -0.6816,
+            0.1911,
+            -0.418,
+            0.728
+          ],
+          "bias": 2.7132
+        }
+      },
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-16"
+    }
+  ]
+}

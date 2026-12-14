@@ -1938,8 +1938,8 @@
       "weather"
     ],
     "made": 12,
-    "graded": 10,
-    "correct": 4
+    "graded": 12,
+    "correct": 6
   },
   {
     "date": "2026-12-12",
@@ -1957,6 +1957,20 @@
   },
   {
     "date": "2026-12-13",
+    "captured": [
+      "btc",
+      "kp",
+      "quakes",
+      "wiki",
+      "hn",
+      "weather"
+    ],
+    "made": 12,
+    "graded": 10,
+    "correct": 7
+  },
+  {
+    "date": "2026-12-14",
     "captured": [
       "btc",
       "kp",
