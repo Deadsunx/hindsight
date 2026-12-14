@@ -1938,8 +1938,8 @@
       "weather"
     ],
     "made": 12,
-    "graded": 12,
-    "correct": 6
+    "graded": 10,
+    "correct": 4
   },
   {
     "date": "2026-12-12",
@@ -1952,8 +1952,8 @@
       "weather"
     ],
     "made": 12,
-    "graded": 10,
-    "correct": 8
+    "graded": 12,
+    "correct": 10
   },
   {
     "date": "2026-12-13",
@@ -1966,8 +1966,8 @@
       "weather"
     ],
     "made": 12,
-    "graded": 10,
-    "correct": 7
+    "graded": 12,
+    "correct": 9
   },
   {
     "date": "2026-12-14",
