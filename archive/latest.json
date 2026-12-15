@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-14",
-  "fetched_at": "2026-12-14T20:24:20.851275+00:00",
+  "date": "2026-12-15",
+  "fetched_at": "2026-12-15T12:19:24.278570+00:00",
   "observations": {
     "btc": {
-      "usd": 46522,
-      "usd_24h_change": -3.12
+      "usd": 45466,
+      "usd_24h_change": -2.87
     },
     "kp": {
-      "max_kp": 2.67,
-      "latest_kp": 2.67,
+      "max_kp": 3.67,
+      "latest_kp": 3.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.7,
-      "count": 219,
-      "strongest_place": "46 km ENE of Ossora, Russia"
+      "max_mag": 5.3,
+      "count": 216,
+      "strongest_place": "52 km ENE of Ossora, Russia"
     },
     "wiki": {
-      "top": "Lee_Majors",
-      "views": 735726,
-      "for_date": "2026-12-13"
+      "top": "Wikipedia:Featured_pictures",
+      "views": 545066,
+      "for_date": "2026-12-14"
     },
     "hn": {
-      "top_id": 50895017,
-      "top_title": "Skydive",
+      "top_id": 50903585,
+      "top_title": "Principles of Loop Engineering",
       "top10": [
+        50903585,
+        50899404,
         50895017,
         50889013,
-        50893169,
-        50894458,
-        50893491,
-        50894248,
-        50893962,
-        50891222,
-        50894740,
-        50893397
+        50854178,
+        50895419,
+        50896804,
+        50872804,
+        50865952,
+        50888309
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 19.0,
       "actual_prev_date": "2026-12-14",
-      "today": 19.1,
-      "forecast_next": 20.2,
+      "today": 18.8,
+      "forecast_next": 19.9,
       "forecast_next_date": "2026-12-16"
     }
   },
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.551,
+      "confidence": 0.549,
       "basis": {
-        "today_usd": 46522,
-        "change_24h": -3.12
+        "today_usd": 45466,
+        "change_24h": -2.87
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "kp_storm",
@@ -68,13 +68,13 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.78,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
-        "today_max_kp": 2.67
+        "today_max_kp": 3.67
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "wiki_hold",
@@ -99,10 +99,10 @@
       "call": false,
       "confidence": 0.62,
       "basis": {
-        "today_top": "Lee_Majors"
+        "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50895017,
-        "top_title": "Skydive"
+        "top_id": 50903585,
+        "top_title": "Principles of Loop Engineering"
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 20.2,
+        "forecast_c": 19.9,
         "for_date": "2026-12-16",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-16"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-17"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.533,
+      "confidence": 0.52,
       "basis": {
-        "today_usd": 46522,
-        "change_24h": -3.12,
+        "today_usd": 45466,
+        "change_24h": -2.87,
         "model": {
-          "p_event": 0.4668,
-          "n_train": 138,
+          "p_event": 0.4797,
+          "n_train": 139,
           "fallback": null,
           "features": [
-            -3.12,
-            0.006448977837014702,
-            0.4122509766678828,
-            3.962034934789239
+            -2.87,
+            -4.763301214914117,
+            -2.902295782167641,
+            3.692328002963917
           ],
           "weights": [
-            0.0635,
-            -0.0383,
-            -0.1013,
-            -0.0874
+            0.0862,
+            -0.0507,
+            -0.109,
+            -0.1083
           ],
-          "bias": 0.0871
+          "bias": 0.072
         }
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "kp_storm_ml",
@@ -174,31 +174,31 @@
       "rule": "logistic regression",
       "family": "kp_storm",
       "variant": "model",
-      "call": false,
-      "confidence": 0.744,
+      "call": true,
+      "confidence": 0.544,
       "basis": {
-        "today_max_kp": 2.67,
+        "today_max_kp": 3.67,
         "model": {
-          "p_event": 0.2564,
-          "n_train": 141,
+          "p_event": 0.5441,
+          "n_train": 142,
           "fallback": null,
           "features": [
+            3.67,
             2.67,
-            2.67,
-            2.6214285714285714,
-            2.0
+            2.7642857142857147,
+            3.33
           ],
           "weights": [
-            0.8746,
-            -0.4195,
-            -0.0737,
-            0.4248
+            0.8725,
+            -0.4099,
+            -0.0918,
+            0.399
           ],
-          "bias": -0.6781
+          "bias": -0.6515
         }
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.993,
-          "n_train": 141,
+          "p_event": 0.9931,
+          "n_train": 142,
           "fallback": "laplace",
           "features": [
-            5.7,
-            226.85714285714286,
-            5.371428571428572,
+            5.3,
+            225.14285714285714,
+            5.414285714285714,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.61,
+      "confidence": 0.618,
       "basis": {
-        "today_top": "Lee_Majors",
+        "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.6097,
-          "n_train": 131,
+          "p_event": 0.6181,
+          "n_train": 132,
           "fallback": null,
           "features": [
             1.0,
-            13.508614404988679,
-            1.2844170273576472,
+            13.208664001869215,
+            0.9519651395900933,
             1.0
           ],
           "weights": [
-            -0.1997,
-            -0.3909,
-            0.2105,
-            -0.2832
+            -0.1865,
+            -0.3453,
+            0.1723,
+            -0.3015
           ],
-          "bias": 0.492
+          "bias": 0.4721
         }
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.909,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 50895017,
-        "top_title": "Skydive",
+        "top_id": 50903585,
+        "top_title": "Principles of Loop Engineering",
         "model": {
-          "p_event": 0.9093,
-          "n_train": 141,
+          "p_event": 0.996,
+          "n_train": 142,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            0.0
+            0.2,
+            3.0,
+            1.0
           ],
           "weights": [
-            0.456,
-            -0.2407,
-            0.13
+            0.4653,
+            -0.2406,
+            0.2421
           ],
-          "bias": 2.6883
+          "bias": 2.6149
         }
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-15"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,19 +295,19 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.909,
+      "confidence": 0.92,
       "basis": {
-        "forecast_c": 20.2,
+        "forecast_c": 19.9,
         "for_date": "2026-12-16",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.909,
+          "p_event": 0.9196,
           "n_train": 121,
           "fallback": null,
           "features": [
             1.0999999999999979,
-            1.6334319698108026,
-            0.3750000000000009,
+            1.935561933909633,
+            0.320000000000001,
             0.6000000000000014
           ],
           "weights": [
@@ -319,8 +319,8 @@
           "bias": 2.7237
         }
       },
-      "made_on": "2026-12-14",
-      "resolve_on": "2026-12-16"
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-17"
     }
   ]
 }
