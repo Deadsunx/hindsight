@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T15:02:58.783981+00:00",
+  "updated": "2026-12-16T22:50:06.754190+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -118,49 +118,49 @@
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "shared_days": 95,
-      "rule_correct": 86,
-      "model_correct": 86,
-      "rule_accuracy": 0.9053,
-      "model_accuracy": 0.9053,
-      "rule_brier": 0.0968,
-      "model_brier": 0.0843,
-      "rule_log_loss": 0.3545,
-      "model_log_loss": 0.3102,
+      "shared_days": 97,
+      "rule_correct": 88,
+      "model_correct": 88,
+      "rule_accuracy": 0.9072,
+      "model_accuracy": 0.9072,
+      "rule_brier": 0.0957,
+      "model_brier": 0.0827,
+      "rule_log_loss": 0.3518,
+      "model_log_loss": 0.3057,
       "coin_flip": {
-        "n": 95,
+        "n": 97,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 216,
-        "rate": 0.912,
-        "majority_accuracy": 0.912
+        "n": 220,
+        "rate": 0.9136,
+        "majority_accuracy": 0.9136
       }
     }
   },
   "totals": {
-    "graded": 1496,
-    "correct": 1144,
-    "accuracy": 0.7647,
-    "brier": 0.149,
-    "log_loss": 0.4526,
-    "open": 14,
-    "void": 57,
+    "graded": 1500,
+    "correct": 1148,
+    "accuracy": 0.7653,
+    "brier": 0.1486,
+    "log_loss": 0.4518,
+    "open": 12,
+    "void": 55,
     "days": 144
   },
   "baselines": {
     "coin_flip": {
-      "n": 1496,
+      "n": 1500,
       "accuracy": 0.5,
       "brier": 0.25,
       "log_loss": 0.6931
     },
     "base_rate": {
-      "n": 1496,
-      "rate": 0.7106,
-      "majority_accuracy": 0.7106
+      "n": 1500,
+      "rate": 0.7113,
+      "majority_accuracy": 0.7113
     }
   },
   "by_predictor": {
@@ -234,13 +234,13 @@
       "rule": "trust the forecaster",
       "family": "forecast_hit",
       "variant": "rule",
-      "graded": 121,
-      "correct": 111,
-      "accuracy": 0.9174,
-      "brier": 0.0896,
-      "log_loss": 0.3377,
-      "base_rate": 0.9174,
-      "majority_accuracy": 0.9174
+      "graded": 123,
+      "correct": 113,
+      "accuracy": 0.9187,
+      "brier": 0.0888,
+      "log_loss": 0.3359,
+      "base_rate": 0.9187,
+      "majority_accuracy": 0.9187
     },
     "btc_up_ml": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -312,13 +312,13 @@
       "rule": "logistic regression",
       "family": "forecast_hit",
       "variant": "model",
-      "graded": 95,
-      "correct": 86,
-      "accuracy": 0.9053,
-      "brier": 0.0843,
-      "log_loss": 0.3102,
-      "base_rate": 0.9053,
-      "majority_accuracy": 0.9053
+      "graded": 97,
+      "correct": 88,
+      "accuracy": 0.9072,
+      "brier": 0.0827,
+      "log_loss": 0.3057,
+      "base_rate": 0.9072,
+      "majority_accuracy": 0.9072
     }
   },
   "calibration": [
@@ -342,68 +342,18 @@
     },
     {
       "label": "80\u201390%",
-      "n": 333,
-      "claimed": 0.8449,
-      "actual": 0.8859
+      "n": 335,
+      "claimed": 0.8446,
+      "actual": 0.8866
     },
     {
       "label": "90\u2013100%",
-      "n": 448,
-      "claimed": 0.9439,
-      "actual": 0.9598
+      "n": 450,
+      "claimed": 0.9438,
+      "actual": 0.96
     }
   ],
   "open_bets": [
-    {
-      "id": "forecast_hit",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "trust the forecaster",
-      "family": "forecast_hit",
-      "variant": "rule",
-      "call": true,
-      "confidence": 0.8,
-      "basis": {
-        "forecast_c": 19.9,
-        "for_date": "2026-12-16",
-        "city": "New Delhi"
-      },
-      "made_on": "2026-12-15",
-      "resolve_on": "2026-12-17"
-    },
-    {
-      "id": "forecast_hit_ml",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "logistic regression",
-      "family": "forecast_hit",
-      "variant": "model",
-      "call": true,
-      "confidence": 0.92,
-      "basis": {
-        "forecast_c": 19.9,
-        "for_date": "2026-12-16",
-        "city": "New Delhi",
-        "model": {
-          "p_event": 0.9196,
-          "n_train": 121,
-          "fallback": null,
-          "features": [
-            1.0999999999999979,
-            1.935561933909633,
-            0.320000000000001,
-            0.6000000000000014
-          ],
-          "weights": [
-            -0.6877,
-            0.1918,
-            -0.4208,
-            0.7274
-          ],
-          "bias": 2.7237
-        }
-      },
-      "made_on": "2026-12-15",
-      "resolve_on": "2026-12-17"
-    },
     {
       "id": "btc_up",
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -411,10 +361,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.557,
+      "confidence": 0.541,
       "basis": {
-        "today_usd": 43379,
-        "change_24h": -3.74
+        "today_usd": 44020,
+        "change_24h": -2.08
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -470,8 +420,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50919789,
-        "top_title": "Decoupling the Unix Dynamic Linker from the C Library"
+        "top_id": 50924202,
+        "top_title": "The end of Anna's Archive"
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -485,8 +435,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.5,
-        "for_date": "2026-12-17",
+        "forecast_c": 19.4,
+        "for_date": "2026-12-18",
         "city": "New Delhi"
       },
       "made_on": "2026-12-16",
@@ -499,19 +449,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.504,
+      "confidence": 0.514,
       "basis": {
-        "today_usd": 43379,
-        "change_24h": -3.74,
+        "today_usd": 44020,
+        "change_24h": -2.08,
         "model": {
-          "p_event": 0.5043,
+          "p_event": 0.5141,
           "n_train": 140,
           "fallback": null,
           "features": [
-            -3.74,
-            -9.707969943592198,
-            -14.010743949095094,
-            3.9400647336583177
+            -2.08,
+            -8.373748516953562,
+            -12.740103474934095,
+            3.8061268081079236
           ],
           "weights": [
             0.0948,
@@ -573,7 +523,7 @@
           "fallback": "laplace",
           "features": [
             5.7,
-            218.14285714285714,
+            219.0,
             5.385714285714286,
             1.0
           ]
@@ -623,8 +573,8 @@
       "call": true,
       "confidence": 0.909,
       "basis": {
-        "top_id": 50919789,
-        "top_title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "top_id": 50924202,
+        "top_title": "The end of Anna's Archive",
         "model": {
           "p_event": 0.9094,
           "n_train": 143,
@@ -654,26 +604,26 @@
       "call": true,
       "confidence": 0.95,
       "basis": {
-        "forecast_c": 19.5,
-        "for_date": "2026-12-17",
+        "forecast_c": 19.4,
+        "for_date": "2026-12-18",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9564,
-          "n_train": 121,
+          "p_event": 0.9509,
+          "n_train": 123,
           "fallback": null,
           "features": [
-            0.10000000000000142,
-            2.0124611797498106,
+            0.40000000000000213,
+            2.0007248686413632,
             0.32500000000000107,
             0.6000000000000014
           ],
           "weights": [
-            -0.6877,
-            0.1918,
-            -0.4208,
-            0.7274
+            -0.6867,
+            0.2101,
+            -0.4314,
+            0.7148
           ],
-          "bias": 2.7237
+          "bias": 2.7399
         }
       },
       "made_on": "2026-12-16",
@@ -19935,6 +19885,19 @@
       "correct": false
     },
     {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-16",
+      "call": true,
+      "confidence": 0.8,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -19998,6 +19961,19 @@
       "confidence": 0.909,
       "actual": false,
       "correct": false
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-12-14",
+      "resolve_on": "2026-12-16",
+      "call": true,
+      "confidence": 0.909,
+      "actual": true,
+      "correct": true
     },
     {
       "id": "btc_up",
@@ -20065,6 +20041,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-17",
+      "call": true,
+      "confidence": 0.8,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -20126,6 +20115,19 @@
       "resolve_on": "2026-12-16",
       "call": true,
       "confidence": 0.95,
+      "actual": true,
+      "correct": true
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-17",
+      "call": true,
+      "confidence": 0.92,
       "actual": true,
       "correct": true
     }

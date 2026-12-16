@@ -1,20 +1,20 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T15:02:57.174372+00:00",
+  "fetched_at": "2026-12-16T22:50:05.018534+00:00",
   "observations": {
     "btc": {
-      "usd": 43379,
-      "usd_24h_change": -3.74
+      "usd": 44020,
+      "usd_24h_change": -2.08
     },
     "kp": {
       "max_kp": 3.0,
-      "latest_kp": 2.33,
+      "latest_kp": 1.67,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.7,
-      "count": 211,
-      "strongest_place": "Bonin Islands, Japan region"
+      "count": 217,
+      "strongest_place": "Rat Islands, Aleutian Islands, Alaska"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-15"
     },
     "hn": {
-      "top_id": 50919789,
-      "top_title": "Decoupling the Unix Dynamic Linker from the C Library",
+      "top_id": 50924202,
+      "top_title": "The end of Anna's Archive",
       "top10": [
-        50919789,
-        50917360,
-        50918356,
-        50912948,
-        50906571,
-        50914441,
-        50909348,
-        50873515,
-        50917420,
-        50887950
+        50924202,
+        50925154,
+        50925298,
+        50924548,
+        50923985,
+        50925118,
+        50921804,
+        50924467,
+        50920167,
+        50925648
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 19.3,
-      "actual_prev_date": "2026-12-15",
-      "today": 19.4,
-      "forecast_next": 19.5,
-      "forecast_next_date": "2026-12-17"
+      "actual_prev": 19.4,
+      "actual_prev_date": "2026-12-16",
+      "today": 19.8,
+      "forecast_next": 19.4,
+      "forecast_next_date": "2026-12-18"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.557,
+      "confidence": 0.541,
       "basis": {
-        "today_usd": 43379,
-        "change_24h": -3.74
+        "today_usd": 44020,
+        "change_24h": -2.08
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50919789,
-        "top_title": "Decoupling the Unix Dynamic Linker from the C Library"
+        "top_id": 50924202,
+        "top_title": "The end of Anna's Archive"
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.5,
-        "for_date": "2026-12-17",
+        "forecast_c": 19.4,
+        "for_date": "2026-12-18",
         "city": "New Delhi"
       },
       "made_on": "2026-12-16",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.504,
+      "confidence": 0.514,
       "basis": {
-        "today_usd": 43379,
-        "change_24h": -3.74,
+        "today_usd": 44020,
+        "change_24h": -2.08,
         "model": {
-          "p_event": 0.5043,
+          "p_event": 0.5141,
           "n_train": 140,
           "fallback": null,
           "features": [
-            -3.74,
-            -9.707969943592198,
-            -14.010743949095094,
-            3.9400647336583177
+            -2.08,
+            -8.373748516953562,
+            -12.740103474934095,
+            3.8061268081079236
           ],
           "weights": [
             0.0948,
@@ -216,7 +216,7 @@
           "fallback": "laplace",
           "features": [
             5.7,
-            218.14285714285714,
+            219.0,
             5.385714285714286,
             1.0
           ]
@@ -266,8 +266,8 @@
       "call": true,
       "confidence": 0.909,
       "basis": {
-        "top_id": 50919789,
-        "top_title": "Decoupling the Unix Dynamic Linker from the C Library",
+        "top_id": 50924202,
+        "top_title": "The end of Anna's Archive",
         "model": {
           "p_event": 0.9094,
           "n_train": 143,
@@ -297,26 +297,26 @@
       "call": true,
       "confidence": 0.95,
       "basis": {
-        "forecast_c": 19.5,
-        "for_date": "2026-12-17",
+        "forecast_c": 19.4,
+        "for_date": "2026-12-18",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9564,
-          "n_train": 121,
+          "p_event": 0.9509,
+          "n_train": 123,
           "fallback": null,
           "features": [
-            0.10000000000000142,
-            2.0124611797498106,
+            0.40000000000000213,
+            2.0007248686413632,
             0.32500000000000107,
             0.6000000000000014
           ],
           "weights": [
-            -0.6877,
-            0.1918,
-            -0.4208,
-            0.7274
+            -0.6867,
+            0.2101,
+            -0.4314,
+            0.7148
           ],
-          "bias": 2.7237
+          "bias": 2.7399
         }
       },
       "made_on": "2026-12-16",
