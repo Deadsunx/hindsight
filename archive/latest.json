@@ -1,19 +1,19 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T07:34:09.091977+00:00",
+  "fetched_at": "2026-12-16T15:02:57.174372+00:00",
   "observations": {
     "btc": {
-      "usd": 44121,
-      "usd_24h_change": -0.29
+      "usd": 43379,
+      "usd_24h_change": -3.74
     },
     "kp": {
-      "max_kp": 3.67,
+      "max_kp": 3.0,
       "latest_kp": 2.33,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.7,
-      "count": 232,
+      "count": 211,
       "strongest_place": "Bonin Islands, Japan region"
     },
     "wiki": {
@@ -22,27 +22,27 @@
       "for_date": "2026-12-15"
     },
     "hn": {
-      "top_id": 50912948,
-      "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+      "top_id": 50919789,
+      "top_title": "Decoupling the Unix Dynamic Linker from the C Library",
       "top10": [
+        50919789,
+        50917360,
+        50918356,
         50912948,
-        50915069,
         50906571,
         50914441,
         50909348,
-        50910525,
-        50911482,
-        50913660,
-        50869955,
-        50914594
+        50873515,
+        50917420,
+        50887950
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 19.2,
+      "actual_prev": 19.3,
       "actual_prev_date": "2026-12-15",
-      "today": 18.7,
-      "forecast_next": 19.4,
+      "today": 19.4,
+      "forecast_next": 19.5,
       "forecast_next_date": "2026-12-17"
     }
   },
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.523,
+      "confidence": 0.557,
       "basis": {
-        "today_usd": 44121,
-        "change_24h": -0.29
+        "today_usd": 43379,
+        "change_24h": -3.74
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -68,10 +68,10 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.67
+        "today_max_kp": 3.0
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50912948,
-        "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
+        "top_id": 50919789,
+        "top_title": "Decoupling the Unix Dynamic Linker from the C Library"
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -128,7 +128,7 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.4,
+        "forecast_c": 19.5,
         "for_date": "2026-12-17",
         "city": "New Delhi"
       },
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.528,
+      "confidence": 0.504,
       "basis": {
-        "today_usd": 44121,
-        "change_24h": -0.29,
+        "today_usd": 43379,
+        "change_24h": -3.74,
         "model": {
-          "p_event": 0.5282,
+          "p_event": 0.5043,
           "n_train": 140,
           "fallback": null,
           "features": [
-            -0.29,
-            -8.16352017983889,
-            -12.539893353420418,
-            3.7893180029651186
+            -3.74,
+            -9.707969943592198,
+            -14.010743949095094,
+            3.9400647336583177
           ],
           "weights": [
             0.0948,
@@ -175,26 +175,26 @@
       "family": "kp_storm",
       "variant": "model",
       "call": true,
-      "confidence": 0.603,
+      "confidence": 0.501,
       "basis": {
-        "today_max_kp": 3.67,
+        "today_max_kp": 3.0,
         "model": {
-          "p_event": 0.603,
+          "p_event": 0.5013,
           "n_train": 143,
           "fallback": null,
           "features": [
-            3.67,
-            3.3366666666666664,
-            3.0028571428571427,
+            3.0,
+            3.1133333333333333,
+            2.9071428571428575,
             5.0
           ],
           "weights": [
-            0.8911,
-            -0.4261,
-            -0.0944,
-            0.4005
+            0.8472,
+            -0.3887,
+            -0.088,
+            0.3948
           ],
-          "bias": -0.6311
+          "bias": -0.6632
         }
       },
       "made_on": "2026-12-16",
@@ -216,7 +216,7 @@
           "fallback": "laplace",
           "features": [
             5.7,
-            221.14285714285714,
+            218.14285714285714,
             5.385714285714286,
             1.0
           ]
@@ -266,8 +266,8 @@
       "call": true,
       "confidence": 0.909,
       "basis": {
-        "top_id": 50912948,
-        "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "top_id": 50919789,
+        "top_title": "Decoupling the Unix Dynamic Linker from the C Library",
         "model": {
           "p_event": 0.9094,
           "n_train": 143,
@@ -295,18 +295,18 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.938,
+      "confidence": 0.95,
       "basis": {
-        "forecast_c": 19.4,
+        "forecast_c": 19.5,
         "for_date": "2026-12-17",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9376,
+          "p_event": 0.9564,
           "n_train": 121,
           "fallback": null,
           "features": [
-            0.6999999999999993,
-            2.024574029271343,
+            0.10000000000000142,
+            2.0124611797498106,
             0.32500000000000107,
             0.6000000000000014
           ],

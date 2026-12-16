@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T07:34:10.772552+00:00",
+  "updated": "2026-12-16T15:02:58.783981+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -27,14 +27,14 @@
     "kp_storm": {
       "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
       "shared_days": 118,
-      "rule_correct": 82,
-      "model_correct": 86,
-      "rule_accuracy": 0.6949,
-      "model_accuracy": 0.7288,
-      "rule_brier": 0.21,
-      "model_brier": 0.2064,
-      "rule_log_loss": 0.6102,
-      "model_log_loss": 0.6189,
+      "rule_correct": 81,
+      "model_correct": 85,
+      "rule_accuracy": 0.6864,
+      "model_accuracy": 0.7203,
+      "rule_brier": 0.2134,
+      "model_brier": 0.2071,
+      "rule_log_loss": 0.6174,
+      "model_log_loss": 0.6204,
       "coin_flip": {
         "n": 118,
         "accuracy": 0.5,
@@ -43,8 +43,8 @@
       },
       "base_rate": {
         "n": 261,
-        "rate": 0.364,
-        "majority_accuracy": 0.636
+        "rate": 0.3563,
+        "majority_accuracy": 0.6437
       }
     },
     "quake_m5": {
@@ -142,10 +142,10 @@
   },
   "totals": {
     "graded": 1496,
-    "correct": 1146,
-    "accuracy": 0.766,
-    "brier": 0.1486,
-    "log_loss": 0.4519,
+    "correct": 1144,
+    "accuracy": 0.7647,
+    "brier": 0.149,
+    "log_loss": 0.4526,
     "open": 14,
     "void": 57,
     "days": 144
@@ -159,8 +159,8 @@
     },
     "base_rate": {
       "n": 1496,
-      "rate": 0.7119,
-      "majority_accuracy": 0.7119
+      "rate": 0.7106,
+      "majority_accuracy": 0.7106
     }
   },
   "by_predictor": {
@@ -183,12 +183,12 @@
       "family": "kp_storm",
       "variant": "rule",
       "graded": 143,
-      "correct": 100,
-      "accuracy": 0.6993,
-      "brier": 0.2081,
-      "log_loss": 0.6062,
-      "base_rate": 0.3636,
-      "majority_accuracy": 0.6364
+      "correct": 99,
+      "accuracy": 0.6923,
+      "brier": 0.2109,
+      "log_loss": 0.6121,
+      "base_rate": 0.3566,
+      "majority_accuracy": 0.6434
     },
     "quake_m5": {
       "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
@@ -261,12 +261,12 @@
       "family": "kp_storm",
       "variant": "model",
       "graded": 118,
-      "correct": 86,
-      "accuracy": 0.7288,
-      "brier": 0.2064,
-      "log_loss": 0.6189,
-      "base_rate": 0.3644,
-      "majority_accuracy": 0.6356
+      "correct": 85,
+      "accuracy": 0.7203,
+      "brier": 0.2071,
+      "log_loss": 0.6204,
+      "base_rate": 0.3559,
+      "majority_accuracy": 0.6441
     },
     "quake_m5_ml": {
       "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
@@ -326,7 +326,7 @@
       "label": "50\u201360%",
       "n": 242,
       "claimed": 0.5436,
-      "actual": 0.5
+      "actual": 0.4959
     },
     {
       "label": "60\u201370%",
@@ -338,7 +338,7 @@
       "label": "70\u201380%",
       "n": 314,
       "claimed": 0.7368,
-      "actual": 0.6752
+      "actual": 0.672
     },
     {
       "label": "80\u201390%",
@@ -411,10 +411,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.523,
+      "confidence": 0.557,
       "basis": {
-        "today_usd": 44121,
-        "change_24h": -0.29
+        "today_usd": 43379,
+        "change_24h": -3.74
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -425,10 +425,10 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.67
+        "today_max_kp": 3.0
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50912948,
-        "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
+        "top_id": 50919789,
+        "top_title": "Decoupling the Unix Dynamic Linker from the C Library"
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -485,7 +485,7 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.4,
+        "forecast_c": 19.5,
         "for_date": "2026-12-17",
         "city": "New Delhi"
       },
@@ -499,19 +499,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.528,
+      "confidence": 0.504,
       "basis": {
-        "today_usd": 44121,
-        "change_24h": -0.29,
+        "today_usd": 43379,
+        "change_24h": -3.74,
         "model": {
-          "p_event": 0.5282,
+          "p_event": 0.5043,
           "n_train": 140,
           "fallback": null,
           "features": [
-            -0.29,
-            -8.16352017983889,
-            -12.539893353420418,
-            3.7893180029651186
+            -3.74,
+            -9.707969943592198,
+            -14.010743949095094,
+            3.9400647336583177
           ],
           "weights": [
             0.0948,
@@ -532,26 +532,26 @@
       "family": "kp_storm",
       "variant": "model",
       "call": true,
-      "confidence": 0.603,
+      "confidence": 0.501,
       "basis": {
-        "today_max_kp": 3.67,
+        "today_max_kp": 3.0,
         "model": {
-          "p_event": 0.603,
+          "p_event": 0.5013,
           "n_train": 143,
           "fallback": null,
           "features": [
-            3.67,
-            3.3366666666666664,
-            3.0028571428571427,
+            3.0,
+            3.1133333333333333,
+            2.9071428571428575,
             5.0
           ],
           "weights": [
-            0.8911,
-            -0.4261,
-            -0.0944,
-            0.4005
+            0.8472,
+            -0.3887,
+            -0.088,
+            0.3948
           ],
-          "bias": -0.6311
+          "bias": -0.6632
         }
       },
       "made_on": "2026-12-16",
@@ -573,7 +573,7 @@
           "fallback": "laplace",
           "features": [
             5.7,
-            221.14285714285714,
+            218.14285714285714,
             5.385714285714286,
             1.0
           ]
@@ -623,8 +623,8 @@
       "call": true,
       "confidence": 0.909,
       "basis": {
-        "top_id": 50912948,
-        "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
+        "top_id": 50919789,
+        "top_title": "Decoupling the Unix Dynamic Linker from the C Library",
         "model": {
           "p_event": 0.9094,
           "n_train": 143,
@@ -652,18 +652,18 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.938,
+      "confidence": 0.95,
       "basis": {
-        "forecast_c": 19.4,
+        "forecast_c": 19.5,
         "for_date": "2026-12-17",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9376,
+          "p_event": 0.9564,
           "n_train": 121,
           "fallback": null,
           "features": [
-            0.6999999999999993,
-            2.024574029271343,
+            0.10000000000000142,
+            2.0124611797498106,
             0.32500000000000107,
             0.6000000000000014
           ],
@@ -20022,8 +20022,8 @@
       "resolve_on": "2026-12-16",
       "call": true,
       "confidence": 0.7,
-      "actual": true,
-      "correct": true
+      "actual": false,
+      "correct": false
     },
     {
       "id": "quake_m5",
@@ -20087,8 +20087,8 @@
       "resolve_on": "2026-12-16",
       "call": true,
       "confidence": 0.544,
-      "actual": true,
-      "correct": true
+      "actual": false,
+      "correct": false
     },
     {
       "id": "quake_m5_ml",
