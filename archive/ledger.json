@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T00:00:24.619854+00:00",
+  "updated": "2026-12-16T07:34:10.772552+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -72,25 +72,25 @@
     },
     "wiki_hold": {
       "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
-      "shared_days": 107,
-      "rule_correct": 62,
+      "shared_days": 108,
+      "rule_correct": 63,
       "model_correct": 62,
-      "rule_accuracy": 0.5794,
-      "model_accuracy": 0.5794,
-      "rule_brier": 0.2477,
-      "model_brier": 0.2594,
-      "rule_log_loss": 0.6893,
-      "model_log_loss": 0.7227,
+      "rule_accuracy": 0.5833,
+      "model_accuracy": 0.5741,
+      "rule_brier": 0.2467,
+      "model_brier": 0.2606,
+      "rule_log_loss": 0.6873,
+      "model_log_loss": 0.7249,
       "coin_flip": {
-        "n": 107,
+        "n": 108,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 239,
-        "rate": 0.6025,
-        "majority_accuracy": 0.6025
+        "n": 241,
+        "rate": 0.5975,
+        "majority_accuracy": 0.5975
       }
     },
     "hn_fade": {
@@ -141,26 +141,26 @@
     }
   },
   "totals": {
-    "graded": 1494,
-    "correct": 1145,
-    "accuracy": 0.7664,
-    "brier": 0.1485,
-    "log_loss": 0.4515,
+    "graded": 1496,
+    "correct": 1146,
+    "accuracy": 0.766,
+    "brier": 0.1486,
+    "log_loss": 0.4519,
     "open": 14,
-    "void": 59,
+    "void": 57,
     "days": 144
   },
   "baselines": {
     "coin_flip": {
-      "n": 1494,
+      "n": 1496,
       "accuracy": 0.5,
       "brier": 0.25,
       "log_loss": 0.6931
     },
     "base_rate": {
-      "n": 1494,
-      "rate": 0.7129,
-      "majority_accuracy": 0.7129
+      "n": 1496,
+      "rate": 0.7119,
+      "majority_accuracy": 0.7119
     }
   },
   "by_predictor": {
@@ -208,13 +208,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "graded": 132,
-      "correct": 77,
-      "accuracy": 0.5833,
-      "brier": 0.2445,
-      "log_loss": 0.6825,
-      "base_rate": 0.6136,
-      "majority_accuracy": 0.6136
+      "graded": 133,
+      "correct": 78,
+      "accuracy": 0.5865,
+      "brier": 0.2438,
+      "log_loss": 0.681,
+      "base_rate": 0.609,
+      "majority_accuracy": 0.609
     },
     "hn_fade": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
@@ -286,13 +286,13 @@
       "rule": "logistic regression",
       "family": "wiki_hold",
       "variant": "model",
-      "graded": 107,
+      "graded": 108,
       "correct": 62,
-      "accuracy": 0.5794,
-      "brier": 0.2594,
-      "log_loss": 0.7227,
-      "base_rate": 0.5888,
-      "majority_accuracy": 0.5888
+      "accuracy": 0.5741,
+      "brier": 0.2606,
+      "log_loss": 0.7249,
+      "base_rate": 0.5833,
+      "majority_accuracy": 0.5833
     },
     "hn_fade_ml": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
@@ -330,9 +330,9 @@
     },
     {
       "label": "60\u201370%",
-      "n": 157,
-      "claimed": 0.6396,
-      "actual": 0.5541
+      "n": 159,
+      "claimed": 0.6393,
+      "actual": 0.5535
     },
     {
       "label": "70\u201380%",
@@ -411,10 +411,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.551,
+      "confidence": 0.523,
       "basis": {
-        "today_usd": 44289,
-        "change_24h": -3.09
+        "today_usd": 44121,
+        "change_24h": -0.29
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -453,10 +453,10 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.62,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures"
+        "today_top": "Avengers:_Doomsday"
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50906571,
-        "top_title": "Researcher releases iOS zero-day after no response from Apple"
+        "top_id": 50912948,
+        "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -485,7 +485,7 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.8,
+        "forecast_c": 19.4,
         "for_date": "2026-12-17",
         "city": "New Delhi"
       },
@@ -499,19 +499,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.504,
+      "confidence": 0.528,
       "basis": {
-        "today_usd": 44289,
-        "change_24h": -3.09,
+        "today_usd": 44121,
+        "change_24h": -0.29,
         "model": {
-          "p_event": 0.5037,
+          "p_event": 0.5282,
           "n_train": 140,
           "fallback": null,
           "features": [
-            -3.09,
-            -7.813833440875884,
-            -12.20687057704125,
-            3.7640616852450877
+            -0.29,
+            -8.16352017983889,
+            -12.539893353420418,
+            3.7893180029651186
           ],
           "weights": [
             0.0948,
@@ -572,9 +572,9 @@
           "n_train": 143,
           "fallback": "laplace",
           "features": [
-            5.3,
-            220.71428571428572,
-            5.328571428571428,
+            5.7,
+            221.14285714285714,
+            5.385714285714286,
             1.0
           ]
         }
@@ -589,26 +589,26 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.618,
+      "confidence": 0.588,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures",
+        "today_top": "Avengers:_Doomsday",
         "model": {
-          "p_event": 0.6183,
-          "n_train": 132,
+          "p_event": 0.5881,
+          "n_train": 133,
           "fallback": null,
           "features": [
             1.0,
-            13.208664001869215,
-            0.9547519872201339,
+            13.296346936171021,
+            1.0293808790735688,
             1.0
           ],
           "weights": [
-            -0.1865,
-            -0.3453,
-            0.1723,
-            -0.3015
+            -0.1702,
+            -0.2903,
+            0.1359,
+            -0.3204
           ],
-          "bias": 0.4721
+          "bias": 0.4525
         }
       },
       "made_on": "2026-12-16",
@@ -623,8 +623,8 @@
       "call": true,
       "confidence": 0.909,
       "basis": {
-        "top_id": 50906571,
-        "top_title": "Researcher releases iOS zero-day after no response from Apple",
+        "top_id": 50912948,
+        "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
         "model": {
           "p_event": 0.9094,
           "n_train": 143,
@@ -652,17 +652,17 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.941,
+      "confidence": 0.938,
       "basis": {
-        "forecast_c": 19.8,
+        "forecast_c": 19.4,
         "for_date": "2026-12-17",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9412,
+          "p_event": 0.9376,
           "n_train": 121,
           "fallback": null,
           "features": [
-            0.6000000000000014,
+            0.6999999999999993,
             2.024574029271343,
             0.32500000000000107,
             0.6000000000000014
@@ -20039,6 +20039,19 @@
       "correct": true
     },
     {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16",
+      "call": false,
+      "confidence": 0.62,
+      "actual": false,
+      "correct": true
+    },
+    {
       "id": "hn_fade",
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
       "rule": "decay",
@@ -20089,6 +20102,19 @@
       "confidence": 0.95,
       "actual": true,
       "correct": true
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "made_on": "2026-12-15",
+      "resolve_on": "2026-12-16",
+      "call": true,
+      "confidence": 0.618,
+      "actual": false,
+      "correct": false
     },
     {
       "id": "hn_fade_ml",

@@ -1,48 +1,48 @@
 {
   "date": "2026-12-16",
-  "fetched_at": "2026-12-16T00:00:20.108902+00:00",
+  "fetched_at": "2026-12-16T07:34:09.091977+00:00",
   "observations": {
     "btc": {
-      "usd": 44289,
-      "usd_24h_change": -3.09
+      "usd": 44121,
+      "usd_24h_change": -0.29
     },
     "kp": {
       "max_kp": 3.67,
-      "latest_kp": 2.0,
+      "latest_kp": 2.33,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.3,
-      "count": 229,
-      "strongest_place": "24 km NW of Norsup, Vanuatu"
+      "max_mag": 5.7,
+      "count": 232,
+      "strongest_place": "Bonin Islands, Japan region"
     },
     "wiki": {
-      "top": "Wikipedia:Featured_pictures",
-      "views": 545066,
-      "for_date": "2026-12-14"
+      "top": "Avengers:_Doomsday",
+      "views": 595017,
+      "for_date": "2026-12-15"
     },
     "hn": {
-      "top_id": 50906571,
-      "top_title": "Researcher releases iOS zero-day after no response from Apple",
+      "top_id": 50912948,
+      "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
       "top10": [
+        50912948,
+        50915069,
         50906571,
-        50910525,
+        50914441,
         50909348,
+        50910525,
         50911482,
-        50905886,
-        50906074,
-        50907779,
-        50905666,
-        50870960,
-        50906767
+        50913660,
+        50869955,
+        50914594
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 19.2,
       "actual_prev_date": "2026-12-15",
-      "today": 19.2,
-      "forecast_next": 19.8,
+      "today": 18.7,
+      "forecast_next": 19.4,
       "forecast_next_date": "2026-12-17"
     }
   },
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.551,
+      "confidence": 0.523,
       "basis": {
-        "today_usd": 44289,
-        "change_24h": -3.09
+        "today_usd": 44121,
+        "change_24h": -0.29
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -96,10 +96,10 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.62,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures"
+        "today_top": "Avengers:_Doomsday"
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50906571,
-        "top_title": "Researcher releases iOS zero-day after no response from Apple"
+        "top_id": 50912948,
+        "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]"
       },
       "made_on": "2026-12-16",
       "resolve_on": "2026-12-17"
@@ -128,7 +128,7 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.8,
+        "forecast_c": 19.4,
         "for_date": "2026-12-17",
         "city": "New Delhi"
       },
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.504,
+      "confidence": 0.528,
       "basis": {
-        "today_usd": 44289,
-        "change_24h": -3.09,
+        "today_usd": 44121,
+        "change_24h": -0.29,
         "model": {
-          "p_event": 0.5037,
+          "p_event": 0.5282,
           "n_train": 140,
           "fallback": null,
           "features": [
-            -3.09,
-            -7.813833440875884,
-            -12.20687057704125,
-            3.7640616852450877
+            -0.29,
+            -8.16352017983889,
+            -12.539893353420418,
+            3.7893180029651186
           ],
           "weights": [
             0.0948,
@@ -215,9 +215,9 @@
           "n_train": 143,
           "fallback": "laplace",
           "features": [
-            5.3,
-            220.71428571428572,
-            5.328571428571428,
+            5.7,
+            221.14285714285714,
+            5.385714285714286,
             1.0
           ]
         }
@@ -232,26 +232,26 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.618,
+      "confidence": 0.588,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures",
+        "today_top": "Avengers:_Doomsday",
         "model": {
-          "p_event": 0.6183,
-          "n_train": 132,
+          "p_event": 0.5881,
+          "n_train": 133,
           "fallback": null,
           "features": [
             1.0,
-            13.208664001869215,
-            0.9547519872201339,
+            13.296346936171021,
+            1.0293808790735688,
             1.0
           ],
           "weights": [
-            -0.1865,
-            -0.3453,
-            0.1723,
-            -0.3015
+            -0.1702,
+            -0.2903,
+            0.1359,
+            -0.3204
           ],
-          "bias": 0.4721
+          "bias": 0.4525
         }
       },
       "made_on": "2026-12-16",
@@ -266,8 +266,8 @@
       "call": true,
       "confidence": 0.909,
       "basis": {
-        "top_id": 50906571,
-        "top_title": "Researcher releases iOS zero-day after no response from Apple",
+        "top_id": 50912948,
+        "top_title": "Rtings discovers TV firmware mentioning their name, used to cheat during testing [video]",
         "model": {
           "p_event": 0.9094,
           "n_train": 143,
@@ -295,17 +295,17 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.941,
+      "confidence": 0.938,
       "basis": {
-        "forecast_c": 19.8,
+        "forecast_c": 19.4,
         "for_date": "2026-12-17",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9412,
+          "p_event": 0.9376,
           "n_train": 121,
           "fallback": null,
           "features": [
-            0.6000000000000014,
+            0.6999999999999993,
             2.024574029271343,
             0.32500000000000107,
             0.6000000000000014
