@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-16",
-  "fetched_at": "2026-12-16T22:50:05.018534+00:00",
+  "date": "2026-12-17",
+  "fetched_at": "2026-12-17T10:45:15.466323+00:00",
   "observations": {
     "btc": {
-      "usd": 44020,
-      "usd_24h_change": -2.08
+      "usd": 45459,
+      "usd_24h_change": 4.14
     },
     "kp": {
-      "max_kp": 3.0,
-      "latest_kp": 1.67,
+      "max_kp": 2.33,
+      "latest_kp": 1.33,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.7,
-      "count": 217,
+      "count": 198,
       "strongest_place": "Rat Islands, Aleutian Islands, Alaska"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
-      "views": 595017,
-      "for_date": "2026-12-15"
+      "views": 1499071,
+      "for_date": "2026-12-16"
     },
     "hn": {
-      "top_id": 50924202,
-      "top_title": "The end of Anna's Archive",
+      "top_id": 50927980,
+      "top_title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
       "top10": [
+        50927980,
         50924202,
+        50932572,
         50925154,
-        50925298,
-        50924548,
-        50923985,
-        50925118,
-        50921804,
-        50924467,
-        50920167,
-        50925648
+        50877720,
+        50933107,
+        50928210,
+        50926931,
+        50866380,
+        50933620
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 19.4,
       "actual_prev_date": "2026-12-16",
-      "today": 19.8,
-      "forecast_next": 19.4,
+      "today": 18.9,
+      "forecast_next": 19.1,
       "forecast_next_date": "2026-12-18"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.541,
+      "call": true,
+      "confidence": 0.561,
       "basis": {
-        "today_usd": 44020,
-        "change_24h": -2.08
+        "today_usd": 45459,
+        "change_24h": 4.14
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.0
+        "today_max_kp": 2.33
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.62,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
         "today_top": "Avengers:_Doomsday"
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50924202,
-        "top_title": "The end of Anna's Archive"
+        "top_id": 50927980,
+        "top_title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.4,
+        "forecast_c": 19.1,
         "for_date": "2026-12-18",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.514,
+      "confidence": 0.532,
       "basis": {
-        "today_usd": 44020,
-        "change_24h": -2.08,
+        "today_usd": 45459,
+        "change_24h": 4.14,
         "model": {
-          "p_event": 0.5141,
-          "n_train": 140,
+          "p_event": 0.5325,
+          "n_train": 141,
           "fallback": null,
           "features": [
-            -2.08,
-            -8.373748516953562,
-            -12.740103474934095,
-            3.8061268081079236
+            4.14,
+            -2.2849404582778066,
+            -4.210127062393321,
+            3.966137144938102
           ],
           "weights": [
-            0.0948,
-            -0.0403,
-            -0.1192,
-            -0.1258
+            0.1018,
+            -0.0591,
+            -0.1267,
+            -0.111
           ],
-          "bias": 0.057
+          "bias": 0.0709
         }
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "kp_storm_ml",
@@ -174,31 +174,31 @@
       "rule": "logistic regression",
       "family": "kp_storm",
       "variant": "model",
-      "call": true,
-      "confidence": 0.501,
+      "call": false,
+      "confidence": 0.811,
       "basis": {
-        "today_max_kp": 3.0,
+        "today_max_kp": 2.33,
         "model": {
-          "p_event": 0.5013,
-          "n_train": 143,
+          "p_event": 0.1886,
+          "n_train": 144,
           "fallback": null,
           "features": [
+            2.33,
             3.0,
-            3.1133333333333333,
-            2.9071428571428575,
-            5.0
+            2.858571428571428,
+            2.0
           ],
           "weights": [
-            0.8472,
-            -0.3887,
-            -0.088,
-            0.3948
+            0.8586,
+            -0.3911,
+            -0.0851,
+            0.3647
           ],
-          "bias": -0.6632
+          "bias": -0.6747
         }
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9931,
-          "n_train": 143,
+          "p_event": 0.9932,
+          "n_train": 144,
           "fallback": "laplace",
           "features": [
             5.7,
-            219.0,
-            5.385714285714286,
+            214.85714285714286,
+            5.471428571428571,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.588,
+      "confidence": 0.656,
       "basis": {
         "today_top": "Avengers:_Doomsday",
         "model": {
-          "p_event": 0.5881,
-          "n_train": 133,
+          "p_event": 0.6561,
+          "n_train": 134,
           "fallback": null,
           "features": [
-            1.0,
-            13.296346936171021,
-            1.0293808790735688,
-            1.0
+            2.0,
+            14.220356807952582,
+            2.1027164294668537,
+            0.0
           ],
           "weights": [
-            -0.1702,
-            -0.2903,
-            0.1359,
-            -0.3204
+            -0.1795,
+            -0.3217,
+            0.1576,
+            -0.3093
           ],
-          "bias": 0.4525
+          "bias": 0.4647
         }
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.909,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 50924202,
-        "top_title": "The end of Anna's Archive",
+        "top_id": 50927980,
+        "top_title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
         "model": {
-          "p_event": 0.9094,
-          "n_train": 143,
+          "p_event": 0.9971,
+          "n_train": 144,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            2.0
+            0.2,
+            2.0,
+            3.0
           ],
           "weights": [
-            0.4773,
-            -0.2547,
-            0.242
+            0.4924,
+            -0.2594,
+            0.2622
           ],
-          "bias": 2.6309
+          "bias": 2.5522
         }
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-17"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-18"
     },
     {
       "id": "forecast_hit_ml",
@@ -297,18 +297,18 @@
       "call": true,
       "confidence": 0.95,
       "basis": {
-        "forecast_c": 19.4,
+        "forecast_c": 19.1,
         "for_date": "2026-12-18",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9509,
+          "p_event": 0.9573,
           "n_train": 123,
           "fallback": null,
           "features": [
-            0.40000000000000213,
-            2.0007248686413632,
-            0.32500000000000107,
-            0.6000000000000014
+            0.20000000000000284,
+            1.9632625906892847,
+            0.5000000000000007,
+            0.8000000000000007
           ],
           "weights": [
             -0.6867,
@@ -319,8 +319,8 @@
           "bias": 2.7399
         }
       },
-      "made_on": "2026-12-16",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-17",
+      "resolve_on": "2026-12-19"
     }
   ]
 }
