@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T10:45:16.887050+00:00",
+  "updated": "2026-12-17T20:10:22.338885+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -96,14 +96,14 @@
     "hn_fade": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
       "shared_days": 119,
-      "rule_correct": 109,
-      "model_correct": 109,
-      "rule_accuracy": 0.916,
-      "model_accuracy": 0.916,
-      "rule_brier": 0.0783,
-      "model_brier": 0.0776,
-      "rule_log_loss": 0.2953,
-      "model_log_loss": 0.2936,
+      "rule_correct": 110,
+      "model_correct": 110,
+      "rule_accuracy": 0.9244,
+      "model_accuracy": 0.9244,
+      "rule_brier": 0.0719,
+      "model_brier": 0.0707,
+      "rule_log_loss": 0.2785,
+      "model_log_loss": 0.2743,
       "coin_flip": {
         "n": 119,
         "accuracy": 0.5,
@@ -112,8 +112,8 @@
       },
       "base_rate": {
         "n": 263,
-        "rate": 0.9163,
-        "majority_accuracy": 0.9163
+        "rate": 0.924,
+        "majority_accuracy": 0.924
       }
     },
     "forecast_hit": {
@@ -142,10 +142,10 @@
   },
   "totals": {
     "graded": 1510,
-    "correct": 1153,
-    "accuracy": 0.7636,
-    "brier": 0.1496,
-    "log_loss": 0.4544,
+    "correct": 1155,
+    "accuracy": 0.7649,
+    "brier": 0.1486,
+    "log_loss": 0.4516,
     "open": 14,
     "void": 55,
     "days": 145
@@ -159,8 +159,8 @@
     },
     "base_rate": {
       "n": 1510,
-      "rate": 0.7106,
-      "majority_accuracy": 0.7106
+      "rate": 0.7119,
+      "majority_accuracy": 0.7119
     }
   },
   "by_predictor": {
@@ -222,12 +222,12 @@
       "family": "hn_fade",
       "variant": "rule",
       "graded": 144,
-      "correct": 132,
-      "accuracy": 0.9167,
-      "brier": 0.0777,
-      "log_loss": 0.2939,
-      "base_rate": 0.9167,
-      "majority_accuracy": 0.9167
+      "correct": 133,
+      "accuracy": 0.9236,
+      "brier": 0.0725,
+      "log_loss": 0.28,
+      "base_rate": 0.9236,
+      "majority_accuracy": 0.9236
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
@@ -300,12 +300,12 @@
       "family": "hn_fade",
       "variant": "model",
       "graded": 119,
-      "correct": 109,
-      "accuracy": 0.916,
-      "brier": 0.0776,
-      "log_loss": 0.2936,
-      "base_rate": 0.916,
-      "majority_accuracy": 0.916
+      "correct": 110,
+      "accuracy": 0.9244,
+      "brier": 0.0707,
+      "log_loss": 0.2743,
+      "base_rate": 0.9244,
+      "majority_accuracy": 0.9244
     },
     "forecast_hit_ml": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
@@ -344,13 +344,13 @@
       "label": "80\u201390%",
       "n": 336,
       "claimed": 0.8447,
-      "actual": 0.8839
+      "actual": 0.8869
     },
     {
       "label": "90\u2013100%",
       "n": 453,
       "claimed": 0.9437,
-      "actual": 0.9581
+      "actual": 0.9603
     }
   ],
   "open_bets": [
@@ -411,10 +411,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.561,
+      "confidence": 0.567,
       "basis": {
-        "today_usd": 45459,
-        "change_24h": 4.14
+        "today_usd": 45792,
+        "change_24h": 4.69
       },
       "made_on": "2026-12-17",
       "resolve_on": "2026-12-18"
@@ -428,7 +428,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.33
+        "today_max_kp": 1.67
       },
       "made_on": "2026-12-17",
       "resolve_on": "2026-12-18"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50927980,
-        "top_title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving"
+        "top_id": 50940325,
+        "top_title": "Mistral 5 Nano and Flash"
       },
       "made_on": "2026-12-17",
       "resolve_on": "2026-12-18"
@@ -485,8 +485,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.1,
-        "for_date": "2026-12-18",
+        "forecast_c": 20.7,
+        "for_date": "2026-12-19",
         "city": "New Delhi"
       },
       "made_on": "2026-12-17",
@@ -499,19 +499,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.532,
+      "confidence": 0.531,
       "basis": {
-        "today_usd": 45459,
-        "change_24h": 4.14,
+        "today_usd": 45792,
+        "change_24h": 4.69,
         "model": {
-          "p_event": 0.5325,
+          "p_event": 0.5309,
           "n_train": 141,
           "fallback": null,
           "features": [
-            4.14,
-            -2.2849404582778066,
-            -4.210127062393321,
-            3.966137144938102
+            4.69,
+            -1.5691500795322666,
+            -3.508439218661108,
+            4.047027997417999
           ],
           "weights": [
             0.1018,
@@ -532,17 +532,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.811,
+      "confidence": 0.861,
       "basis": {
-        "today_max_kp": 2.33,
+        "today_max_kp": 1.67,
         "model": {
-          "p_event": 0.1886,
+          "p_event": 0.139,
           "n_train": 144,
           "fallback": null,
           "features": [
-            2.33,
-            3.0,
-            2.858571428571428,
+            1.67,
+            2.78,
+            2.7642857142857147,
             2.0
           ],
           "weights": [
@@ -573,7 +573,7 @@
           "fallback": "laplace",
           "features": [
             5.7,
-            214.85714285714286,
+            219.0,
             5.471428571428571,
             1.0
           ]
@@ -621,25 +621,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.919,
       "basis": {
-        "top_id": 50927980,
-        "top_title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+        "top_id": 50940325,
+        "top_title": "Mistral 5 Nano and Flash",
         "model": {
-          "p_event": 0.9971,
+          "p_event": 0.9194,
           "n_train": 144,
           "fallback": null,
           "features": [
-            0.2,
-            2.0,
+            0.0,
+            11.0,
             3.0
           ],
           "weights": [
-            0.4924,
-            -0.2594,
-            0.2622
+            0.4754,
+            -0.2539,
+            0.2393
           ],
-          "bias": 2.5522
+          "bias": 2.6371
         }
       },
       "made_on": "2026-12-17",
@@ -652,20 +652,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.857,
       "basis": {
-        "forecast_c": 19.1,
-        "for_date": "2026-12-18",
+        "forecast_c": 20.7,
+        "for_date": "2026-12-19",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9573,
+          "p_event": 0.8574,
           "n_train": 123,
           "fallback": null,
           "features": [
-            0.20000000000000284,
-            1.9632625906892847,
-            0.5000000000000007,
-            0.8000000000000007
+            2.099999999999998,
+            1.9935144845222472,
+            0.40000000000000097,
+            0.6000000000000014
           ],
           "weights": [
             -0.6867,
@@ -20243,8 +20243,8 @@
       "resolve_on": "2026-12-17",
       "call": true,
       "confidence": 0.88,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     },
     {
       "id": "btc_up_ml",
@@ -20308,8 +20308,8 @@
       "resolve_on": "2026-12-17",
       "call": true,
       "confidence": 0.909,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     }
   ]
 }

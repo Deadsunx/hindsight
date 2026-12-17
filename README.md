@@ -36,7 +36,7 @@ test.
 <!-- LEDGER:START -->
 ### Standing — 2026-12-17
 
-**1153 right / 1510 settled (76%)** · Brier 0.150 · log loss 0.454 · 14 still open
+**1155 right / 1510 settled (76%)** · Brier 0.149 · log loss 0.452 · 14 still open
 
 Saying "50%" to all 1510 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
 
@@ -46,13 +46,13 @@ Saying "50%" to all 1510 of them instead would score Brier 0.250, log loss 0.693
 | Geomagnetic Kp will exceed 3 within the next 24 hours. | persistence | n=144 | 100/144 (69%) | 0.210 | 0.610 |
 | A magnitude 5.0+ earthquake will strike somewhere tomorrow. | base rate | n=144 | 144/144 (100%) | 0.003 | 0.054 |
 | Today's most-read Wikipedia article will still be #1 tomorrow. | persistence | n=134 | 78/134 (58%) | 0.245 | 0.683 |
-| The current #1 story on Hacker News will fall out of the top 10. | decay | n=144 | 132/144 (92%) | 0.078 | 0.294 |
+| The current #1 story on Hacker News will fall out of the top 10. | decay | n=144 | 133/144 (92%) | 0.072 | 0.280 |
 | Tomorrow's high in New Delhi will land within 2°C of today's forecast. | trust the forecaster | n=123 | 113/123 (92%) | 0.089 | 0.336 |
 | Bitcoin will be higher tomorrow than it is today. | logistic regression | n=116 | 55/116 (47%) | 0.292 | 0.799 |
 | Geomagnetic Kp will exceed 3 within the next 24 hours. | logistic regression | n=119 | 85/119 (71%) | 0.207 | 0.621 |
 | A magnitude 5.0+ earthquake will strike somewhere tomorrow. | logistic regression | n=119 | 119/119 (100%) | 0.003 | 0.051 |
 | Today's most-read Wikipedia article will still be #1 tomorrow. | logistic regression | n=109 | 63/109 (58%) | 0.260 | 0.723 |
-| The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=119 | 109/119 (92%) | 0.078 | 0.294 |
+| The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=119 | 110/119 (92%) | 0.071 | 0.274 |
 | Tomorrow's high in New Delhi will land within 2°C of today's forecast. | logistic regression | n=97 | 88/97 (91%) | 0.083 | 0.306 |
 | _coin flip — the baseline_ | _50% to everything_ | n=1510 | _50%_ | _0.250_ | _0.693_ |
 
@@ -60,18 +60,18 @@ _Sample is 1510 settled bets across 145 days. Nothing here is significant yet, a
 
 **Open bets, placed today:**
 
-- **yes** — Bitcoin will be higher tomorrow than it is today. _(56% confident, momentum)_
+- **yes** — Bitcoin will be higher tomorrow than it is today. _(57% confident, momentum)_
 - **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(78% confident, persistence)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, base rate)_
 - **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(70% confident, persistence)_
 - **yes** — The current #1 story on Hacker News will fall out of the top 10. _(88% confident, decay)_
 - **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(80% confident, trust the forecaster)_
 - **yes** — Bitcoin will be higher tomorrow than it is today. _(53% confident, logistic regression)_
-- **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(81% confident, logistic regression)_
+- **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(86% confident, logistic regression)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, logistic regression)_
 - **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(66% confident, logistic regression)_
-- **yes** — The current #1 story on Hacker News will fall out of the top 10. _(95% confident, logistic regression)_
-- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(95% confident, logistic regression)_
+- **yes** — The current #1 story on Hacker News will fall out of the top 10. _(92% confident, logistic regression)_
+- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(86% confident, logistic regression)_
 
 <!-- LEDGER:END -->
 
