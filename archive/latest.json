@@ -1,20 +1,20 @@
 {
   "date": "2026-12-18",
-  "fetched_at": "2026-12-18T10:19:00.045309+00:00",
+  "fetched_at": "2026-12-18T20:14:27.059896+00:00",
   "observations": {
     "btc": {
-      "usd": 44251,
-      "usd_24h_change": -2.08
+      "usd": 45601,
+      "usd_24h_change": -0.47
     },
     "kp": {
       "max_kp": 2.33,
-      "latest_kp": 1.67,
+      "latest_kp": 1.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.9,
-      "count": 207,
-      "strongest_place": "76 km SSW of Ende, Indonesia"
+      "max_mag": 7.1,
+      "count": 194,
+      "strongest_place": "East of Hokkaido, Japan"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-17"
     },
     "hn": {
-      "top_id": 50947153,
-      "top_title": "The Hacker News community in your city",
+      "top_id": 50955002,
+      "top_title": "Anna's Archive Torrent Swarm Triage",
       "top10": [
-        50947153,
-        50947421,
-        50940325,
-        50948647,
-        50936183,
-        50947359,
-        50948271,
-        50924121,
-        50931799,
-        50936753
+        50955002,
+        50953208,
+        50954980,
+        50953587,
+        50953345,
+        50952346,
+        50955630,
+        50955223,
+        50951802,
+        50947153
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 19.1,
-      "actual_prev_date": "2026-12-17",
-      "today": 18.2,
-      "forecast_next": 20.0,
-      "forecast_next_date": "2026-12-19"
+      "actual_prev": 18.9,
+      "actual_prev_date": "2026-12-18",
+      "today": 20.0,
+      "forecast_next": 21.0,
+      "forecast_next_date": "2026-12-20"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.541,
+      "confidence": 0.525,
       "basis": {
-        "today_usd": 44251,
-        "change_24h": -2.08
+        "today_usd": 45601,
+        "change_24h": -0.47
       },
       "made_on": "2026-12-18",
       "resolve_on": "2026-12-19"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50947153,
-        "top_title": "The Hacker News community in your city"
+        "top_id": 50955002,
+        "top_title": "Anna's Archive Torrent Swarm Triage"
       },
       "made_on": "2026-12-18",
       "resolve_on": "2026-12-19"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 20.0,
-        "for_date": "2026-12-19",
+        "forecast_c": 21.0,
+        "for_date": "2026-12-20",
         "city": "New Delhi"
       },
       "made_on": "2026-12-18",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.502,
+      "confidence": 0.507,
       "basis": {
-        "today_usd": 44251,
-        "change_24h": -2.08,
+        "today_usd": 45601,
+        "change_24h": -0.47,
         "model": {
-          "p_event": 0.4983,
+          "p_event": 0.4927,
           "n_train": 142,
           "fallback": null,
           "features": [
-            -2.08,
-            -2.672326573703432,
-            -4.875427244781704,
-            3.0093771408726777
+            -0.47,
+            0.29692517485593317,
+            -1.9733872181259215,
+            2.937223208985964
           ],
           "weights": [
             0.0592,
@@ -215,9 +215,9 @@
           "n_train": 145,
           "fallback": "laplace",
           "features": [
-            5.9,
-            212.0,
-            5.571428571428571,
+            7.1,
+            210.14285714285714,
+            5.742857142857143,
             1.0
           ]
         }
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.928,
       "basis": {
-        "top_id": 50947153,
-        "top_title": "The Hacker News community in your city",
+        "top_id": 50955002,
+        "top_title": "Anna's Archive Torrent Swarm Triage",
         "model": {
-          "p_event": 0.9989,
+          "p_event": 0.9284,
           "n_train": 145,
           "fallback": null,
           "features": [
-            0.3,
-            3.0,
+            0.0,
+            11.0,
             4.0
           ],
           "weights": [
-            0.4931,
-            -0.2604,
-            0.2203
+            0.4735,
+            -0.2529,
+            0.2403
           ],
-          "bias": 2.5508
+          "bias": 2.6439
         }
       },
       "made_on": "2026-12-18",
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.882,
+      "confidence": 0.928,
       "basis": {
-        "forecast_c": 20.0,
-        "for_date": "2026-12-19",
+        "forecast_c": 21.0,
+        "for_date": "2026-12-20",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8822,
-          "n_train": 123,
+          "p_event": 0.928,
+          "n_train": 124,
           "fallback": null,
           "features": [
-            1.8000000000000007,
-            2.088755610405392,
+            1.0,
+            2.1076289996107005,
             0.40000000000000097,
             0.6000000000000014
           ],
           "weights": [
-            -0.6867,
-            0.2101,
-            -0.4314,
-            0.7148
+            -0.6884,
+            0.217,
+            -0.4355,
+            0.712
           ],
-          "bias": 2.7399
+          "bias": 2.7498
         }
       },
       "made_on": "2026-12-18",
