@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-17",
-  "fetched_at": "2026-12-17T20:10:20.587339+00:00",
+  "date": "2026-12-18",
+  "fetched_at": "2026-12-18T10:19:00.045309+00:00",
   "observations": {
     "btc": {
-      "usd": 45792,
-      "usd_24h_change": 4.69
+      "usd": 44251,
+      "usd_24h_change": -2.08
     },
     "kp": {
-      "max_kp": 1.67,
+      "max_kp": 2.33,
       "latest_kp": 1.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.7,
-      "count": 227,
-      "strongest_place": "Rat Islands, Aleutian Islands, Alaska"
+      "max_mag": 5.9,
+      "count": 207,
+      "strongest_place": "76 km SSW of Ende, Indonesia"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
-      "views": 1499071,
-      "for_date": "2026-12-16"
+      "views": 1370914,
+      "for_date": "2026-12-17"
     },
     "hn": {
-      "top_id": 50940325,
-      "top_title": "Mistral 5 Nano and Flash",
+      "top_id": 50947153,
+      "top_title": "The Hacker News community in your city",
       "top10": [
+        50947153,
+        50947421,
         50940325,
+        50948647,
         50936183,
-        50936753,
-        50938868,
-        50939439,
-        50927911,
-        50940786,
-        50930817,
-        50936177,
-        50938897
+        50947359,
+        50948271,
+        50924121,
+        50931799,
+        50936753
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 19.1,
       "actual_prev_date": "2026-12-17",
-      "today": 18.6,
-      "forecast_next": 20.7,
+      "today": 18.2,
+      "forecast_next": 20.0,
       "forecast_next_date": "2026-12-19"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.567,
+      "call": false,
+      "confidence": 0.541,
       "basis": {
-        "today_usd": 45792,
-        "change_24h": 4.69
+        "today_usd": 44251,
+        "change_24h": -2.08
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 1.67
+        "today_max_kp": 2.33
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Avengers:_Doomsday"
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50940325,
-        "top_title": "Mistral 5 Nano and Flash"
+        "top_id": 50947153,
+        "top_title": "The Hacker News community in your city"
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 20.7,
+        "forecast_c": 20.0,
         "for_date": "2026-12-19",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-19"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-20"
     },
     {
       "id": "btc_up_ml",
@@ -141,32 +141,32 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.531,
+      "call": false,
+      "confidence": 0.502,
       "basis": {
-        "today_usd": 45792,
-        "change_24h": 4.69,
+        "today_usd": 44251,
+        "change_24h": -2.08,
         "model": {
-          "p_event": 0.5309,
-          "n_train": 141,
+          "p_event": 0.4983,
+          "n_train": 142,
           "fallback": null,
           "features": [
-            4.69,
-            -1.5691500795322666,
-            -3.508439218661108,
-            4.047027997417999
+            -2.08,
+            -2.672326573703432,
+            -4.875427244781704,
+            3.0093771408726777
           ],
           "weights": [
-            0.1018,
-            -0.0591,
-            -0.1267,
-            -0.111
+            0.0592,
+            -0.0312,
+            -0.1275,
+            -0.134
           ],
-          "bias": 0.0709
+          "bias": 0.0562
         }
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.861,
+      "confidence": 0.712,
       "basis": {
-        "today_max_kp": 1.67,
+        "today_max_kp": 2.33,
         "model": {
-          "p_event": 0.139,
-          "n_train": 144,
+          "p_event": 0.2876,
+          "n_train": 145,
           "fallback": null,
           "features": [
-            1.67,
-            2.78,
-            2.7642857142857147,
-            2.0
+            2.33,
+            2.3333333333333335,
+            2.6685714285714286,
+            2.67
           ],
           "weights": [
-            0.8586,
-            -0.3911,
-            -0.0851,
-            0.3647
+            0.8674,
+            -0.3962,
+            -0.0828,
+            0.3679
           ],
-          "bias": -0.6747
+          "bias": -0.6887
         }
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9932,
-          "n_train": 144,
+          "n_train": 145,
           "fallback": "laplace",
           "features": [
-            5.7,
-            219.0,
-            5.471428571428571,
+            5.9,
+            212.0,
+            5.571428571428571,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.656,
+      "confidence": 0.633,
       "basis": {
         "today_top": "Avengers:_Doomsday",
         "model": {
-          "p_event": 0.6561,
-          "n_train": 134,
+          "p_event": 0.6333,
+          "n_train": 135,
           "fallback": null,
           "features": [
-            2.0,
-            14.220356807952582,
-            2.1027164294668537,
+            3.0,
+            14.130988958081252,
+            1.6502309040898957,
             0.0
           ],
           "weights": [
-            -0.1795,
-            -0.3217,
-            0.1576,
-            -0.3093
+            -0.1976,
+            -0.3359,
+            0.1897,
+            -0.3336
           ],
-          "bias": 0.4647
+          "bias": 0.4777
         }
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.919,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 50940325,
-        "top_title": "Mistral 5 Nano and Flash",
+        "top_id": 50947153,
+        "top_title": "The Hacker News community in your city",
         "model": {
-          "p_event": 0.9194,
-          "n_train": 144,
+          "p_event": 0.9989,
+          "n_train": 145,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            3.0
+            0.3,
+            3.0,
+            4.0
           ],
           "weights": [
-            0.4754,
-            -0.2539,
-            0.2393
+            0.4931,
+            -0.2604,
+            0.2203
           ],
-          "bias": 2.6371
+          "bias": 2.5508
         }
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-18"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-19"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,18 +295,18 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.857,
+      "confidence": 0.882,
       "basis": {
-        "forecast_c": 20.7,
+        "forecast_c": 20.0,
         "for_date": "2026-12-19",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8574,
+          "p_event": 0.8822,
           "n_train": 123,
           "fallback": null,
           "features": [
-            2.099999999999998,
-            1.9935144845222472,
+            1.8000000000000007,
+            2.088755610405392,
             0.40000000000000097,
             0.6000000000000014
           ],
@@ -319,8 +319,8 @@
           "bias": 2.7399
         }
       },
-      "made_on": "2026-12-17",
-      "resolve_on": "2026-12-19"
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-20"
     }
   ]
 }

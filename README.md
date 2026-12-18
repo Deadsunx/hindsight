@@ -34,44 +34,44 @@ two-line guard in [`learn.py`](learn.py); the reason it was ever found is the
 test.
 
 <!-- LEDGER:START -->
-### Standing — 2026-12-17
+### Standing — 2026-12-18
 
-**1155 right / 1510 settled (76%)** · Brier 0.149 · log loss 0.452 · 14 still open
+**1161 right / 1520 settled (76%)** · Brier 0.149 · log loss 0.454 · 14 still open
 
-Saying "50%" to all 1510 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
+Saying "50%" to all 1520 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
 
 | Call | Answered by | Settled | Right | Brier | Log loss |
 | --- | --- | --- | --- | --- | --- |
-| Bitcoin will be higher tomorrow than it is today. | momentum | n=142 | 67/142 (47%) | 0.253 | 0.699 |
-| Geomagnetic Kp will exceed 3 within the next 24 hours. | persistence | n=144 | 100/144 (69%) | 0.210 | 0.610 |
-| A magnitude 5.0+ earthquake will strike somewhere tomorrow. | base rate | n=144 | 144/144 (100%) | 0.003 | 0.054 |
-| Today's most-read Wikipedia article will still be #1 tomorrow. | persistence | n=134 | 78/134 (58%) | 0.245 | 0.683 |
-| The current #1 story on Hacker News will fall out of the top 10. | decay | n=144 | 133/144 (92%) | 0.072 | 0.280 |
+| Bitcoin will be higher tomorrow than it is today. | momentum | n=143 | 67/143 (47%) | 0.254 | 0.700 |
+| Geomagnetic Kp will exceed 3 within the next 24 hours. | persistence | n=145 | 101/145 (70%) | 0.209 | 0.607 |
+| A magnitude 5.0+ earthquake will strike somewhere tomorrow. | base rate | n=145 | 145/145 (100%) | 0.003 | 0.054 |
+| Today's most-read Wikipedia article will still be #1 tomorrow. | persistence | n=135 | 79/135 (59%) | 0.244 | 0.681 |
+| The current #1 story on Hacker News will fall out of the top 10. | decay | n=145 | 133/145 (92%) | 0.077 | 0.293 |
 | Tomorrow's high in New Delhi will land within 2°C of today's forecast. | trust the forecaster | n=123 | 113/123 (92%) | 0.089 | 0.336 |
-| Bitcoin will be higher tomorrow than it is today. | logistic regression | n=116 | 55/116 (47%) | 0.292 | 0.799 |
-| Geomagnetic Kp will exceed 3 within the next 24 hours. | logistic regression | n=119 | 85/119 (71%) | 0.207 | 0.621 |
-| A magnitude 5.0+ earthquake will strike somewhere tomorrow. | logistic regression | n=119 | 119/119 (100%) | 0.003 | 0.051 |
-| Today's most-read Wikipedia article will still be #1 tomorrow. | logistic regression | n=109 | 63/109 (58%) | 0.260 | 0.723 |
-| The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=119 | 110/119 (92%) | 0.071 | 0.274 |
+| Bitcoin will be higher tomorrow than it is today. | logistic regression | n=117 | 55/117 (47%) | 0.292 | 0.798 |
+| Geomagnetic Kp will exceed 3 within the next 24 hours. | logistic regression | n=120 | 86/120 (72%) | 0.206 | 0.617 |
+| A magnitude 5.0+ earthquake will strike somewhere tomorrow. | logistic regression | n=120 | 120/120 (100%) | 0.003 | 0.051 |
+| Today's most-read Wikipedia article will still be #1 tomorrow. | logistic regression | n=110 | 64/110 (58%) | 0.258 | 0.720 |
+| The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=120 | 110/120 (92%) | 0.077 | 0.293 |
 | Tomorrow's high in New Delhi will land within 2°C of today's forecast. | logistic regression | n=97 | 88/97 (91%) | 0.083 | 0.306 |
-| _coin flip — the baseline_ | _50% to everything_ | n=1510 | _50%_ | _0.250_ | _0.693_ |
+| _coin flip — the baseline_ | _50% to everything_ | n=1520 | _50%_ | _0.250_ | _0.693_ |
 
-_Sample is 1510 settled bets across 145 days. Nothing here is significant yet, and it is published daily precisely so that it becomes so._
+_Sample is 1520 settled bets across 146 days. Nothing here is significant yet, and it is published daily precisely so that it becomes so._
 
 **Open bets, placed today:**
 
-- **yes** — Bitcoin will be higher tomorrow than it is today. _(57% confident, momentum)_
+- **no** — Bitcoin will be higher tomorrow than it is today. _(54% confident, momentum)_
 - **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(78% confident, persistence)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, base rate)_
 - **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(70% confident, persistence)_
 - **yes** — The current #1 story on Hacker News will fall out of the top 10. _(88% confident, decay)_
 - **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(80% confident, trust the forecaster)_
-- **yes** — Bitcoin will be higher tomorrow than it is today. _(53% confident, logistic regression)_
-- **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(86% confident, logistic regression)_
+- **no** — Bitcoin will be higher tomorrow than it is today. _(50% confident, logistic regression)_
+- **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(71% confident, logistic regression)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, logistic regression)_
-- **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(66% confident, logistic regression)_
-- **yes** — The current #1 story on Hacker News will fall out of the top 10. _(92% confident, logistic regression)_
-- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(86% confident, logistic regression)_
+- **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(63% confident, logistic regression)_
+- **yes** — The current #1 story on Hacker News will fall out of the top 10. _(95% confident, logistic regression)_
+- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(88% confident, logistic regression)_
 
 <!-- LEDGER:END -->
 
@@ -94,14 +94,14 @@ weather service**, which nobody publishes.
 <!-- VERDICT:START -->
 ## Where it does not beat the baseline
 
-Judged against the coin flip's Brier of 0.250, over 1510 settled bets:
+Judged against the coin flip's Brier of 0.250, over 1520 settled bets:
 
-- **Bitcoin will be higher tomorrow than it is today.** scores Brier **0.253** against the coin flip's 0.250 over n=142. It is worse than shrugging.
+- **Bitcoin will be higher tomorrow than it is today.** scores Brier **0.254** against the coin flip's 0.250 over n=143. It is worse than shrugging.
 - **A magnitude 5.0+ earthquake will strike somewhere tomorrow.** is effectively one-sided: the event happened 100% of the time, so always calling the majority side would have scored 100% against this rule's 100%. Accuracy here measures the question, not the predictor.
 - **The current #1 story on Hacker News will fall out of the top 10.** is effectively one-sided: the event happened 92% of the time, so always calling the majority side would have scored 92% against this rule's 92%. Accuracy here measures the question, not the predictor.
 - **Tomorrow's high in New Delhi will land within 2°C of today's forecast.** is effectively one-sided: the event happened 92% of the time, so always calling the majority side would have scored 92% against this rule's 92%. Accuracy here measures the question, not the predictor.
 
-_Derived from the 1510 settled bets in the ledger on every run, not written by hand. At this sample size none of it is significant; it is published daily so that one day it might be._
+_Derived from the 1520 settled bets in the ledger on every run, not written by hand. At this sample size none of it is significant; it is published daily so that one day it might be._
 
 <!-- VERDICT:END -->
 
