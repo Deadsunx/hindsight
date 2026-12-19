@@ -1,20 +1,20 @@
 {
   "date": "2026-12-19",
-  "fetched_at": "2026-12-19T09:51:26.146448+00:00",
+  "fetched_at": "2026-12-19T19:25:59.922360+00:00",
   "observations": {
     "btc": {
-      "usd": 46950,
-      "usd_24h_change": 5.58
+      "usd": 47010,
+      "usd_24h_change": 2.85
     },
     "kp": {
-      "max_kp": 1.0,
+      "max_kp": 2.67,
       "latest_kp": 1.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 7.1,
-      "count": 215,
-      "strongest_place": "East of Hokkaido, Japan"
+      "max_mag": 5.7,
+      "count": 206,
+      "strongest_place": "252 km SE of Masohi, Indonesia"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-18"
     },
     "hn": {
-      "top_id": 50955002,
-      "top_title": "Anna's Archive Torrent Swarm Triage",
+      "top_id": 50966598,
+      "top_title": "MIT + NO CLAUDE License (MITNC-1.0)",
       "top10": [
-        50955002,
-        50957517,
-        50960211,
-        50953587,
-        50957790,
-        50960937,
-        50957204,
-        50924597,
-        50957123,
-        50956530
+        50966598,
+        50968353,
+        50967977,
+        50965083,
+        50968231,
+        50966622,
+        50962809,
+        50908720,
+        50967788,
+        50966333
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 18.9,
-      "actual_prev_date": "2026-12-18",
-      "today": 18.9,
-      "forecast_next": 20.5,
-      "forecast_next_date": "2026-12-20"
+      "actual_prev": 19.3,
+      "actual_prev_date": "2026-12-19",
+      "today": 20.8,
+      "forecast_next": 22.7,
+      "forecast_next_date": "2026-12-21"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.576,
+      "confidence": 0.548,
       "basis": {
-        "today_usd": 46950,
-        "change_24h": 5.58
+        "today_usd": 47010,
+        "change_24h": 2.85
       },
       "made_on": "2026-12-19",
       "resolve_on": "2026-12-20"
@@ -71,7 +71,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 1.0
+        "today_max_kp": 2.67
       },
       "made_on": "2026-12-19",
       "resolve_on": "2026-12-20"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50955002,
-        "top_title": "Anna's Archive Torrent Swarm Triage"
+        "top_id": 50966598,
+        "top_title": "MIT + NO CLAUDE License (MITNC-1.0)"
       },
       "made_on": "2026-12-19",
       "resolve_on": "2026-12-20"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 20.5,
-        "for_date": "2026-12-20",
+        "forecast_c": 22.7,
+        "for_date": "2026-12-21",
         "city": "New Delhi"
       },
       "made_on": "2026-12-19",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.526,
+      "confidence": 0.512,
       "basis": {
-        "today_usd": 46950,
-        "change_24h": 5.58,
+        "today_usd": 47010,
+        "change_24h": 2.85,
         "model": {
-          "p_event": 0.5264,
+          "p_event": 0.5123,
           "n_train": 143,
           "fallback": null,
           "features": [
-            5.58,
-            6.656065424806901,
-            -1.654796816087134,
-            2.615196616671008
+            2.85,
+            6.792367105860975,
+            -1.5291160452450825,
+            2.63248005388528
           ],
           "weights": [
             0.0546,
@@ -175,17 +175,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.838,
+      "confidence": 0.67,
       "basis": {
-        "today_max_kp": 1.0,
+        "today_max_kp": 2.67,
         "model": {
-          "p_event": 0.1619,
+          "p_event": 0.3303,
           "n_train": 146,
           "fallback": null,
           "features": [
-            1.0,
-            1.6666666666666667,
-            2.287142857142857,
+            2.67,
+            2.223333333333333,
+            2.525714285714286,
             2.33
           ],
           "weights": [
@@ -215,9 +215,9 @@
           "n_train": 146,
           "fallback": "laplace",
           "features": [
-            7.1,
-            211.42857142857142,
-            5.985714285714286,
+            5.7,
+            210.14285714285714,
+            5.785714285714286,
             1.0
           ]
         }
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.937,
       "basis": {
-        "top_id": 50955002,
-        "top_title": "Anna's Archive Torrent Swarm Triage",
+        "top_id": 50966598,
+        "top_title": "MIT + NO CLAUDE License (MITNC-1.0)",
         "model": {
-          "p_event": 0.998,
+          "p_event": 0.9368,
           "n_train": 146,
           "fallback": null,
           "features": [
-            0.2,
-            1.0,
+            0.0,
+            11.0,
             5.0
           ],
           "weights": [
-            0.4939,
-            -0.2613,
-            0.1821
+            0.4715,
+            -0.2519,
+            0.2446
           ],
-          "bias": 2.5514
+          "bias": 2.6514
         }
       },
       "made_on": "2026-12-19",
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.896,
+      "confidence": 0.885,
       "basis": {
-        "forecast_c": 20.5,
-        "for_date": "2026-12-20",
+        "forecast_c": 22.7,
+        "for_date": "2026-12-21",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8959,
-          "n_train": 124,
+          "p_event": 0.8846,
+          "n_train": 125,
           "fallback": null,
           "features": [
-            1.6000000000000014,
-            2.1396495040076076,
-            0.4250000000000007,
+            1.8999999999999986,
+            2.110473880435387,
+            0.40000000000000097,
             0.6000000000000014
           ],
           "weights": [
-            -0.6884,
-            0.217,
-            -0.4355,
-            0.712
+            -0.6827,
+            0.2377,
+            -0.4408,
+            0.6959
           ],
-          "bias": 2.7498
+          "bias": 2.7552
         }
       },
       "made_on": "2026-12-19",

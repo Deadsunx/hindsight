@@ -36,9 +36,9 @@ test.
 <!-- LEDGER:START -->
 ### Standing — 2026-12-19
 
-**1171 right / 1532 settled (76%)** · Brier 0.149 · log loss 0.452 · 14 still open
+**1175 right / 1534 settled (77%)** · Brier 0.147 · log loss 0.449 · 14 still open
 
-Saying "50%" to all 1532 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
+Saying "50%" to all 1534 of them instead would score Brier 0.250, log loss 0.693. Lower is better; every figure below is only worth what it beats.
 
 | Call | Answered by | Settled | Right | Brier | Log loss |
 | --- | --- | --- | --- | --- | --- |
@@ -46,32 +46,32 @@ Saying "50%" to all 1532 of them instead would score Brier 0.250, log loss 0.693
 | Geomagnetic Kp will exceed 3 within the next 24 hours. | persistence | n=146 | 102/146 (70%) | 0.208 | 0.605 |
 | A magnitude 5.0+ earthquake will strike somewhere tomorrow. | base rate | n=146 | 146/146 (100%) | 0.003 | 0.054 |
 | Today's most-read Wikipedia article will still be #1 tomorrow. | persistence | n=136 | 80/136 (59%) | 0.243 | 0.678 |
-| The current #1 story on Hacker News will fall out of the top 10. | decay | n=146 | 134/146 (92%) | 0.077 | 0.292 |
-| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | trust the forecaster | n=124 | 114/124 (92%) | 0.088 | 0.335 |
+| The current #1 story on Hacker News will fall out of the top 10. | decay | n=146 | 135/146 (92%) | 0.072 | 0.278 |
+| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | trust the forecaster | n=125 | 115/125 (92%) | 0.088 | 0.334 |
 | Bitcoin will be higher tomorrow than it is today. | logistic regression | n=118 | 55/118 (47%) | 0.291 | 0.797 |
 | Geomagnetic Kp will exceed 3 within the next 24 hours. | logistic regression | n=121 | 87/121 (72%) | 0.205 | 0.615 |
 | A magnitude 5.0+ earthquake will strike somewhere tomorrow. | logistic regression | n=121 | 121/121 (100%) | 0.003 | 0.051 |
 | Today's most-read Wikipedia article will still be #1 tomorrow. | logistic regression | n=111 | 65/111 (59%) | 0.257 | 0.718 |
-| The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=121 | 111/121 (92%) | 0.077 | 0.292 |
-| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | logistic regression | n=98 | 89/98 (91%) | 0.082 | 0.303 |
-| _coin flip — the baseline_ | _50% to everything_ | n=1532 | _50%_ | _0.250_ | _0.693_ |
+| The current #1 story on Hacker News will fall out of the top 10. | logistic regression | n=121 | 112/121 (93%) | 0.070 | 0.271 |
+| Tomorrow's high in New Delhi will land within 2°C of today's forecast. | logistic regression | n=99 | 90/99 (91%) | 0.081 | 0.302 |
+| _coin flip — the baseline_ | _50% to everything_ | n=1534 | _50%_ | _0.250_ | _0.693_ |
 
-_Sample is 1532 settled bets across 147 days. Nothing here is significant yet, and it is published daily precisely so that it becomes so._
+_Sample is 1534 settled bets across 147 days. Nothing here is significant yet, and it is published daily precisely so that it becomes so._
 
 **Open bets, placed today:**
 
-- **yes** — Bitcoin will be higher tomorrow than it is today. _(58% confident, momentum)_
+- **yes** — Bitcoin will be higher tomorrow than it is today. _(55% confident, momentum)_
 - **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(78% confident, persistence)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, base rate)_
 - **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(70% confident, persistence)_
 - **yes** — The current #1 story on Hacker News will fall out of the top 10. _(88% confident, decay)_
 - **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(80% confident, trust the forecaster)_
-- **yes** — Bitcoin will be higher tomorrow than it is today. _(53% confident, logistic regression)_
-- **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(84% confident, logistic regression)_
+- **yes** — Bitcoin will be higher tomorrow than it is today. _(51% confident, logistic regression)_
+- **no** — Geomagnetic Kp will exceed 3 within the next 24 hours. _(67% confident, logistic regression)_
 - **yes** — A magnitude 5.0+ earthquake will strike somewhere tomorrow. _(95% confident, logistic regression)_
 - **yes** — Today's most-read Wikipedia article will still be #1 tomorrow. _(60% confident, logistic regression)_
-- **yes** — The current #1 story on Hacker News will fall out of the top 10. _(95% confident, logistic regression)_
-- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(90% confident, logistic regression)_
+- **yes** — The current #1 story on Hacker News will fall out of the top 10. _(94% confident, logistic regression)_
+- **yes** — Tomorrow's high in New Delhi will land within 2°C of today's forecast. _(88% confident, logistic regression)_
 
 <!-- LEDGER:END -->
 
@@ -94,14 +94,14 @@ weather service**, which nobody publishes.
 <!-- VERDICT:START -->
 ## Where it does not beat the baseline
 
-Judged against the coin flip's Brier of 0.250, over 1532 settled bets:
+Judged against the coin flip's Brier of 0.250, over 1534 settled bets:
 
 - **Bitcoin will be higher tomorrow than it is today.** scores Brier **0.254** against the coin flip's 0.250 over n=144. It is worse than shrugging.
 - **A magnitude 5.0+ earthquake will strike somewhere tomorrow.** is effectively one-sided: the event happened 100% of the time, so always calling the majority side would have scored 100% against this rule's 100%. Accuracy here measures the question, not the predictor.
 - **The current #1 story on Hacker News will fall out of the top 10.** is effectively one-sided: the event happened 92% of the time, so always calling the majority side would have scored 92% against this rule's 92%. Accuracy here measures the question, not the predictor.
 - **Tomorrow's high in New Delhi will land within 2°C of today's forecast.** is effectively one-sided: the event happened 92% of the time, so always calling the majority side would have scored 92% against this rule's 92%. Accuracy here measures the question, not the predictor.
 
-_Derived from the 1532 settled bets in the ledger on every run, not written by hand. At this sample size none of it is significant; it is published daily so that one day it might be._
+_Derived from the 1534 settled bets in the ledger on every run, not written by hand. At this sample size none of it is significant; it is published daily so that one day it might be._
 
 <!-- VERDICT:END -->
 
