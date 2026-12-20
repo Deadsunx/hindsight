@@ -1,19 +1,19 @@
 {
   "date": "2026-12-20",
-  "fetched_at": "2026-12-20T09:54:24.243321+00:00",
+  "fetched_at": "2026-12-20T19:41:58.963666+00:00",
   "observations": {
     "btc": {
-      "usd": 46491,
-      "usd_24h_change": -1.11
+      "usd": 46815,
+      "usd_24h_change": -0.45
     },
     "kp": {
-      "max_kp": 2.67,
-      "latest_kp": 1.33,
+      "max_kp": 2.0,
+      "latest_kp": 1.0,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.8,
-      "count": 203,
+      "count": 216,
       "strongest_place": "South Sandwich Islands region"
     },
     "wiki": {
@@ -22,28 +22,28 @@
       "for_date": "2026-12-19"
     },
     "hn": {
-      "top_id": 50974454,
-      "top_title": "TypeScript's new Content Mapper API is a big deal",
+      "top_id": 50979897,
+      "top_title": "3FS: High Performance Distributed Filesystem",
       "top10": [
+        50979897,
+        50952276,
+        50979750,
+        50977627,
+        50975131,
+        50979538,
+        50976255,
         50974454,
-        50972876,
-        50929628,
-        50968353,
-        50972208,
-        50950997,
-        50971112,
-        50965110,
-        50961166,
-        50973175
+        50977830,
+        50978800
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 19.3,
-      "actual_prev_date": "2026-12-19",
-      "today": 20.0,
-      "forecast_next": 22.6,
-      "forecast_next_date": "2026-12-21"
+      "actual_prev": 20.6,
+      "actual_prev_date": "2026-12-20",
+      "today": 23.1,
+      "forecast_next": 23.3,
+      "forecast_next_date": "2026-12-22"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.531,
+      "confidence": 0.524,
       "basis": {
-        "today_usd": 46491,
-        "change_24h": -1.11
+        "today_usd": 46815,
+        "change_24h": -0.45
       },
       "made_on": "2026-12-20",
       "resolve_on": "2026-12-21"
@@ -71,7 +71,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.67
+        "today_max_kp": 2.0
       },
       "made_on": "2026-12-20",
       "resolve_on": "2026-12-21"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50974454,
-        "top_title": "TypeScript's new Content Mapper API is a big deal"
+        "top_id": 50979897,
+        "top_title": "3FS: High Performance Distributed Filesystem"
       },
       "made_on": "2026-12-20",
       "resolve_on": "2026-12-21"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.6,
-        "for_date": "2026-12-21",
+        "forecast_c": 23.3,
+        "for_date": "2026-12-22",
         "city": "New Delhi"
       },
       "made_on": "2026-12-20",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.5,
+      "confidence": 0.501,
       "basis": {
-        "today_usd": 46491,
-        "change_24h": -1.11,
+        "today_usd": 46815,
+        "change_24h": -0.45,
         "model": {
-          "p_event": 0.4997,
+          "p_event": 0.4991,
           "n_train": 144,
           "fallback": null,
           "features": [
-            -1.11,
-            1.5264675052410803,
-            -3.230439398039253,
-            2.575964249290402
+            -0.45,
+            2.2340146750524204,
+            -2.556043544324871,
+            2.551348058799383
           ],
           "weights": [
             0.0505,
@@ -175,17 +175,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.755,
+      "confidence": 0.818,
       "basis": {
-        "today_max_kp": 2.67,
+        "today_max_kp": 2.0,
         "model": {
-          "p_event": 0.245,
+          "p_event": 0.1821,
           "n_train": 147,
           "fallback": null,
           "features": [
-            2.67,
-            2.5566666666666666,
-            2.6685714285714286,
+            2.0,
+            2.3333333333333335,
+            2.5728571428571425,
             1.67
           ],
           "weights": [
@@ -216,7 +216,7 @@
           "fallback": "laplace",
           "features": [
             5.8,
-            211.71428571428572,
+            213.57142857142858,
             5.857142857142857,
             1.0
           ]
@@ -264,16 +264,16 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.945,
       "basis": {
-        "top_id": 50974454,
-        "top_title": "TypeScript's new Content Mapper API is a big deal",
+        "top_id": 50979897,
+        "top_title": "3FS: High Performance Distributed Filesystem",
         "model": {
-          "p_event": 0.9784,
+          "p_event": 0.9446,
           "n_train": 147,
           "fallback": null,
           "features": [
-            0.1,
+            0.0,
             11.0,
             6.0
           ],
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.883,
+      "confidence": 0.95,
       "basis": {
-        "forecast_c": 22.6,
-        "for_date": "2026-12-21",
+        "forecast_c": 23.3,
+        "for_date": "2026-12-22",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8831,
-          "n_train": 125,
+          "p_event": 0.9591,
+          "n_train": 126,
           "fallback": null,
           "features": [
-            2.6000000000000014,
-            1.8198901065723727,
-            0.6666666666666666,
-            1.3999999999999986
+            0.1999999999999993,
+            1.7972478960900196,
+            0.3000000000000007,
+            0.6000000000000014
           ],
           "weights": [
-            -0.6827,
-            0.2377,
-            -0.4408,
-            0.6959
+            -0.6822,
+            0.2484,
+            -0.4434,
+            0.6894
           ],
-          "bias": 2.7552
+          "bias": 2.764
         }
       },
       "made_on": "2026-12-20",

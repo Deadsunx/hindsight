@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-20T09:54:26.084340+00:00",
+  "updated": "2026-12-20T19:42:00.444241+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -118,49 +118,49 @@
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "shared_days": 99,
-      "rule_correct": 90,
-      "model_correct": 90,
-      "rule_accuracy": 0.9091,
-      "model_accuracy": 0.9091,
-      "rule_brier": 0.0945,
-      "model_brier": 0.0812,
-      "rule_log_loss": 0.3492,
-      "model_log_loss": 0.3016,
+      "shared_days": 100,
+      "rule_correct": 91,
+      "model_correct": 91,
+      "rule_accuracy": 0.91,
+      "model_accuracy": 0.91,
+      "rule_brier": 0.094,
+      "model_brier": 0.0805,
+      "rule_log_loss": 0.3479,
+      "model_log_loss": 0.2993,
       "coin_flip": {
-        "n": 99,
+        "n": 100,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 224,
-        "rate": 0.9152,
-        "majority_accuracy": 0.9152
+        "n": 226,
+        "rate": 0.9159,
+        "majority_accuracy": 0.9159
       }
     }
   },
   "totals": {
-    "graded": 1544,
-    "correct": 1183,
-    "accuracy": 0.7662,
-    "brier": 0.1472,
-    "log_loss": 0.4482,
+    "graded": 1546,
+    "correct": 1185,
+    "accuracy": 0.7665,
+    "brier": 0.147,
+    "log_loss": 0.4478,
     "open": 14,
-    "void": 57,
+    "void": 55,
     "days": 148
   },
   "baselines": {
     "coin_flip": {
-      "n": 1544,
+      "n": 1546,
       "accuracy": 0.5,
       "brier": 0.25,
       "log_loss": 0.6931
     },
     "base_rate": {
-      "n": 1544,
-      "rate": 0.7118,
-      "majority_accuracy": 0.7118
+      "n": 1546,
+      "rate": 0.7122,
+      "majority_accuracy": 0.7122
     }
   },
   "by_predictor": {
@@ -234,13 +234,13 @@
       "rule": "trust the forecaster",
       "family": "forecast_hit",
       "variant": "rule",
-      "graded": 125,
-      "correct": 115,
-      "accuracy": 0.92,
-      "brier": 0.088,
-      "log_loss": 0.334,
-      "base_rate": 0.92,
-      "majority_accuracy": 0.92
+      "graded": 126,
+      "correct": 116,
+      "accuracy": 0.9206,
+      "brier": 0.0876,
+      "log_loss": 0.3332,
+      "base_rate": 0.9206,
+      "majority_accuracy": 0.9206
     },
     "btc_up_ml": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -312,13 +312,13 @@
       "rule": "logistic regression",
       "family": "forecast_hit",
       "variant": "model",
-      "graded": 99,
-      "correct": 90,
-      "accuracy": 0.9091,
-      "brier": 0.0812,
-      "log_loss": 0.3016,
-      "base_rate": 0.9091,
-      "majority_accuracy": 0.9091
+      "graded": 100,
+      "correct": 91,
+      "accuracy": 0.91,
+      "brier": 0.0805,
+      "log_loss": 0.2993,
+      "base_rate": 0.91,
+      "majority_accuracy": 0.91
     }
   },
   "calibration": [
@@ -342,15 +342,15 @@
     },
     {
       "label": "80\u201390%",
-      "n": 343,
-      "claimed": 0.8448,
-      "actual": 0.8892
+      "n": 344,
+      "claimed": 0.8447,
+      "actual": 0.8895
     },
     {
       "label": "90\u2013100%",
-      "n": 463,
+      "n": 464,
       "claimed": 0.9437,
-      "actual": 0.9611
+      "actual": 0.9612
     }
   ],
   "open_bets": [
@@ -411,10 +411,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.531,
+      "confidence": 0.524,
       "basis": {
-        "today_usd": 46491,
-        "change_24h": -1.11
+        "today_usd": 46815,
+        "change_24h": -0.45
       },
       "made_on": "2026-12-20",
       "resolve_on": "2026-12-21"
@@ -428,7 +428,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.67
+        "today_max_kp": 2.0
       },
       "made_on": "2026-12-20",
       "resolve_on": "2026-12-21"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50974454,
-        "top_title": "TypeScript's new Content Mapper API is a big deal"
+        "top_id": 50979897,
+        "top_title": "3FS: High Performance Distributed Filesystem"
       },
       "made_on": "2026-12-20",
       "resolve_on": "2026-12-21"
@@ -485,8 +485,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.6,
-        "for_date": "2026-12-21",
+        "forecast_c": 23.3,
+        "for_date": "2026-12-22",
         "city": "New Delhi"
       },
       "made_on": "2026-12-20",
@@ -499,19 +499,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.5,
+      "confidence": 0.501,
       "basis": {
-        "today_usd": 46491,
-        "change_24h": -1.11,
+        "today_usd": 46815,
+        "change_24h": -0.45,
         "model": {
-          "p_event": 0.4997,
+          "p_event": 0.4991,
           "n_train": 144,
           "fallback": null,
           "features": [
-            -1.11,
-            1.5264675052410803,
-            -3.230439398039253,
-            2.575964249290402
+            -0.45,
+            2.2340146750524204,
+            -2.556043544324871,
+            2.551348058799383
           ],
           "weights": [
             0.0505,
@@ -532,17 +532,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.755,
+      "confidence": 0.818,
       "basis": {
-        "today_max_kp": 2.67,
+        "today_max_kp": 2.0,
         "model": {
-          "p_event": 0.245,
+          "p_event": 0.1821,
           "n_train": 147,
           "fallback": null,
           "features": [
-            2.67,
-            2.5566666666666666,
-            2.6685714285714286,
+            2.0,
+            2.3333333333333335,
+            2.5728571428571425,
             1.67
           ],
           "weights": [
@@ -573,7 +573,7 @@
           "fallback": "laplace",
           "features": [
             5.8,
-            211.71428571428572,
+            213.57142857142858,
             5.857142857142857,
             1.0
           ]
@@ -621,16 +621,16 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.945,
       "basis": {
-        "top_id": 50974454,
-        "top_title": "TypeScript's new Content Mapper API is a big deal",
+        "top_id": 50979897,
+        "top_title": "3FS: High Performance Distributed Filesystem",
         "model": {
-          "p_event": 0.9784,
+          "p_event": 0.9446,
           "n_train": 147,
           "fallback": null,
           "features": [
-            0.1,
+            0.0,
             11.0,
             6.0
           ],
@@ -652,28 +652,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.883,
+      "confidence": 0.95,
       "basis": {
-        "forecast_c": 22.6,
-        "for_date": "2026-12-21",
+        "forecast_c": 23.3,
+        "for_date": "2026-12-22",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8831,
-          "n_train": 125,
+          "p_event": 0.9591,
+          "n_train": 126,
           "fallback": null,
           "features": [
-            2.6000000000000014,
-            1.8198901065723727,
-            0.6666666666666666,
-            1.3999999999999986
+            0.1999999999999993,
+            1.7972478960900196,
+            0.3000000000000007,
+            0.6000000000000014
           ],
           "weights": [
-            -0.6827,
-            0.2377,
-            -0.4408,
-            0.6959
+            -0.6822,
+            0.2484,
+            -0.4434,
+            0.6894
           ],
-          "bias": 2.7552
+          "bias": 2.764
         }
       },
       "made_on": "2026-12-20",
@@ -20559,6 +20559,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-20",
+      "call": true,
+      "confidence": 0.8,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -20618,6 +20631,19 @@
       "variant": "model",
       "made_on": "2026-12-18",
       "resolve_on": "2026-12-19",
+      "call": true,
+      "confidence": 0.928,
+      "actual": true,
+      "correct": true
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-12-18",
+      "resolve_on": "2026-12-20",
       "call": true,
       "confidence": 0.928,
       "actual": true,
