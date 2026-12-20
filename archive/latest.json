@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-19",
-  "fetched_at": "2026-12-19T19:25:59.922360+00:00",
+  "date": "2026-12-20",
+  "fetched_at": "2026-12-20T09:54:24.243321+00:00",
   "observations": {
     "btc": {
-      "usd": 47010,
-      "usd_24h_change": 2.85
+      "usd": 46491,
+      "usd_24h_change": -1.11
     },
     "kp": {
       "max_kp": 2.67,
-      "latest_kp": 1.0,
+      "latest_kp": 1.33,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.7,
-      "count": 206,
-      "strongest_place": "252 km SE of Masohi, Indonesia"
+      "max_mag": 5.8,
+      "count": 203,
+      "strongest_place": "South Sandwich Islands region"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
-      "views": 1372452,
-      "for_date": "2026-12-18"
+      "views": 1142950,
+      "for_date": "2026-12-19"
     },
     "hn": {
-      "top_id": 50966598,
-      "top_title": "MIT + NO CLAUDE License (MITNC-1.0)",
+      "top_id": 50974454,
+      "top_title": "TypeScript's new Content Mapper API is a big deal",
       "top10": [
-        50966598,
+        50974454,
+        50972876,
+        50929628,
         50968353,
-        50967977,
-        50965083,
-        50968231,
-        50966622,
-        50962809,
-        50908720,
-        50967788,
-        50966333
+        50972208,
+        50950997,
+        50971112,
+        50965110,
+        50961166,
+        50973175
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 19.3,
       "actual_prev_date": "2026-12-19",
-      "today": 20.8,
-      "forecast_next": 22.7,
+      "today": 20.0,
+      "forecast_next": 22.6,
       "forecast_next_date": "2026-12-21"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.548,
+      "call": false,
+      "confidence": 0.531,
       "basis": {
-        "today_usd": 47010,
-        "change_24h": 2.85
+        "today_usd": 46491,
+        "change_24h": -1.11
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "kp_storm",
@@ -73,8 +73,8 @@
       "basis": {
         "today_max_kp": 2.67
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Avengers:_Doomsday"
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50966598,
-        "top_title": "MIT + NO CLAUDE License (MITNC-1.0)"
+        "top_id": 50974454,
+        "top_title": "TypeScript's new Content Mapper API is a big deal"
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.7,
+        "forecast_c": 22.6,
         "for_date": "2026-12-21",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-21"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-22"
     },
     {
       "id": "btc_up_ml",
@@ -141,32 +141,32 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.512,
+      "call": false,
+      "confidence": 0.5,
       "basis": {
-        "today_usd": 47010,
-        "change_24h": 2.85,
+        "today_usd": 46491,
+        "change_24h": -1.11,
         "model": {
-          "p_event": 0.5123,
-          "n_train": 143,
+          "p_event": 0.4997,
+          "n_train": 144,
           "fallback": null,
           "features": [
-            2.85,
-            6.792367105860975,
-            -1.5291160452450825,
-            2.63248005388528
+            -1.11,
+            1.5264675052410803,
+            -3.230439398039253,
+            2.575964249290402
           ],
           "weights": [
-            0.0546,
-            -0.0234,
-            -0.1294,
-            -0.1248
+            0.0505,
+            -0.0536,
+            -0.1092,
+            -0.1294
           ],
-          "bias": 0.0699
+          "bias": 0.0554
         }
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.67,
+      "confidence": 0.755,
       "basis": {
         "today_max_kp": 2.67,
         "model": {
-          "p_event": 0.3303,
-          "n_train": 146,
+          "p_event": 0.245,
+          "n_train": 147,
           "fallback": null,
           "features": [
             2.67,
-            2.223333333333333,
-            2.525714285714286,
-            2.33
+            2.5566666666666666,
+            2.6685714285714286,
+            1.67
           ],
           "weights": [
-            0.8681,
-            -0.3912,
-            -0.0808,
-            0.3679
+            0.8602,
+            -0.3825,
+            -0.0752,
+            0.3731
           ],
-          "bias": -0.7009
+          "bias": -0.7128
         }
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9932,
-          "n_train": 146,
+          "p_event": 0.9933,
+          "n_train": 147,
           "fallback": "laplace",
           "features": [
-            5.7,
-            210.14285714285714,
-            5.785714285714286,
+            5.8,
+            211.71428571428572,
+            5.857142857142857,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.604,
+      "confidence": 0.594,
       "basis": {
         "today_top": "Avengers:_Doomsday",
         "model": {
-          "p_event": 0.6039,
-          "n_train": 136,
+          "p_event": 0.5938,
+          "n_train": 137,
           "fallback": null,
           "features": [
-            4.0,
-            14.132110207699336,
-            1.4443935274473685,
+            5.0,
+            13.949124072216723,
+            1.1018363916908454,
             0.0
           ],
           "weights": [
-            -0.2017,
-            -0.3284,
-            0.1963,
-            -0.3489
+            -0.1919,
+            -0.3026,
+            0.1848,
+            -0.3558
           ],
-          "bias": 0.4903
+          "bias": 0.5024
         }
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.937,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 50966598,
-        "top_title": "MIT + NO CLAUDE License (MITNC-1.0)",
+        "top_id": 50974454,
+        "top_title": "TypeScript's new Content Mapper API is a big deal",
         "model": {
-          "p_event": 0.9368,
-          "n_train": 146,
+          "p_event": 0.9784,
+          "n_train": 147,
           "fallback": null,
           "features": [
-            0.0,
+            0.1,
             11.0,
-            5.0
+            6.0
           ],
           "weights": [
-            0.4715,
-            -0.2519,
-            0.2446
+            0.4696,
+            -0.2508,
+            0.2518
           ],
-          "bias": 2.6514
+          "bias": 2.6594
         }
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-20"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-21"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,20 +295,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.885,
+      "confidence": 0.883,
       "basis": {
-        "forecast_c": 22.7,
+        "forecast_c": 22.6,
         "for_date": "2026-12-21",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8846,
+          "p_event": 0.8831,
           "n_train": 125,
           "fallback": null,
           "features": [
-            1.8999999999999986,
-            2.110473880435387,
-            0.40000000000000097,
-            0.6000000000000014
+            2.6000000000000014,
+            1.8198901065723727,
+            0.6666666666666666,
+            1.3999999999999986
           ],
           "weights": [
             -0.6827,
@@ -319,8 +319,8 @@
           "bias": 2.7552
         }
       },
-      "made_on": "2026-12-19",
-      "resolve_on": "2026-12-21"
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-22"
     }
   ]
 }
