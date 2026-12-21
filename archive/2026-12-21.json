@@ -1,49 +1,49 @@
 {
   "date": "2026-12-21",
-  "fetched_at": "2026-12-21T11:30:23.385976+00:00",
+  "fetched_at": "2026-12-21T22:47:15.233667+00:00",
   "observations": {
     "btc": {
-      "usd": 45106,
-      "usd_24h_change": -2.94
+      "usd": 45086,
+      "usd_24h_change": -2.26
     },
     "kp": {
       "max_kp": 3.0,
-      "latest_kp": 1.0,
+      "latest_kp": 2.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.2,
-      "count": 216,
-      "strongest_place": "185 km NE of Neiafu, Tonga"
+      "max_mag": 5.5,
+      "count": 226,
+      "strongest_place": "54 km W of Atka, Alaska"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
-      "views": 1142950,
-      "for_date": "2026-12-19"
+      "views": 1010747,
+      "for_date": "2026-12-20"
     },
     "hn": {
-      "top_id": 50988234,
-      "top_title": "Working on Servo and improving the web platform for everyone",
+      "top_id": 50995718,
+      "top_title": "Opus 5.6 and Sonnet 5.6",
       "top10": [
-        50988234,
-        50952351,
-        50988103,
-        50983461,
-        50977627,
-        50982847,
-        50952276,
-        50950956,
-        50984249,
-        50982646
+        50995718,
+        50997088,
+        50993391,
+        50997270,
+        50997451,
+        50996047,
+        50994007,
+        50995231,
+        50997945,
+        50992330
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 20.6,
-      "actual_prev_date": "2026-12-20",
-      "today": 22.5,
-      "forecast_next": 23.0,
-      "forecast_next_date": "2026-12-22"
+      "actual_prev": 23.1,
+      "actual_prev_date": "2026-12-21",
+      "today": 23.8,
+      "forecast_next": 21.9,
+      "forecast_next_date": "2026-12-23"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.549,
+      "confidence": 0.543,
       "basis": {
-        "today_usd": 45106,
-        "change_24h": -2.94
+        "today_usd": 45086,
+        "change_24h": -2.26
       },
       "made_on": "2026-12-21",
       "resolve_on": "2026-12-22"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50988234,
-        "top_title": "Working on Servo and improving the web platform for everyone"
+        "top_id": 50995718,
+        "top_title": "Opus 5.6 and Sonnet 5.6"
       },
       "made_on": "2026-12-21",
       "resolve_on": "2026-12-22"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 23.0,
-        "for_date": "2026-12-22",
+        "forecast_c": 21.9,
+        "for_date": "2026-12-23",
         "city": "New Delhi"
       },
       "made_on": "2026-12-21",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.51,
+      "confidence": 0.506,
       "basis": {
-        "today_usd": 45106,
-        "change_24h": -2.94,
+        "today_usd": 45086,
+        "change_24h": -2.26,
         "model": {
-          "p_event": 0.4904,
+          "p_event": 0.4941,
           "n_train": 145,
           "fallback": null,
           "features": [
-            -2.94,
-            -1.0855025109098526,
-            -3.043721250161213,
-            2.62336280017425
+            -2.26,
+            -1.1293611982193363,
+            -3.08671166329908,
+            2.628921352475308
           ],
           "weights": [
             0.0597,
@@ -215,9 +215,9 @@
           "n_train": 148,
           "fallback": "laplace",
           "features": [
-            5.2,
-            213.14285714285714,
-            5.785714285714286,
+            5.5,
+            214.57142857142858,
+            5.828571428571428,
             1.0
           ]
         }
@@ -232,26 +232,26 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.59,
+      "confidence": 0.593,
       "basis": {
         "today_top": "Avengers:_Doomsday",
         "model": {
-          "p_event": 0.5897,
-          "n_train": 137,
+          "p_event": 0.5929,
+          "n_train": 138,
           "fallback": null,
           "features": [
-            5.0,
-            13.949124072216723,
-            1.0433244397150914,
+            6.0,
+            13.826201208772392,
+            0.9388303176514158,
             0.0
           ],
           "weights": [
-            -0.1919,
-            -0.3026,
-            0.1848,
-            -0.3558
+            -0.1702,
+            -0.2665,
+            0.1589,
+            -0.3537
           ],
-          "bias": 0.5024
+          "bias": 0.5142
         }
       },
       "made_on": "2026-12-21",
@@ -264,16 +264,16 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.889,
       "basis": {
-        "top_id": 50988234,
-        "top_title": "Working on Servo and improving the web platform for everyone",
+        "top_id": 50995718,
+        "top_title": "Opus 5.6 and Sonnet 5.6",
         "model": {
-          "p_event": 0.9825,
+          "p_event": 0.8886,
           "n_train": 148,
           "fallback": null,
           "features": [
-            0.2,
+            0.0,
             11.0,
             0.0
           ],
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.935,
+      "confidence": 0.877,
       "basis": {
-        "forecast_c": 23.0,
-        "for_date": "2026-12-22",
+        "forecast_c": 21.9,
+        "for_date": "2026-12-23",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9348,
-          "n_train": 126,
+          "p_event": 0.8765,
+          "n_train": 127,
           "fallback": null,
           "features": [
-            0.5,
-            1.0309704166463758,
-            0.3333333333333333,
+            1.9000000000000021,
+            1.4037093716293279,
+            0.3000000000000007,
             0.6000000000000014
           ],
           "weights": [
-            -0.6822,
-            0.2484,
-            -0.4434,
-            0.6894
+            -0.6782,
+            0.2664,
+            -0.4479,
+            0.6771
           ],
-          "bias": 2.764
+          "bias": 2.7707
         }
       },
       "made_on": "2026-12-21",
