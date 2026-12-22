@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-21",
-  "fetched_at": "2026-12-21T22:47:15.233667+00:00",
+  "date": "2026-12-22",
+  "fetched_at": "2026-12-22T10:58:38.901058+00:00",
   "observations": {
     "btc": {
-      "usd": 45086,
-      "usd_24h_change": -2.26
+      "usd": 45565,
+      "usd_24h_change": 0.96
     },
     "kp": {
-      "max_kp": 3.0,
-      "latest_kp": 2.0,
+      "max_kp": 2.33,
+      "latest_kp": 1.0,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.5,
-      "count": 226,
+      "count": 210,
       "strongest_place": "54 km W of Atka, Alaska"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
-      "views": 1010747,
-      "for_date": "2026-12-20"
+      "views": 879746,
+      "for_date": "2026-12-21"
     },
     "hn": {
-      "top_id": 50995718,
-      "top_title": "Opus 5.6 and Sonnet 5.6",
+      "top_id": 51002442,
+      "top_title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
       "top10": [
+        51002442,
+        50999227,
+        51004044,
+        51000839,
+        51002896,
+        51000756,
+        51002983,
         50995718,
-        50997088,
-        50993391,
-        50997270,
-        50997451,
-        50996047,
-        50994007,
-        50995231,
-        50997945,
-        50992330
+        50999634,
+        50996047
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 23.1,
       "actual_prev_date": "2026-12-21",
-      "today": 23.8,
-      "forecast_next": 21.9,
+      "today": 22.6,
+      "forecast_next": 21.1,
       "forecast_next_date": "2026-12-23"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.543,
+      "call": true,
+      "confidence": 0.53,
       "basis": {
-        "today_usd": 45086,
-        "change_24h": -2.26
+        "today_usd": 45565,
+        "change_24h": 0.96
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.0
+        "today_max_kp": 2.33
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Avengers:_Doomsday"
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 50995718,
-        "top_title": "Opus 5.6 and Sonnet 5.6"
+        "top_id": 51002442,
+        "top_title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d"
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 21.9,
+        "forecast_c": 21.1,
         "for_date": "2026-12-23",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "btc_up_ml",
@@ -141,32 +141,32 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": false,
-      "confidence": 0.506,
+      "call": true,
+      "confidence": 0.508,
       "basis": {
-        "today_usd": 45086,
-        "change_24h": -2.26,
+        "today_usd": 45565,
+        "change_24h": 0.96,
         "model": {
-          "p_event": 0.4941,
-          "n_train": 145,
+          "p_event": 0.5083,
+          "n_train": 146,
           "fallback": null,
           "features": [
-            -2.26,
-            -1.1293611982193363,
-            -3.08671166329908,
-            2.628921352475308
+            0.96,
+            -3.0738140821101934,
+            0.21774512822769765,
+            2.6545363362936762
           ],
           "weights": [
-            0.0597,
-            -0.0732,
-            -0.099,
-            -0.1329
+            0.0452,
+            -0.0637,
+            -0.1007,
+            -0.1277
           ],
-          "bias": 0.0411
+          "bias": 0.0547
         }
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.709,
+      "confidence": 0.706,
       "basis": {
-        "today_max_kp": 3.0,
+        "today_max_kp": 2.33,
         "model": {
-          "p_event": 0.2909,
-          "n_train": 148,
+          "p_event": 0.2943,
+          "n_train": 149,
           "fallback": null,
           "features": [
-            3.0,
-            2.5566666666666666,
-            2.62,
-            1.67
+            2.33,
+            2.4433333333333334,
+            2.4285714285714284,
+            3.0
           ],
           "weights": [
-            0.8627,
-            -0.3832,
-            -0.0718,
-            0.3799
+            0.8529,
+            -0.3805,
+            -0.0659,
+            0.3934
           ],
-          "bias": -0.7257
+          "bias": -0.7377
         }
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9933,
-          "n_train": 148,
+          "p_event": 0.9934,
+          "n_train": 149,
           "fallback": "laplace",
           "features": [
             5.5,
-            214.57142857142858,
-            5.828571428571428,
+            213.71428571428572,
+            5.857142857142857,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.593,
+      "confidence": 0.603,
       "basis": {
         "today_top": "Avengers:_Doomsday",
         "model": {
-          "p_event": 0.5929,
-          "n_train": 138,
+          "p_event": 0.6026,
+          "n_train": 139,
           "fallback": null,
           "features": [
-            6.0,
-            13.826201208772392,
-            0.9388303176514158,
+            7.0,
+            13.68738964511834,
+            0.7824040893941314,
             0.0
           ],
           "weights": [
-            -0.1702,
-            -0.2665,
-            0.1589,
-            -0.3537
+            -0.1388,
+            -0.2274,
+            0.1277,
+            -0.3439
           ],
-          "bias": 0.5142
+          "bias": 0.5258
         }
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.889,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 50995718,
-        "top_title": "Opus 5.6 and Sonnet 5.6",
+        "top_id": 51002442,
+        "top_title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
         "model": {
-          "p_event": 0.8886,
-          "n_train": 148,
+          "p_event": 0.9894,
+          "n_train": 149,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            0.0
+            0.2,
+            8.0,
+            1.0
           ],
           "weights": [
-            0.4677,
-            -0.2498,
-            0.2614
+            0.4779,
+            -0.2504,
+            0.3589
           ],
-          "bias": 2.6679
+          "bias": 2.6092
         }
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-22"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-23"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,20 +295,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.877,
+      "confidence": 0.901,
       "basis": {
-        "forecast_c": 21.9,
+        "forecast_c": 21.1,
         "for_date": "2026-12-23",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8765,
+          "p_event": 0.9006,
           "n_train": 127,
           "fallback": null,
           "features": [
-            1.9000000000000021,
-            1.4037093716293279,
-            0.3000000000000007,
-            0.6000000000000014
+            1.5,
+            1.6139702599490493,
+            0.20000000000000107,
+            0.40000000000000213
           ],
           "weights": [
             -0.6782,
@@ -319,8 +319,8 @@
           "bias": 2.7707
         }
       },
-      "made_on": "2026-12-21",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-22",
+      "resolve_on": "2026-12-24"
     }
   ]
 }
