@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-22T10:58:40.686847+00:00",
+  "updated": "2026-12-22T21:11:00.075130+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -96,14 +96,14 @@
     "hn_fade": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
       "shared_days": 124,
-      "rule_correct": 114,
-      "model_correct": 114,
-      "rule_accuracy": 0.9194,
-      "model_accuracy": 0.9194,
-      "rule_brier": 0.0757,
-      "model_brier": 0.0744,
-      "rule_log_loss": 0.2885,
-      "model_log_loss": 0.2832,
+      "rule_correct": 115,
+      "model_correct": 115,
+      "rule_accuracy": 0.9274,
+      "model_accuracy": 0.9274,
+      "rule_brier": 0.0696,
+      "model_brier": 0.0681,
+      "rule_log_loss": 0.2724,
+      "model_log_loss": 0.2664,
       "coin_flip": {
         "n": 124,
         "accuracy": 0.5,
@@ -112,55 +112,55 @@
       },
       "base_rate": {
         "n": 273,
-        "rate": 0.9194,
-        "majority_accuracy": 0.9194
+        "rate": 0.9267,
+        "majority_accuracy": 0.9267
       }
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "shared_days": 101,
-      "rule_correct": 92,
-      "model_correct": 92,
-      "rule_accuracy": 0.9109,
-      "model_accuracy": 0.9109,
-      "rule_brier": 0.0935,
-      "model_brier": 0.0798,
-      "rule_log_loss": 0.3467,
-      "model_log_loss": 0.2975,
+      "shared_days": 102,
+      "rule_correct": 93,
+      "model_correct": 93,
+      "rule_accuracy": 0.9118,
+      "model_accuracy": 0.9118,
+      "rule_brier": 0.0929,
+      "model_brier": 0.0791,
+      "rule_log_loss": 0.3455,
+      "model_log_loss": 0.2951,
       "coin_flip": {
-        "n": 101,
+        "n": 102,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 228,
-        "rate": 0.9167,
-        "majority_accuracy": 0.9167
+        "n": 230,
+        "rate": 0.9174,
+        "majority_accuracy": 0.9174
       }
     }
   },
   "totals": {
-    "graded": 1568,
-    "correct": 1203,
-    "accuracy": 0.7672,
-    "brier": 0.1471,
-    "log_loss": 0.4484,
+    "graded": 1570,
+    "correct": 1207,
+    "accuracy": 0.7688,
+    "brier": 0.146,
+    "log_loss": 0.4454,
     "open": 14,
-    "void": 57,
+    "void": 55,
     "days": 150
   },
   "baselines": {
     "coin_flip": {
-      "n": 1568,
+      "n": 1570,
       "accuracy": 0.5,
       "brier": 0.25,
       "log_loss": 0.6931
     },
     "base_rate": {
-      "n": 1568,
-      "rate": 0.7111,
-      "majority_accuracy": 0.7111
+      "n": 1570,
+      "rate": 0.7127,
+      "majority_accuracy": 0.7127
     }
   },
   "by_predictor": {
@@ -222,25 +222,25 @@
       "family": "hn_fade",
       "variant": "rule",
       "graded": 149,
-      "correct": 137,
-      "accuracy": 0.9195,
-      "brier": 0.0756,
-      "log_loss": 0.2883,
-      "base_rate": 0.9195,
-      "majority_accuracy": 0.9195
+      "correct": 138,
+      "accuracy": 0.9262,
+      "brier": 0.0705,
+      "log_loss": 0.2749,
+      "base_rate": 0.9262,
+      "majority_accuracy": 0.9262
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
       "rule": "trust the forecaster",
       "family": "forecast_hit",
       "variant": "rule",
-      "graded": 127,
-      "correct": 117,
-      "accuracy": 0.9213,
-      "brier": 0.0872,
-      "log_loss": 0.3323,
-      "base_rate": 0.9213,
-      "majority_accuracy": 0.9213
+      "graded": 128,
+      "correct": 118,
+      "accuracy": 0.9219,
+      "brier": 0.0869,
+      "log_loss": 0.3314,
+      "base_rate": 0.9219,
+      "majority_accuracy": 0.9219
     },
     "btc_up_ml": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -300,25 +300,25 @@
       "family": "hn_fade",
       "variant": "model",
       "graded": 124,
-      "correct": 114,
-      "accuracy": 0.9194,
-      "brier": 0.0744,
-      "log_loss": 0.2832,
-      "base_rate": 0.9194,
-      "majority_accuracy": 0.9194
+      "correct": 115,
+      "accuracy": 0.9274,
+      "brier": 0.0681,
+      "log_loss": 0.2664,
+      "base_rate": 0.9274,
+      "majority_accuracy": 0.9274
     },
     "forecast_hit_ml": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
       "rule": "logistic regression",
       "family": "forecast_hit",
       "variant": "model",
-      "graded": 101,
-      "correct": 92,
-      "accuracy": 0.9109,
-      "brier": 0.0798,
-      "log_loss": 0.2975,
-      "base_rate": 0.9109,
-      "majority_accuracy": 0.9109
+      "graded": 102,
+      "correct": 93,
+      "accuracy": 0.9118,
+      "brier": 0.0791,
+      "log_loss": 0.2951,
+      "base_rate": 0.9118,
+      "majority_accuracy": 0.9118
     }
   },
   "calibration": [
@@ -342,15 +342,15 @@
     },
     {
       "label": "80\u201390%",
-      "n": 350,
-      "claimed": 0.8449,
-      "actual": 0.8857
+      "n": 351,
+      "claimed": 0.8448,
+      "actual": 0.8917
     },
     {
       "label": "90\u2013100%",
-      "n": 469,
+      "n": 470,
       "claimed": 0.9437,
-      "actual": 0.9616
+      "actual": 0.9617
     }
   ],
   "open_bets": [
@@ -411,10 +411,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.53,
+      "confidence": 0.574,
       "basis": {
-        "today_usd": 45565,
-        "change_24h": 0.96
+        "today_usd": 47285,
+        "change_24h": 5.38
       },
       "made_on": "2026-12-22",
       "resolve_on": "2026-12-23"
@@ -428,7 +428,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.33
+        "today_max_kp": 2.0
       },
       "made_on": "2026-12-22",
       "resolve_on": "2026-12-23"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51002442,
-        "top_title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d"
+        "top_id": 51012156,
+        "top_title": "Starship Caught"
       },
       "made_on": "2026-12-22",
       "resolve_on": "2026-12-23"
@@ -485,8 +485,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 21.1,
-        "for_date": "2026-12-23",
+        "forecast_c": 22.6,
+        "for_date": "2026-12-24",
         "city": "New Delhi"
       },
       "made_on": "2026-12-22",
@@ -498,20 +498,20 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.508,
+      "call": false,
+      "confidence": 0.51,
       "basis": {
-        "today_usd": 45565,
-        "change_24h": 0.96,
+        "today_usd": 47285,
+        "change_24h": 5.38,
         "model": {
-          "p_event": 0.5083,
+          "p_event": 0.4904,
           "n_train": 146,
           "fallback": null,
           "features": [
-            0.96,
-            -3.0738140821101934,
-            0.21774512822769765,
-            2.6545363362936762
+            5.38,
+            0.5849819187407013,
+            4.000791800466286,
+            3.1388211368976866
           ],
           "weights": [
             0.0452,
@@ -532,17 +532,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.706,
+      "confidence": 0.743,
       "basis": {
-        "today_max_kp": 2.33,
+        "today_max_kp": 2.0,
         "model": {
-          "p_event": 0.2943,
+          "p_event": 0.2573,
           "n_train": 149,
           "fallback": null,
           "features": [
-            2.33,
-            2.4433333333333334,
-            2.4285714285714284,
+            2.0,
+            2.3333333333333335,
+            2.3814285714285717,
             3.0
           ],
           "weights": [
@@ -572,9 +572,9 @@
           "n_train": 149,
           "fallback": "laplace",
           "features": [
-            5.5,
-            213.71428571428572,
-            5.857142857142857,
+            5.4,
+            206.42857142857142,
+            5.8428571428571425,
             1.0
           ]
         }
@@ -621,25 +621,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.903,
       "basis": {
-        "top_id": 51002442,
-        "top_title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+        "top_id": 51012156,
+        "top_title": "Starship Caught",
         "model": {
-          "p_event": 0.9894,
+          "p_event": 0.9027,
           "n_train": 149,
           "fallback": null,
           "features": [
-            0.2,
-            8.0,
+            0.0,
+            11.0,
             1.0
           ],
           "weights": [
-            0.4779,
-            -0.2504,
-            0.3589
+            0.4661,
+            -0.2493,
+            0.2494
           ],
-          "bias": 2.6092
+          "bias": 2.6719
         }
       },
       "made_on": "2026-12-22",
@@ -652,28 +652,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.901,
+      "confidence": 0.892,
       "basis": {
-        "forecast_c": 21.1,
-        "for_date": "2026-12-23",
+        "forecast_c": 22.6,
+        "for_date": "2026-12-24",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9006,
-          "n_train": 127,
+          "p_event": 0.8921,
+          "n_train": 128,
           "fallback": null,
           "features": [
-            1.5,
-            1.6139702599490493,
-            0.20000000000000107,
-            0.40000000000000213
+            1.4000000000000021,
+            1.6314410807626492,
+            0.0,
+            0.0
           ],
           "weights": [
-            -0.6782,
-            0.2664,
-            -0.4479,
-            0.6771
+            -0.6807,
+            0.2699,
+            -0.4515,
+            0.6756
           ],
-          "bias": 2.7707
+          "bias": 2.781
         }
       },
       "made_on": "2026-12-22",
@@ -20871,6 +20871,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-22",
+      "call": true,
+      "confidence": 0.8,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -20936,6 +20949,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-12-20",
+      "resolve_on": "2026-12-22",
+      "call": true,
+      "confidence": 0.95,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "momentum",
@@ -20997,8 +21023,8 @@
       "resolve_on": "2026-12-22",
       "call": true,
       "confidence": 0.88,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     },
     {
       "id": "btc_up_ml",
@@ -21062,8 +21088,8 @@
       "resolve_on": "2026-12-22",
       "call": true,
       "confidence": 0.889,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     }
   ]
 }

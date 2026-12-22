@@ -1,20 +1,20 @@
 {
   "date": "2026-12-22",
-  "fetched_at": "2026-12-22T10:58:38.901058+00:00",
+  "fetched_at": "2026-12-22T21:10:58.843218+00:00",
   "observations": {
     "btc": {
-      "usd": 45565,
-      "usd_24h_change": 0.96
+      "usd": 47285,
+      "usd_24h_change": 5.38
     },
     "kp": {
-      "max_kp": 2.33,
-      "latest_kp": 1.0,
+      "max_kp": 2.0,
+      "latest_kp": 0.33,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.5,
-      "count": 210,
-      "strongest_place": "54 km W of Atka, Alaska"
+      "max_mag": 5.4,
+      "count": 159,
+      "strongest_place": "120 km S of Akureyri, Iceland"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-21"
     },
     "hn": {
-      "top_id": 51002442,
-      "top_title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+      "top_id": 51012156,
+      "top_title": "Starship Caught",
       "top10": [
+        51012156,
+        51008586,
+        51012951,
+        51008888,
+        50998293,
+        51013015,
+        51006486,
+        51012335,
         51002442,
-        50999227,
-        51004044,
-        51000839,
-        51002896,
-        51000756,
-        51002983,
-        50995718,
-        50999634,
-        50996047
+        51012902
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 23.1,
-      "actual_prev_date": "2026-12-21",
-      "today": 22.6,
-      "forecast_next": 21.1,
-      "forecast_next_date": "2026-12-23"
+      "actual_prev": 23.2,
+      "actual_prev_date": "2026-12-22",
+      "today": 21.2,
+      "forecast_next": 22.6,
+      "forecast_next_date": "2026-12-24"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.53,
+      "confidence": 0.574,
       "basis": {
-        "today_usd": 45565,
-        "change_24h": 0.96
+        "today_usd": 47285,
+        "change_24h": 5.38
       },
       "made_on": "2026-12-22",
       "resolve_on": "2026-12-23"
@@ -71,7 +71,7 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.33
+        "today_max_kp": 2.0
       },
       "made_on": "2026-12-22",
       "resolve_on": "2026-12-23"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51002442,
-        "top_title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d"
+        "top_id": 51012156,
+        "top_title": "Starship Caught"
       },
       "made_on": "2026-12-22",
       "resolve_on": "2026-12-23"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 21.1,
-        "for_date": "2026-12-23",
+        "forecast_c": 22.6,
+        "for_date": "2026-12-24",
         "city": "New Delhi"
       },
       "made_on": "2026-12-22",
@@ -141,20 +141,20 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.508,
+      "call": false,
+      "confidence": 0.51,
       "basis": {
-        "today_usd": 45565,
-        "change_24h": 0.96,
+        "today_usd": 47285,
+        "change_24h": 5.38,
         "model": {
-          "p_event": 0.5083,
+          "p_event": 0.4904,
           "n_train": 146,
           "fallback": null,
           "features": [
-            0.96,
-            -3.0738140821101934,
-            0.21774512822769765,
-            2.6545363362936762
+            5.38,
+            0.5849819187407013,
+            4.000791800466286,
+            3.1388211368976866
           ],
           "weights": [
             0.0452,
@@ -175,17 +175,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.706,
+      "confidence": 0.743,
       "basis": {
-        "today_max_kp": 2.33,
+        "today_max_kp": 2.0,
         "model": {
-          "p_event": 0.2943,
+          "p_event": 0.2573,
           "n_train": 149,
           "fallback": null,
           "features": [
-            2.33,
-            2.4433333333333334,
-            2.4285714285714284,
+            2.0,
+            2.3333333333333335,
+            2.3814285714285717,
             3.0
           ],
           "weights": [
@@ -215,9 +215,9 @@
           "n_train": 149,
           "fallback": "laplace",
           "features": [
-            5.5,
-            213.71428571428572,
-            5.857142857142857,
+            5.4,
+            206.42857142857142,
+            5.8428571428571425,
             1.0
           ]
         }
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.903,
       "basis": {
-        "top_id": 51002442,
-        "top_title": "Claude won't finish an XSS audit on my own website without \u201cDefense Access\u201d",
+        "top_id": 51012156,
+        "top_title": "Starship Caught",
         "model": {
-          "p_event": 0.9894,
+          "p_event": 0.9027,
           "n_train": 149,
           "fallback": null,
           "features": [
-            0.2,
-            8.0,
+            0.0,
+            11.0,
             1.0
           ],
           "weights": [
-            0.4779,
-            -0.2504,
-            0.3589
+            0.4661,
+            -0.2493,
+            0.2494
           ],
-          "bias": 2.6092
+          "bias": 2.6719
         }
       },
       "made_on": "2026-12-22",
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.901,
+      "confidence": 0.892,
       "basis": {
-        "forecast_c": 21.1,
-        "for_date": "2026-12-23",
+        "forecast_c": 22.6,
+        "for_date": "2026-12-24",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9006,
-          "n_train": 127,
+          "p_event": 0.8921,
+          "n_train": 128,
           "fallback": null,
           "features": [
-            1.5,
-            1.6139702599490493,
-            0.20000000000000107,
-            0.40000000000000213
+            1.4000000000000021,
+            1.6314410807626492,
+            0.0,
+            0.0
           ],
           "weights": [
-            -0.6782,
-            0.2664,
-            -0.4479,
-            0.6771
+            -0.6807,
+            0.2699,
+            -0.4515,
+            0.6756
           ],
-          "bias": 2.7707
+          "bias": 2.781
         }
       },
       "made_on": "2026-12-22",
