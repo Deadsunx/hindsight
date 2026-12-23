@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-22",
-  "fetched_at": "2026-12-22T21:10:58.843218+00:00",
+  "date": "2026-12-23",
+  "fetched_at": "2026-12-23T11:08:49.828785+00:00",
   "observations": {
     "btc": {
-      "usd": 47285,
-      "usd_24h_change": 5.38
+      "usd": 47181,
+      "usd_24h_change": 3.48
     },
     "kp": {
-      "max_kp": 2.0,
-      "latest_kp": 0.33,
+      "max_kp": 1.33,
+      "latest_kp": 1.33,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.4,
-      "count": 159,
+      "count": 225,
       "strongest_place": "120 km S of Akureyri, Iceland"
     },
     "wiki": {
       "top": "Avengers:_Doomsday",
-      "views": 879746,
-      "for_date": "2026-12-21"
+      "views": 723906,
+      "for_date": "2026-12-22"
     },
     "hn": {
-      "top_id": 51012156,
-      "top_title": "Starship Caught",
+      "top_id": 51019176,
+      "top_title": "Moonshot Kimi 3.2 Flash",
       "top10": [
+        51019176,
+        51019938,
         51012156,
-        51008586,
-        51012951,
         51008888,
-        50998293,
-        51013015,
-        51006486,
-        51012335,
-        51002442,
-        51012902
+        51018472,
+        51020354,
+        51020661,
+        51019777,
+        51019482,
+        51019417
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 23.2,
       "actual_prev_date": "2026-12-22",
-      "today": 21.2,
-      "forecast_next": 22.6,
+      "today": 20.9,
+      "forecast_next": 22.9,
       "forecast_next_date": "2026-12-24"
     }
   },
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.574,
+      "confidence": 0.555,
       "basis": {
-        "today_usd": 47285,
-        "change_24h": 5.38
+        "today_usd": 47181,
+        "change_24h": 3.48
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.0
+        "today_max_kp": 1.33
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "wiki_hold",
@@ -101,8 +101,8 @@
       "basis": {
         "today_top": "Avengers:_Doomsday"
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51012156,
-        "top_title": "Starship Caught"
+        "top_id": 51019176,
+        "top_title": "Moonshot Kimi 3.2 Flash"
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 22.6,
+        "forecast_c": 22.9,
         "for_date": "2026-12-24",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.51,
+      "confidence": 0.542,
       "basis": {
-        "today_usd": 47285,
-        "change_24h": 5.38,
+        "today_usd": 47181,
+        "change_24h": 3.48,
         "model": {
-          "p_event": 0.4904,
-          "n_train": 146,
+          "p_event": 0.4579,
+          "n_train": 147,
           "fallback": null,
           "features": [
-            5.38,
-            0.5849819187407013,
-            4.000791800466286,
-            3.1388211368976866
+            3.48,
+            0.7818007049022802,
+            7.180826896865056,
+            2.953018767381184
           ],
           "weights": [
-            0.0452,
-            -0.0637,
-            -0.1007,
-            -0.1277
+            0.0083,
+            -0.0364,
+            -0.1142,
+            -0.1403
           ],
-          "bias": 0.0547
+          "bias": 0.0405
         }
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.743,
+      "confidence": 0.857,
       "basis": {
-        "today_max_kp": 2.0,
+        "today_max_kp": 1.33,
         "model": {
-          "p_event": 0.2573,
-          "n_train": 149,
+          "p_event": 0.1425,
+          "n_train": 150,
           "fallback": null,
           "features": [
-            2.0,
-            2.3333333333333335,
-            2.3814285714285717,
-            3.0
+            1.33,
+            2.11,
+            2.142857142857143,
+            2.0
           ],
           "weights": [
-            0.8529,
-            -0.3805,
-            -0.0659,
-            0.3934
+            0.86,
+            -0.3826,
+            -0.0572,
+            0.3898
           ],
-          "bias": -0.7377
+          "bias": -0.7496
         }
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9934,
-          "n_train": 149,
+          "n_train": 150,
           "fallback": "laplace",
           "features": [
             5.4,
-            206.42857142857142,
-            5.8428571428571425,
+            207.57142857142858,
+            5.8,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.603,
+      "confidence": 0.627,
       "basis": {
         "today_top": "Avengers:_Doomsday",
         "model": {
-          "p_event": 0.6026,
-          "n_train": 139,
+          "p_event": 0.6272,
+          "n_train": 140,
           "fallback": null,
           "features": [
-            7.0,
-            13.68738964511834,
-            0.7824040893941314,
+            8.0,
+            13.492418210078382,
+            0.6334346943780746,
             0.0
           ],
           "weights": [
-            -0.1388,
-            -0.2274,
-            0.1277,
-            -0.3439
+            -0.0997,
+            -0.1892,
+            0.0946,
+            -0.3278
           ],
-          "bias": 0.5258
+          "bias": 0.5372
         }
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.903,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 51012156,
-        "top_title": "Starship Caught",
+        "top_id": 51019176,
+        "top_title": "Moonshot Kimi 3.2 Flash",
         "model": {
-          "p_event": 0.9027,
-          "n_train": 149,
+          "p_event": 0.9961,
+          "n_train": 150,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            1.0
+            0.2,
+            3.0,
+            2.0
           ],
           "weights": [
-            0.4661,
-            -0.2493,
-            0.2494
+            0.4784,
+            -0.2519,
+            0.3084
           ],
-          "bias": 2.6719
+          "bias": 2.6022
         }
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-23"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-24"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,20 +295,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.892,
+      "confidence": 0.857,
       "basis": {
-        "forecast_c": 22.6,
+        "forecast_c": 22.9,
         "for_date": "2026-12-24",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8921,
+          "p_event": 0.8566,
           "n_train": 128,
           "fallback": null,
           "features": [
-            1.4000000000000021,
-            1.6314410807626492,
-            0.0,
-            0.0
+            2.0,
+            1.8170305445974209,
+            0.10000000000000142,
+            0.10000000000000142
           ],
           "weights": [
             -0.6807,
@@ -319,8 +319,8 @@
           "bias": 2.781
         }
       },
-      "made_on": "2026-12-22",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-23",
+      "resolve_on": "2026-12-25"
     }
   ]
 }
