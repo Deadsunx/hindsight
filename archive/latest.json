@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-23",
-  "fetched_at": "2026-12-23T20:58:43.979474+00:00",
+  "date": "2026-12-24",
+  "fetched_at": "2026-12-24T11:09:49.005751+00:00",
   "observations": {
     "btc": {
-      "usd": 47089,
-      "usd_24h_change": 0.5
+      "usd": 48176,
+      "usd_24h_change": 2.08
     },
     "kp": {
-      "max_kp": 4.67,
+      "max_kp": 5.67,
       "latest_kp": 4.67,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.3,
-      "count": 267,
-      "strongest_place": "South Sandwich Islands region"
+      "max_mag": 5.4,
+      "count": 247,
+      "strongest_place": "Pacific-Antarctic Ridge"
     },
     "wiki": {
-      "top": "Avengers:_Doomsday",
-      "views": 723906,
-      "for_date": "2026-12-22"
+      "top": "Clint_Eastwood",
+      "views": 4144898,
+      "for_date": "2026-12-23"
     },
     "hn": {
-      "top_id": 51025885,
-      "top_title": "Shellvetica",
+      "top_id": 51033885,
+      "top_title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
       "top10": [
+        51033885,
         51025885,
-        51026332,
-        51025260,
-        51028154,
-        51022963,
-        51028083,
-        51026488,
-        51025904,
-        51027650,
-        51011192
+        51034783,
+        50999769,
+        51011477,
+        51010247,
+        51030851,
+        51035653,
+        51014394,
+        51026332
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 21.6,
       "actual_prev_date": "2026-12-23",
-      "today": 23.6,
-      "forecast_next": 24.5,
+      "today": 23.0,
+      "forecast_next": 24.2,
       "forecast_next_date": "2026-12-25"
     }
   },
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.525,
+      "confidence": 0.541,
       "basis": {
-        "today_usd": 47089,
-        "change_24h": 0.5
+        "today_usd": 48176,
+        "change_24h": 2.08
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": true,
       "confidence": 0.7,
       "basis": {
-        "today_max_kp": 4.67
+        "today_max_kp": 5.67
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.62,
       "basis": {
-        "today_top": "Avengers:_Doomsday"
+        "today_top": "Clint_Eastwood"
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51025885,
-        "top_title": "Shellvetica"
+        "top_id": 51033885,
+        "top_title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB"
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 24.5,
+        "forecast_c": 24.2,
         "for_date": "2026-12-25",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.543,
+      "confidence": 0.538,
       "basis": {
-        "today_usd": 47089,
-        "change_24h": 0.5,
+        "today_usd": 48176,
+        "change_24h": 2.08,
         "model": {
-          "p_event": 0.4568,
-          "n_train": 147,
+          "p_event": 0.4618,
+          "n_train": 148,
           "fallback": null,
           "features": [
-            0.5,
-            0.585282494926842,
-            6.971830985915495,
-            2.9567215387997376
+            2.08,
+            6.8535687353058705,
+            5.206149545772187,
+            2.884760214287075
           ],
           "weights": [
-            0.0083,
-            -0.0364,
-            -0.1142,
-            -0.1403
+            0.0099,
+            -0.0476,
+            -0.0901,
+            -0.1268
           ],
-          "bias": 0.0405
+          "bias": 0.054
         }
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": true,
-      "confidence": 0.53,
+      "confidence": 0.633,
       "basis": {
-        "today_max_kp": 4.67,
+        "today_max_kp": 5.67,
         "model": {
-          "p_event": 0.5295,
-          "n_train": 150,
+          "p_event": 0.6335,
+          "n_train": 151,
           "fallback": null,
           "features": [
-            4.67,
-            3.223333333333333,
-            2.62,
-            2.0
+            5.67,
+            4.113333333333333,
+            3.1914285714285713,
+            2.33
           ],
           "weights": [
-            0.8296,
-            -0.3729,
-            -0.0909,
-            0.3992
+            0.8699,
+            -0.3714,
+            -0.1092,
+            0.3752
           ],
-          "bias": -0.7123
+          "bias": -0.6922
         }
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9934,
-          "n_train": 150,
+          "p_event": 0.9935,
+          "n_train": 151,
           "fallback": "laplace",
           "features": [
-            5.3,
-            213.57142857142858,
-            5.785714285714286,
+            5.4,
+            216.42857142857142,
+            5.742857142857143,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "wiki_hold_ml",
@@ -231,31 +231,31 @@
       "rule": "logistic regression",
       "family": "wiki_hold",
       "variant": "model",
-      "call": true,
-      "confidence": 0.627,
+      "call": false,
+      "confidence": 0.546,
       "basis": {
-        "today_top": "Avengers:_Doomsday",
+        "today_top": "Clint_Eastwood",
         "model": {
-          "p_event": 0.6272,
-          "n_train": 140,
+          "p_event": 0.4542,
+          "n_train": 141,
           "fallback": null,
           "features": [
-            8.0,
-            13.492418210078382,
-            0.6334346943780746,
-            0.0
+            1.0,
+            15.237388979547784,
+            2.725468791698515,
+            1.0
           ],
           "weights": [
-            -0.0997,
-            -0.1892,
-            0.0946,
-            -0.3278
+            -0.175,
+            -0.2388,
+            0.1425,
+            -0.3596
           ],
-          "bias": 0.5372
+          "bias": 0.5182
         }
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.914,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 51025885,
-        "top_title": "Shellvetica",
+        "top_id": 51033885,
+        "top_title": "Neutrino-2: Frontier 26B Reasoning in 4.8 GB",
         "model": {
-          "p_event": 0.9139,
-          "n_train": 150,
+          "p_event": 0.9972,
+          "n_train": 151,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            2.0
+            0.2,
+            2.0,
+            3.0
           ],
           "weights": [
-            0.4644,
-            -0.2486,
-            0.2426
+            0.4791,
+            -0.2532,
+            0.2628
           ],
-          "bias": 2.677
+          "bias": 2.5981
         }
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-24"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-25"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,20 +295,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.904,
       "basis": {
-        "forecast_c": 24.5,
+        "forecast_c": 24.2,
         "for_date": "2026-12-25",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9569,
+          "p_event": 0.9037,
           "n_train": 129,
           "fallback": null,
           "features": [
-            0.8999999999999986,
-            1.6314410807626492,
-            1.2,
-            2.0
+            1.1999999999999993,
+            1.6073580808270451,
+            0.29999999999999716,
+            0.29999999999999716
           ],
           "weights": [
             -0.6774,
@@ -319,8 +319,8 @@
           "bias": 2.7863
         }
       },
-      "made_on": "2026-12-23",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-26"
     }
   ]
 }
