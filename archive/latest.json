@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-24",
-  "fetched_at": "2026-12-24T20:57:09.572294+00:00",
+  "date": "2026-12-25",
+  "fetched_at": "2026-12-25T11:18:44.794201+00:00",
   "observations": {
     "btc": {
-      "usd": 48420,
-      "usd_24h_change": 2.8
+      "usd": 50179,
+      "usd_24h_change": 4.08
     },
     "kp": {
       "max_kp": 5.67,
-      "latest_kp": 5.33,
+      "latest_kp": 3.33,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.4,
-      "count": 245,
-      "strongest_place": "Pacific-Antarctic Ridge"
+      "max_mag": 5.3,
+      "count": 227,
+      "strongest_place": "76 km SSE of Pondaguitan, Philippines"
     },
     "wiki": {
       "top": "Clint_Eastwood",
-      "views": 4144898,
-      "for_date": "2026-12-23"
+      "views": 892220,
+      "for_date": "2026-12-24"
     },
     "hn": {
       "top_id": 51027595,
       "top_title": "Open-source AI backers are organizing for a Washington fight",
       "top10": [
         51027595,
+        51046440,
         50991550,
-        51042083,
-        51039008,
-        51040075,
+        51045612,
+        51041924,
+        51043148,
+        51046821,
+        51039205,
         51036098,
-        51028540,
-        51030842,
-        51041097,
-        51028723
+        51046539
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 23.1,
       "actual_prev_date": "2026-12-24",
-      "today": 24.3,
-      "forecast_next": 24.7,
+      "today": 23.8,
+      "forecast_next": 24.3,
       "forecast_next_date": "2026-12-26"
     }
   },
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.548,
+      "confidence": 0.561,
       "basis": {
-        "today_usd": 48420,
-        "change_24h": 2.8
+        "today_usd": 50179,
+        "change_24h": 4.08
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "kp_storm",
@@ -73,8 +73,8 @@
       "basis": {
         "today_max_kp": 5.67
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.62,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
         "today_top": "Clint_Eastwood"
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "hn_fade",
@@ -116,8 +116,8 @@
         "top_id": 51027595,
         "top_title": "Open-source AI backers are organizing for a Washington fight"
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 24.7,
+        "forecast_c": 24.3,
         "for_date": "2026-12-26",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-26"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-27"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.541,
+      "confidence": 0.531,
       "basis": {
-        "today_usd": 48420,
-        "change_24h": 2.8,
+        "today_usd": 50179,
+        "change_24h": 4.08,
         "model": {
-          "p_event": 0.4587,
-          "n_train": 148,
+          "p_event": 0.4693,
+          "n_train": 149,
           "fallback": null,
           "features": [
-            2.8,
-            7.394756687219983,
-            5.73899371069182,
-            2.92148711801862
+            4.08,
+            6.120334144020312,
+            10.039253525141989,
+            2.679086990925331
           ],
           "weights": [
-            0.0099,
-            -0.0476,
-            -0.0901,
-            -0.1268
+            0.0116,
+            -0.026,
+            -0.0897,
+            -0.1155
           ],
-          "bias": 0.054
+          "bias": 0.0672
         }
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": true,
-      "confidence": 0.633,
+      "confidence": 0.675,
       "basis": {
         "today_max_kp": 5.67,
         "model": {
-          "p_event": 0.6335,
-          "n_train": 151,
+          "p_event": 0.6752,
+          "n_train": 152,
           "fallback": null,
           "features": [
             5.67,
-            4.113333333333333,
-            3.1914285714285713,
-            2.33
+            5.336666666666666,
+            3.6685714285714286,
+            4.67
           ],
           "weights": [
-            0.8699,
-            -0.3714,
-            -0.1092,
-            0.3752
+            0.9135,
+            -0.3665,
+            -0.1134,
+            0.3565
           ],
-          "bias": -0.6922
+          "bias": -0.6731
         }
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9935,
-          "n_train": 151,
+          "n_train": 152,
           "fallback": "laplace",
           "features": [
-            5.4,
-            216.14285714285714,
-            5.742857142857143,
+            5.3,
+            220.85714285714286,
+            5.485714285714286,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "wiki_hold_ml",
@@ -231,31 +231,31 @@
       "rule": "logistic regression",
       "family": "wiki_hold",
       "variant": "model",
-      "call": false,
-      "confidence": 0.546,
+      "call": true,
+      "confidence": 0.675,
       "basis": {
         "today_top": "Clint_Eastwood",
         "model": {
-          "p_event": 0.4542,
-          "n_train": 141,
+          "p_event": 0.675,
+          "n_train": 142,
           "fallback": null,
           "features": [
-            1.0,
-            15.237388979547784,
-            2.725468791698515,
-            1.0
+            2.0,
+            13.701469138722773,
+            0.6143001631074272,
+            0.0
           ],
           "weights": [
-            -0.175,
-            -0.2388,
-            0.1425,
-            -0.3596
+            -0.162,
+            -0.1929,
+            0.1395,
+            -0.3441
           ],
-          "bias": 0.5182
+          "bias": 0.5281
         }
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.923,
+      "confidence": 0.95,
       "basis": {
         "top_id": 51027595,
         "top_title": "Open-source AI backers are organizing for a Washington fight",
         "model": {
-          "p_event": 0.9235,
-          "n_train": 151,
+          "p_event": 0.9992,
+          "n_train": 152,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            3.0
+            0.3,
+            1.0,
+            4.0
           ],
           "weights": [
-            0.4627,
-            -0.2478,
-            0.24
+            0.48,
+            -0.2542,
+            0.221
           ],
-          "bias": 2.6828
+          "bias": 2.5964
         }
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-25"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-26"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,20 +295,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.941,
       "basis": {
-        "forecast_c": 24.7,
+        "forecast_c": 24.3,
         "for_date": "2026-12-26",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9695,
+          "p_event": 0.9413,
           "n_train": 130,
           "fallback": null,
           "features": [
-            0.3999999999999986,
-            1.7584368058022446,
-            1.2,
-            2.0
+            0.5,
+            1.7850490189347747,
+            0.5,
+            0.5
           ],
           "weights": [
             -0.675,
@@ -319,8 +319,8 @@
           "bias": 2.7913
         }
       },
-      "made_on": "2026-12-24",
-      "resolve_on": "2026-12-26"
+      "made_on": "2026-12-25",
+      "resolve_on": "2026-12-27"
     }
   ]
 }
