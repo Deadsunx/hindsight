@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-26T10:48:24.736185+00:00",
+  "updated": "2026-12-26T19:48:49.314400+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "shared_days": 125,
-      "rule_correct": 56,
-      "model_correct": 58,
-      "rule_accuracy": 0.448,
-      "model_accuracy": 0.464,
-      "rule_brier": 0.256,
-      "model_brier": 0.2897,
-      "rule_log_loss": 0.7053,
-      "model_log_loss": 0.7928,
+      "rule_correct": 57,
+      "model_correct": 57,
+      "rule_accuracy": 0.456,
+      "model_accuracy": 0.456,
+      "rule_brier": 0.2554,
+      "model_brier": 0.2901,
+      "rule_log_loss": 0.7041,
+      "model_log_loss": 0.7935,
       "coin_flip": {
         "n": 125,
         "accuracy": 0.5,
@@ -20,7 +20,7 @@
       },
       "base_rate": {
         "n": 276,
-        "rate": 0.4964,
+        "rate": 0.5036,
         "majority_accuracy": 0.5036
       }
     },
@@ -96,14 +96,14 @@
     "hn_fade": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
       "shared_days": 128,
-      "rule_correct": 118,
-      "model_correct": 118,
-      "rule_accuracy": 0.9219,
-      "model_accuracy": 0.9219,
-      "rule_brier": 0.0738,
-      "model_brier": 0.0729,
-      "rule_log_loss": 0.2835,
-      "model_log_loss": 0.2813,
+      "rule_correct": 119,
+      "model_correct": 119,
+      "rule_accuracy": 0.9297,
+      "model_accuracy": 0.9297,
+      "rule_brier": 0.0678,
+      "model_brier": 0.0662,
+      "rule_log_loss": 0.2679,
+      "model_log_loss": 0.2608,
       "coin_flip": {
         "n": 128,
         "accuracy": 0.5,
@@ -112,55 +112,55 @@
       },
       "base_rate": {
         "n": 281,
-        "rate": 0.9217,
-        "majority_accuracy": 0.9217
+        "rate": 0.9288,
+        "majority_accuracy": 0.9288
       }
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "shared_days": 105,
-      "rule_correct": 96,
-      "model_correct": 96,
-      "rule_accuracy": 0.9143,
-      "model_accuracy": 0.9143,
-      "rule_brier": 0.0914,
-      "model_brier": 0.0771,
-      "rule_log_loss": 0.342,
-      "model_log_loss": 0.2895,
+      "shared_days": 106,
+      "rule_correct": 97,
+      "model_correct": 97,
+      "rule_accuracy": 0.9151,
+      "model_accuracy": 0.9151,
+      "rule_brier": 0.0909,
+      "model_brier": 0.0764,
+      "rule_log_loss": 0.3408,
+      "model_log_loss": 0.2873,
       "coin_flip": {
-        "n": 105,
+        "n": 106,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 236,
-        "rate": 0.9195,
-        "majority_accuracy": 0.9195
+        "n": 238,
+        "rate": 0.9202,
+        "majority_accuracy": 0.9202
       }
     }
   },
   "totals": {
-    "graded": 1616,
-    "correct": 1237,
-    "accuracy": 0.7655,
-    "brier": 0.1476,
-    "log_loss": 0.4492,
+    "graded": 1618,
+    "correct": 1241,
+    "accuracy": 0.767,
+    "brier": 0.1465,
+    "log_loss": 0.446,
     "open": 14,
-    "void": 57,
+    "void": 55,
     "days": 154
   },
   "baselines": {
     "coin_flip": {
-      "n": 1616,
+      "n": 1618,
       "accuracy": 0.5,
       "brier": 0.25,
       "log_loss": 0.6931
     },
     "base_rate": {
-      "n": 1616,
-      "rate": 0.7135,
-      "majority_accuracy": 0.7135
+      "n": 1618,
+      "rate": 0.7163,
+      "majority_accuracy": 0.7163
     }
   },
   "by_predictor": {
@@ -170,12 +170,12 @@
       "family": "btc_up",
       "variant": "rule",
       "graded": 151,
-      "correct": 70,
-      "accuracy": 0.4636,
-      "brier": 0.2544,
-      "log_loss": 0.7019,
-      "base_rate": 0.5166,
-      "majority_accuracy": 0.5166
+      "correct": 71,
+      "accuracy": 0.4702,
+      "brier": 0.2539,
+      "log_loss": 0.7009,
+      "base_rate": 0.5232,
+      "majority_accuracy": 0.5232
     },
     "kp_storm": {
       "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
@@ -222,25 +222,25 @@
       "family": "hn_fade",
       "variant": "rule",
       "graded": 153,
-      "correct": 141,
-      "accuracy": 0.9216,
-      "brier": 0.074,
-      "log_loss": 0.2841,
-      "base_rate": 0.9216,
-      "majority_accuracy": 0.9216
+      "correct": 142,
+      "accuracy": 0.9281,
+      "brier": 0.069,
+      "log_loss": 0.2711,
+      "base_rate": 0.9281,
+      "majority_accuracy": 0.9281
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
       "rule": "trust the forecaster",
       "family": "forecast_hit",
       "variant": "rule",
-      "graded": 131,
-      "correct": 121,
-      "accuracy": 0.9237,
-      "brier": 0.0858,
-      "log_loss": 0.329,
-      "base_rate": 0.9237,
-      "majority_accuracy": 0.9237
+      "graded": 132,
+      "correct": 122,
+      "accuracy": 0.9242,
+      "brier": 0.0855,
+      "log_loss": 0.3282,
+      "base_rate": 0.9242,
+      "majority_accuracy": 0.9242
     },
     "btc_up_ml": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -248,12 +248,12 @@
       "family": "btc_up",
       "variant": "model",
       "graded": 125,
-      "correct": 58,
-      "accuracy": 0.464,
-      "brier": 0.2897,
-      "log_loss": 0.7928,
-      "base_rate": 0.472,
-      "majority_accuracy": 0.528
+      "correct": 57,
+      "accuracy": 0.456,
+      "brier": 0.2901,
+      "log_loss": 0.7935,
+      "base_rate": 0.48,
+      "majority_accuracy": 0.52
     },
     "kp_storm_ml": {
       "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
@@ -300,25 +300,25 @@
       "family": "hn_fade",
       "variant": "model",
       "graded": 128,
-      "correct": 118,
-      "accuracy": 0.9219,
-      "brier": 0.0729,
-      "log_loss": 0.2813,
-      "base_rate": 0.9219,
-      "majority_accuracy": 0.9219
+      "correct": 119,
+      "accuracy": 0.9297,
+      "brier": 0.0662,
+      "log_loss": 0.2608,
+      "base_rate": 0.9297,
+      "majority_accuracy": 0.9297
     },
     "forecast_hit_ml": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
       "rule": "logistic regression",
       "family": "forecast_hit",
       "variant": "model",
-      "graded": 105,
-      "correct": 96,
-      "accuracy": 0.9143,
-      "brier": 0.0771,
-      "log_loss": 0.2895,
-      "base_rate": 0.9143,
-      "majority_accuracy": 0.9143
+      "graded": 106,
+      "correct": 97,
+      "accuracy": 0.9151,
+      "brier": 0.0764,
+      "log_loss": 0.2873,
+      "base_rate": 0.9151,
+      "majority_accuracy": 0.9151
     }
   },
   "calibration": [
@@ -342,15 +342,15 @@
     },
     {
       "label": "80\u201390%",
-      "n": 360,
-      "claimed": 0.8451,
-      "actual": 0.8917
+      "n": 361,
+      "claimed": 0.8449,
+      "actual": 0.8947
     },
     {
       "label": "90\u2013100%",
-      "n": 483,
-      "claimed": 0.9436,
-      "actual": 0.9607
+      "n": 484,
+      "claimed": 0.9437,
+      "actual": 0.9628
     }
   ],
   "open_bets": [
@@ -411,10 +411,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.549,
+      "confidence": 0.52,
       "basis": {
-        "today_usd": 49034,
-        "change_24h": -2.91
+        "today_usd": 49412,
+        "change_24h": -0.01
       },
       "made_on": "2026-12-26",
       "resolve_on": "2026-12-27"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51052051,
-        "top_title": "Freenet 1.0"
+        "top_id": 51062875,
+        "top_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
       },
       "made_on": "2026-12-26",
       "resolve_on": "2026-12-27"
@@ -485,8 +485,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 21.4,
-        "for_date": "2026-12-27",
+        "forecast_c": 19.8,
+        "for_date": "2026-12-28",
         "city": "New Delhi"
       },
       "made_on": "2026-12-26",
@@ -499,27 +499,27 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.52,
+      "confidence": 0.506,
       "basis": {
-        "today_usd": 49034,
-        "change_24h": -2.91,
+        "today_usd": 49412,
+        "change_24h": -0.01,
         "model": {
-          "p_event": 0.4795,
+          "p_event": 0.4944,
           "n_train": 150,
           "fallback": null,
           "features": [
-            -2.91,
-            4.13047633205208,
-            4.3054669219315,
-            2.4518992117906766
+            -0.01,
+            4.933211578075558,
+            5.109551159327808,
+            2.4124755027308376
           ],
           "weights": [
-            0.0108,
-            -0.0295,
-            -0.1034,
-            -0.1224
+            0.0125,
+            -0.0222,
+            -0.0749,
+            -0.1071
           ],
-          "bias": 0.0533
+          "bias": 0.0801
         }
       },
       "made_on": "2026-12-26",
@@ -573,7 +573,7 @@
           "fallback": "laplace",
           "features": [
             5.5,
-            227.71428571428572,
+            219.71428571428572,
             5.428571428571429,
             1.0
           ]
@@ -621,25 +621,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.94,
       "basis": {
-        "top_id": 51052051,
-        "top_title": "Freenet 1.0",
+        "top_id": 51062875,
+        "top_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
         "model": {
-          "p_event": 0.9998,
+          "p_event": 0.94,
           "n_train": 153,
           "fallback": null,
           "features": [
-            0.4,
-            1.0,
+            0.0,
+            11.0,
             5.0
           ],
           "weights": [
-            0.4808,
-            -0.2551,
-            0.1828
+            0.459,
+            -0.246,
+            0.2451
           ],
-          "bias": 2.5966
+          "bias": 2.6965
         }
       },
       "made_on": "2026-12-26",
@@ -652,28 +652,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.844,
+      "confidence": 0.945,
       "basis": {
-        "forecast_c": 21.4,
-        "for_date": "2026-12-27",
+        "forecast_c": 19.8,
+        "for_date": "2026-12-28",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8441,
-          "n_train": 131,
+          "p_event": 0.9445,
+          "n_train": 132,
           "fallback": null,
           "features": [
-            2.5,
-            2.082042266621886,
-            0.0,
-            0.0
+            1.5999999999999979,
+            2.0567206908085502,
+            1.2,
+            2.0
           ],
           "weights": [
-            -0.6757,
-            0.2848,
-            -0.4679,
-            0.6589
+            -0.6773,
+            0.285,
+            -0.4668,
+            0.6615
           ],
-          "bias": 2.8022
+          "bias": 2.8141
         }
       },
       "made_on": "2026-12-26",
@@ -21495,6 +21495,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-26",
+      "call": true,
+      "confidence": 0.8,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -21560,6 +21573,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-12-24",
+      "resolve_on": "2026-12-26",
+      "call": true,
+      "confidence": 0.95,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "momentum",
@@ -21569,8 +21595,8 @@
       "resolve_on": "2026-12-26",
       "call": true,
       "confidence": 0.537,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     },
     {
       "id": "kp_storm",
@@ -21621,8 +21647,8 @@
       "resolve_on": "2026-12-26",
       "call": true,
       "confidence": 0.88,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     },
     {
       "id": "btc_up_ml",
@@ -21634,8 +21660,8 @@
       "resolve_on": "2026-12-26",
       "call": false,
       "confidence": 0.524,
-      "actual": false,
-      "correct": true
+      "actual": true,
+      "correct": false
     },
     {
       "id": "kp_storm_ml",
@@ -21686,8 +21712,8 @@
       "resolve_on": "2026-12-26",
       "call": true,
       "confidence": 0.932,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     }
   ]
 }
