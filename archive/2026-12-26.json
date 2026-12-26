@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-26",
+  "fetched_at": "2026-12-26T10:48:23.531180+00:00",
+  "observations": {
+    "btc": {
+      "usd": 49034,
+      "usd_24h_change": -2.91
+    },
+    "kp": {
+      "max_kp": 3.0,
+      "latest_kp": 1.33,
+      "samples": 8
+    },
+    "quakes": {
+      "max_mag": 5.5,
+      "count": 251,
+      "strongest_place": "199 km N of Palu, Indonesia"
+    },
+    "wiki": {
+      "top": "King_(2026_film)",
+      "views": 617898,
+      "for_date": "2026-12-25"
+    },
+    "hn": {
+      "top_id": 51052051,
+      "top_title": "Freenet 1.0",
+      "top10": [
+        51052051,
+        51058181,
+        51058031,
+        51053147,
+        51054158,
+        51055742,
+        51050669,
+        51052363,
+        51046184,
+        51049398
+      ]
+    },
+    "weather": {
+      "city": "New Delhi",
+      "actual_prev": 24.5,
+      "actual_prev_date": "2026-12-25",
+      "today": 23.9,
+      "forecast_next": 21.4,
+      "forecast_next_date": "2026-12-27"
+    }
+  },
+  "predictions": [
+    {
+      "id": "btc_up",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "momentum",
+      "family": "btc_up",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.549,
+      "basis": {
+        "today_usd": 49034,
+        "change_24h": -2.91
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "kp_storm",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "persistence",
+      "family": "kp_storm",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.78,
+      "basis": {
+        "today_max_kp": 3.0
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "quake_m5",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "base rate",
+      "family": "quake_m5",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.62,
+      "basis": {
+        "today_top": "King_(2026_film)"
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "hn_fade",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "decay",
+      "family": "hn_fade",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.88,
+      "basis": {
+        "top_id": 51052051,
+        "top_title": "Freenet 1.0"
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.8,
+      "basis": {
+        "forecast_c": 21.4,
+        "for_date": "2026-12-27",
+        "city": "New Delhi"
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-28"
+    },
+    {
+      "id": "btc_up_ml",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "logistic regression",
+      "family": "btc_up",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.52,
+      "basis": {
+        "today_usd": 49034,
+        "change_24h": -2.91,
+        "model": {
+          "p_event": 0.4795,
+          "n_train": 150,
+          "fallback": null,
+          "features": [
+            -2.91,
+            4.13047633205208,
+            4.3054669219315,
+            2.4518992117906766
+          ],
+          "weights": [
+            0.0108,
+            -0.0295,
+            -0.1034,
+            -0.1224
+          ],
+          "bias": 0.0533
+        }
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "kp_storm_ml",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "logistic regression",
+      "family": "kp_storm",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.825,
+      "basis": {
+        "today_max_kp": 3.0,
+        "model": {
+          "p_event": 0.1754,
+          "n_train": 153,
+          "fallback": null,
+          "features": [
+            3.0,
+            4.78,
+            3.7157142857142853,
+            3.67
+          ],
+          "weights": [
+            0.9122,
+            -0.4276,
+            -0.1104,
+            0.3468
+          ],
+          "bias": -0.6836
+        }
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "quake_m5_ml",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "logistic regression",
+      "family": "quake_m5",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0,
+        "model": {
+          "p_event": 0.9935,
+          "n_train": 153,
+          "fallback": "laplace",
+          "features": [
+            5.5,
+            227.71428571428572,
+            5.428571428571429,
+            1.0
+          ]
+        }
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.544,
+      "basis": {
+        "today_top": "King_(2026_film)",
+        "model": {
+          "p_event": 0.5444,
+          "n_train": 143,
+          "fallback": null,
+          "features": [
+            1.0,
+            13.33408029266291,
+            0.45953232795370774,
+            1.0
+          ],
+          "weights": [
+            -0.1394,
+            -0.2314,
+            0.1819,
+            -0.3142
+          ],
+          "bias": 0.508
+        }
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "hn_fade_ml",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "logistic regression",
+      "family": "hn_fade",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "top_id": 51052051,
+        "top_title": "Freenet 1.0",
+        "model": {
+          "p_event": 0.9998,
+          "n_train": 153,
+          "fallback": null,
+          "features": [
+            0.4,
+            1.0,
+            5.0
+          ],
+          "weights": [
+            0.4808,
+            -0.2551,
+            0.1828
+          ],
+          "bias": 2.5966
+        }
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-27"
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.844,
+      "basis": {
+        "forecast_c": 21.4,
+        "for_date": "2026-12-27",
+        "city": "New Delhi",
+        "model": {
+          "p_event": 0.8441,
+          "n_train": 131,
+          "fallback": null,
+          "features": [
+            2.5,
+            2.082042266621886,
+            0.0,
+            0.0
+          ],
+          "weights": [
+            -0.6757,
+            0.2848,
+            -0.4679,
+            0.6589
+          ],
+          "bias": 2.8022
+        }
+      },
+      "made_on": "2026-12-26",
+      "resolve_on": "2026-12-28"
+    }
+  ]
+}
