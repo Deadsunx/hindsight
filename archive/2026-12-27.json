@@ -1,19 +1,19 @@
 {
   "date": "2026-12-27",
-  "fetched_at": "2026-12-27T10:56:37.087299+00:00",
+  "fetched_at": "2026-12-27T20:16:37.721830+00:00",
   "observations": {
     "btc": {
-      "usd": 49750,
-      "usd_24h_change": 0.87
+      "usd": 50064,
+      "usd_24h_change": 1.47
     },
     "kp": {
       "max_kp": 2.33,
-      "latest_kp": 1.33,
+      "latest_kp": 1.0,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.5,
-      "count": 199,
+      "count": 231,
       "strongest_place": "190 km SSE of Baubau, Indonesia"
     },
     "wiki": {
@@ -22,28 +22,28 @@
       "for_date": "2026-12-26"
     },
     "hn": {
-      "top_id": 51071146,
-      "top_title": "Dav1d 1.6.0 Concorde",
+      "top_id": 51075712,
+      "top_title": "JSON Huang: an algorithm for parsing JSON on GPUs",
       "top10": [
-        51071146,
-        51062875,
-        51065904,
-        51072023,
-        51070087,
+        51075712,
+        51074546,
+        51073598,
+        51072633,
+        51073734,
+        51074580,
+        51076855,
         51072336,
-        51035138,
-        51070142,
-        51071138,
-        51070392
+        51077159,
+        51024725
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 24.3,
-      "actual_prev_date": "2026-12-26",
-      "today": 23.0,
-      "forecast_next": 19.9,
-      "forecast_next_date": "2026-12-28"
+      "actual_prev": 23.3,
+      "actual_prev_date": "2026-12-27",
+      "today": 20.5,
+      "forecast_next": 16.9,
+      "forecast_next_date": "2026-12-29"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.529,
+      "confidence": 0.535,
       "basis": {
-        "today_usd": 49750,
-        "change_24h": 0.87
+        "today_usd": 50064,
+        "change_24h": 1.47
       },
       "made_on": "2026-12-27",
       "resolve_on": "2026-12-28"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51071146,
-        "top_title": "Dav1d 1.6.0 Concorde"
+        "top_id": 51075712,
+        "top_title": "JSON Huang: an algorithm for parsing JSON on GPUs"
       },
       "made_on": "2026-12-27",
       "resolve_on": "2026-12-28"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.9,
-        "for_date": "2026-12-28",
+        "forecast_c": 16.9,
+        "for_date": "2026-12-29",
         "city": "New Delhi"
       },
       "made_on": "2026-12-27",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.502,
+      "confidence": 0.501,
       "basis": {
-        "today_usd": 49750,
-        "change_24h": 0.87,
+        "today_usd": 50064,
+        "change_24h": 1.47,
         "model": {
-          "p_event": 0.5022,
+          "p_event": 0.5007,
           "n_train": 151,
           "fallback": null,
           "features": [
-            0.87,
-            2.7467988434531243,
-            6.269358111716339,
-            2.371267357437705
+            1.47,
+            3.395291201982653,
+            6.940083306632494,
+            2.3702617278223665
           ],
           "weights": [
             -0.0004,
@@ -216,7 +216,7 @@
           "fallback": "laplace",
           "features": [
             5.5,
-            217.28571428571428,
+            221.85714285714286,
             5.385714285714286,
             1.0
           ]
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.947,
       "basis": {
-        "top_id": 51071146,
-        "top_title": "Dav1d 1.6.0 Concorde",
+        "top_id": 51075712,
+        "top_title": "JSON Huang: an algorithm for parsing JSON on GPUs",
         "model": {
-          "p_event": 0.9942,
+          "p_event": 0.9474,
           "n_train": 154,
           "fallback": null,
           "features": [
-            0.1,
-            2.0,
+            0.0,
+            11.0,
             6.0
           ],
           "weights": [
-            0.4816,
-            -0.2558,
-            0.1478
+            0.4572,
+            -0.245,
+            0.2519
           ],
-          "bias": 2.5983
+          "bias": 2.7042
         }
       },
       "made_on": "2026-12-27",
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.767,
+      "confidence": 0.819,
       "basis": {
-        "forecast_c": 19.9,
-        "for_date": "2026-12-28",
+        "forecast_c": 16.9,
+        "for_date": "2026-12-29",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.7672,
-          "n_train": 132,
+          "p_event": 0.8187,
+          "n_train": 133,
           "fallback": null,
           "features": [
-            3.1000000000000014,
-            1.9715222545028501,
-            0.3999999999999986,
-            0.3999999999999986
+            3.6000000000000014,
+            1.8907405956397088,
+            1.2,
+            2.0
           ],
           "weights": [
-            -0.6773,
-            0.285,
-            -0.4668,
-            0.6615
+            -0.6757,
+            0.2919,
+            -0.4631,
+            0.6674
           ],
-          "bias": 2.8141
+          "bias": 2.823
         }
       },
       "made_on": "2026-12-27",
