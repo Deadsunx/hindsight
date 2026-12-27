@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-26",
-  "fetched_at": "2026-12-26T19:48:47.804170+00:00",
+  "date": "2026-12-27",
+  "fetched_at": "2026-12-27T10:56:37.087299+00:00",
   "observations": {
     "btc": {
-      "usd": 49412,
-      "usd_24h_change": -0.01
+      "usd": 49750,
+      "usd_24h_change": 0.87
     },
     "kp": {
-      "max_kp": 3.0,
+      "max_kp": 2.33,
       "latest_kp": 1.33,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.5,
-      "count": 195,
-      "strongest_place": "199 km N of Palu, Indonesia"
+      "count": 199,
+      "strongest_place": "190 km SSE of Baubau, Indonesia"
     },
     "wiki": {
       "top": "King_(2026_film)",
-      "views": 617898,
-      "for_date": "2026-12-25"
+      "views": 539928,
+      "for_date": "2026-12-26"
     },
     "hn": {
-      "top_id": 51062875,
-      "top_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+      "top_id": 51071146,
+      "top_title": "Dav1d 1.6.0 Concorde",
       "top10": [
+        51071146,
         51062875,
-        51055663,
-        51061881,
-        51063954,
-        51057952,
-        51061657,
-        51060641,
-        51032454,
-        51053815,
-        51058779
+        51065904,
+        51072023,
+        51070087,
+        51072336,
+        51035138,
+        51070142,
+        51071138,
+        51070392
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 24.3,
       "actual_prev_date": "2026-12-26",
-      "today": 21.4,
-      "forecast_next": 19.8,
+      "today": 23.0,
+      "forecast_next": 19.9,
       "forecast_next_date": "2026-12-28"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.52,
+      "call": true,
+      "confidence": 0.529,
       "basis": {
-        "today_usd": 49412,
-        "change_24h": -0.01
+        "today_usd": 49750,
+        "change_24h": 0.87
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 3.0
+        "today_max_kp": 2.33
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.62,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
         "today_top": "King_(2026_film)"
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51062875,
-        "top_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later"
+        "top_id": 51071146,
+        "top_title": "Dav1d 1.6.0 Concorde"
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 19.8,
+        "forecast_c": 19.9,
         "for_date": "2026-12-28",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "btc_up_ml",
@@ -141,32 +141,32 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": false,
-      "confidence": 0.506,
+      "call": true,
+      "confidence": 0.502,
       "basis": {
-        "today_usd": 49412,
-        "change_24h": -0.01,
+        "today_usd": 49750,
+        "change_24h": 0.87,
         "model": {
-          "p_event": 0.4944,
-          "n_train": 150,
+          "p_event": 0.5022,
+          "n_train": 151,
           "fallback": null,
           "features": [
-            -0.01,
-            4.933211578075558,
-            5.109551159327808,
-            2.4124755027308376
+            0.87,
+            2.7467988434531243,
+            6.269358111716339,
+            2.371267357437705
           ],
           "weights": [
-            0.0125,
-            -0.0222,
-            -0.0749,
-            -0.1071
+            -0.0004,
+            -0.0026,
+            -0.071,
+            -0.1023
           ],
-          "bias": 0.0801
+          "bias": 0.0929
         }
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.825,
+      "confidence": 0.851,
       "basis": {
-        "today_max_kp": 3.0,
+        "today_max_kp": 2.33,
         "model": {
-          "p_event": 0.1754,
-          "n_train": 153,
+          "p_event": 0.1486,
+          "n_train": 154,
           "fallback": null,
           "features": [
-            3.0,
-            4.78,
-            3.7157142857142853,
-            3.67
+            2.33,
+            3.6666666666666665,
+            3.762857142857143,
+            3.0
           ],
           "weights": [
-            0.9122,
-            -0.4276,
-            -0.1104,
-            0.3468
+            0.9247,
+            -0.4529,
+            -0.1134,
+            0.345
           ],
-          "bias": -0.6836
+          "bias": -0.6965
         }
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9935,
-          "n_train": 153,
+          "p_event": 0.9936,
+          "n_train": 154,
           "fallback": "laplace",
           "features": [
             5.5,
-            219.71428571428572,
-            5.428571428571429,
+            217.28571428571428,
+            5.385714285714286,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.544,
+      "confidence": 0.696,
       "basis": {
         "today_top": "King_(2026_film)",
         "model": {
-          "p_event": 0.5444,
-          "n_train": 143,
+          "p_event": 0.6955,
+          "n_train": 144,
           "fallback": null,
           "features": [
-            1.0,
-            13.33408029266291,
-            0.45953232795370774,
-            1.0
+            2.0,
+            13.199192928414528,
+            0.4290326758760557,
+            0.0
           ],
           "weights": [
-            -0.1394,
-            -0.2314,
-            0.1819,
-            -0.3142
+            -0.139,
+            -0.2244,
+            0.1601,
+            -0.295
           ],
-          "bias": 0.508
+          "bias": 0.5186
         }
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.94,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 51062875,
-        "top_title": "Frontier AI arrives in laptop-sized open models approximately 11 months later",
+        "top_id": 51071146,
+        "top_title": "Dav1d 1.6.0 Concorde",
         "model": {
-          "p_event": 0.94,
-          "n_train": 153,
+          "p_event": 0.9942,
+          "n_train": 154,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            5.0
+            0.1,
+            2.0,
+            6.0
           ],
           "weights": [
-            0.459,
-            -0.246,
-            0.2451
+            0.4816,
+            -0.2558,
+            0.1478
           ],
-          "bias": 2.6965
+          "bias": 2.5983
         }
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-27"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-28"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,20 +295,20 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.945,
+      "confidence": 0.767,
       "basis": {
-        "forecast_c": 19.8,
+        "forecast_c": 19.9,
         "for_date": "2026-12-28",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9445,
+          "p_event": 0.7672,
           "n_train": 132,
           "fallback": null,
           "features": [
-            1.5999999999999979,
-            2.0567206908085502,
-            1.2,
-            2.0
+            3.1000000000000014,
+            1.9715222545028501,
+            0.3999999999999986,
+            0.3999999999999986
           ],
           "weights": [
             -0.6773,
@@ -319,8 +319,8 @@
           "bias": 2.8141
         }
       },
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-29"
     }
   ]
 }
