@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-27",
-  "fetched_at": "2026-12-27T20:16:37.721830+00:00",
+  "date": "2026-12-28",
+  "fetched_at": "2026-12-28T12:47:30.104945+00:00",
   "observations": {
     "btc": {
-      "usd": 50064,
-      "usd_24h_change": 1.47
+      "usd": 48290,
+      "usd_24h_change": -3.01
     },
     "kp": {
-      "max_kp": 2.33,
-      "latest_kp": 1.0,
+      "max_kp": 2.0,
+      "latest_kp": 1.33,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.5,
-      "count": 231,
-      "strongest_place": "190 km SSE of Baubau, Indonesia"
+      "max_mag": 5.8,
+      "count": 235,
+      "strongest_place": "234 km WSW of Kavieng, Papua New Guinea"
     },
     "wiki": {
-      "top": "King_(2026_film)",
-      "views": 539928,
-      "for_date": "2026-12-26"
+      "top": ".xxx",
+      "views": 525713,
+      "for_date": "2026-12-27"
     },
     "hn": {
-      "top_id": 51075712,
-      "top_title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+      "top_id": 51083345,
+      "top_title": "I'm Exhausted",
       "top10": [
-        51075712,
-        51074546,
-        51073598,
-        51072633,
-        51073734,
-        51074580,
-        51076855,
-        51072336,
-        51077159,
-        51024725
+        51083345,
+        51081074,
+        51080048,
+        51085372,
+        51084032,
+        51084462,
+        51081476,
+        51080837,
+        51085572,
+        51085553
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 23.3,
       "actual_prev_date": "2026-12-27",
-      "today": 20.5,
-      "forecast_next": 16.9,
+      "today": 19.2,
+      "forecast_next": 17.0,
       "forecast_next_date": "2026-12-29"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.535,
+      "call": false,
+      "confidence": 0.55,
       "basis": {
-        "today_usd": 50064,
-        "change_24h": 1.47
+        "today_usd": 48290,
+        "change_24h": -3.01
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.33
+        "today_max_kp": 2.0
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.62,
       "basis": {
-        "today_top": "King_(2026_film)"
+        "today_top": ".xxx"
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51075712,
-        "top_title": "JSON Huang: an algorithm for parsing JSON on GPUs"
+        "top_id": 51083345,
+        "top_title": "I'm Exhausted"
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 16.9,
+        "forecast_c": 17.0,
         "for_date": "2026-12-29",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "btc_up_ml",
@@ -141,32 +141,32 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.501,
+      "call": false,
+      "confidence": 0.511,
       "basis": {
-        "today_usd": 50064,
-        "change_24h": 1.47,
+        "today_usd": 48290,
+        "change_24h": -3.01,
         "model": {
-          "p_event": 0.5007,
-          "n_train": 151,
+          "p_event": 0.4892,
+          "n_train": 152,
           "fallback": null,
           "features": [
-            1.47,
-            3.395291201982653,
-            6.940083306632494,
-            2.3702617278223665
+            -3.01,
+            -2.18161930034233,
+            7.106418843987039,
+            2.643437431636143
           ],
           "weights": [
-            -0.0004,
-            -0.0026,
-            -0.071,
-            -0.1023
+            -0.0022,
+            -0.0036,
+            -0.0834,
+            -0.1067
           ],
-          "bias": 0.0929
+          "bias": 0.0791
         }
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.851,
+      "confidence": 0.852,
       "basis": {
-        "today_max_kp": 2.33,
+        "today_max_kp": 2.0,
         "model": {
-          "p_event": 0.1486,
-          "n_train": 154,
+          "p_event": 0.1483,
+          "n_train": 155,
           "fallback": null,
           "features": [
-            2.33,
-            3.6666666666666665,
-            3.762857142857143,
-            3.0
+            2.0,
+            2.4433333333333334,
+            3.62,
+            1.67
           ],
           "weights": [
-            0.9247,
-            -0.4529,
-            -0.1134,
-            0.345
+            0.9327,
+            -0.4583,
+            -0.1221,
+            0.3441
           ],
-          "bias": -0.6965
+          "bias": -0.7095
         }
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9936,
-          "n_train": 154,
+          "n_train": 155,
           "fallback": "laplace",
           "features": [
-            5.5,
-            221.85714285714286,
-            5.385714285714286,
+            5.8,
+            223.14285714285714,
+            5.428571428571429,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.696,
+      "confidence": 0.568,
       "basis": {
-        "today_top": "King_(2026_film)",
+        "today_top": ".xxx",
         "model": {
-          "p_event": 0.6955,
-          "n_train": 144,
+          "p_event": 0.5681,
+          "n_train": 145,
           "fallback": null,
           "features": [
-            2.0,
-            13.199192928414528,
-            0.4290326758760557,
-            0.0
+            1.0,
+            13.172512617611392,
+            0.4420776547338644,
+            1.0
           ],
           "weights": [
-            -0.139,
-            -0.2244,
-            0.1601,
-            -0.295
+            -0.1048,
+            -0.2107,
+            0.1651,
+            -0.2611
           ],
-          "bias": 0.5186
+          "bias": 0.4986
         }
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.947,
+      "confidence": 0.894,
       "basis": {
-        "top_id": 51075712,
-        "top_title": "JSON Huang: an algorithm for parsing JSON on GPUs",
+        "top_id": 51083345,
+        "top_title": "I'm Exhausted",
         "model": {
-          "p_event": 0.9474,
-          "n_train": 154,
+          "p_event": 0.8939,
+          "n_train": 155,
           "fallback": null,
           "features": [
             0.0,
             11.0,
-            6.0
+            0.0
           ],
           "weights": [
-            0.4572,
-            -0.245,
-            0.2519
+            0.4555,
+            -0.244,
+            0.2609
           ],
-          "bias": 2.7042
+          "bias": 2.7123
         }
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-28"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29"
     },
     {
       "id": "forecast_hit_ml",
@@ -297,18 +297,18 @@
       "call": true,
       "confidence": 0.819,
       "basis": {
-        "forecast_c": 16.9,
+        "forecast_c": 17.0,
         "for_date": "2026-12-29",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8187,
+          "p_event": 0.8186,
           "n_train": 133,
           "fallback": null,
           "features": [
-            3.6000000000000014,
-            1.8907405956397088,
-            1.2,
-            2.0
+            2.1999999999999993,
+            1.5563097378092832,
+            1.1999999999999993,
+            1.1999999999999993
           ],
           "weights": [
             -0.6757,
@@ -319,8 +319,8 @@
           "bias": 2.823
         }
       },
-      "made_on": "2026-12-27",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-30"
     }
   ]
 }
