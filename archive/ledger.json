@@ -1,17 +1,17 @@
 {
-  "updated": "2026-12-29T00:22:10.177249+00:00",
+  "updated": "2026-12-29T11:59:13.157362+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "shared_days": 128,
-      "rule_correct": 57,
-      "model_correct": 57,
-      "rule_accuracy": 0.4453,
-      "model_accuracy": 0.4453,
-      "rule_brier": 0.2562,
-      "model_brier": 0.2893,
-      "rule_log_loss": 0.7055,
-      "model_log_loss": 0.7915,
+      "rule_correct": 58,
+      "model_correct": 58,
+      "rule_accuracy": 0.4531,
+      "model_accuracy": 0.4531,
+      "rule_brier": 0.2554,
+      "model_brier": 0.2891,
+      "rule_log_loss": 0.704,
+      "model_log_loss": 0.7911,
       "coin_flip": {
         "n": 128,
         "accuracy": 0.5,
@@ -20,21 +20,21 @@
       },
       "base_rate": {
         "n": 282,
-        "rate": 0.5071,
-        "majority_accuracy": 0.5071
+        "rate": 0.5,
+        "majority_accuracy": 0.5
       }
     },
     "kp_storm": {
       "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
       "shared_days": 131,
-      "rule_correct": 92,
-      "model_correct": 95,
-      "rule_accuracy": 0.7023,
-      "model_accuracy": 0.7252,
-      "rule_brier": 0.2053,
-      "model_brier": 0.202,
-      "rule_log_loss": 0.5994,
-      "model_log_loss": 0.6063,
+      "rule_correct": 91,
+      "model_correct": 94,
+      "rule_accuracy": 0.6947,
+      "model_accuracy": 0.7176,
+      "rule_brier": 0.2096,
+      "model_brier": 0.2073,
+      "rule_log_loss": 0.609,
+      "model_log_loss": 0.6196,
       "coin_flip": {
         "n": 131,
         "accuracy": 0.5,
@@ -43,8 +43,8 @@
       },
       "base_rate": {
         "n": 287,
-        "rate": 0.3449,
-        "majority_accuracy": 0.6551
+        "rate": 0.3519,
+        "majority_accuracy": 0.6481
       }
     },
     "quake_m5": {
@@ -72,25 +72,25 @@
     },
     "wiki_hold": {
       "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
-      "shared_days": 120,
-      "rule_correct": 69,
+      "shared_days": 121,
+      "rule_correct": 70,
       "model_correct": 70,
-      "rule_accuracy": 0.575,
-      "model_accuracy": 0.5833,
-      "rule_brier": 0.2484,
-      "model_brier": 0.2587,
-      "rule_log_loss": 0.6907,
-      "model_log_loss": 0.7205,
+      "rule_accuracy": 0.5785,
+      "model_accuracy": 0.5785,
+      "rule_brier": 0.2475,
+      "model_brier": 0.2593,
+      "rule_log_loss": 0.689,
+      "model_log_loss": 0.7215,
       "coin_flip": {
-        "n": 120,
+        "n": 121,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 265,
-        "rate": 0.6113,
-        "majority_accuracy": 0.6113
+        "n": 267,
+        "rate": 0.6067,
+        "majority_accuracy": 0.6067
       }
     },
     "hn_fade": {
@@ -141,26 +141,26 @@
     }
   },
   "totals": {
-    "graded": 1650,
-    "correct": 1264,
-    "accuracy": 0.7661,
-    "brier": 0.1458,
-    "log_loss": 0.4441,
+    "graded": 1652,
+    "correct": 1265,
+    "accuracy": 0.7657,
+    "brier": 0.1466,
+    "log_loss": 0.446,
     "open": 14,
-    "void": 59,
+    "void": 57,
     "days": 157
   },
   "baselines": {
     "coin_flip": {
-      "n": 1650,
+      "n": 1652,
       "accuracy": 0.5,
       "brier": 0.25,
       "log_loss": 0.6931
     },
     "base_rate": {
-      "n": 1650,
-      "rate": 0.7158,
-      "majority_accuracy": 0.7158
+      "n": 1652,
+      "rate": 0.7149,
+      "majority_accuracy": 0.7149
     }
   },
   "by_predictor": {
@@ -170,12 +170,12 @@
       "family": "btc_up",
       "variant": "rule",
       "graded": 154,
-      "correct": 71,
-      "accuracy": 0.461,
-      "brier": 0.2545,
-      "log_loss": 0.7022,
-      "base_rate": 0.526,
-      "majority_accuracy": 0.526
+      "correct": 72,
+      "accuracy": 0.4675,
+      "brier": 0.2539,
+      "log_loss": 0.7009,
+      "base_rate": 0.5195,
+      "majority_accuracy": 0.5195
     },
     "kp_storm": {
       "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
@@ -183,12 +183,12 @@
       "family": "kp_storm",
       "variant": "rule",
       "graded": 156,
-      "correct": 110,
-      "accuracy": 0.7051,
-      "brier": 0.2043,
-      "log_loss": 0.5974,
-      "base_rate": 0.3462,
-      "majority_accuracy": 0.6538
+      "correct": 109,
+      "accuracy": 0.6987,
+      "brier": 0.2079,
+      "log_loss": 0.6056,
+      "base_rate": 0.3526,
+      "majority_accuracy": 0.6474
     },
     "quake_m5": {
       "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
@@ -208,13 +208,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "graded": 145,
-      "correct": 84,
-      "accuracy": 0.5793,
-      "brier": 0.2454,
-      "log_loss": 0.6843,
-      "base_rate": 0.6207,
-      "majority_accuracy": 0.6207
+      "graded": 146,
+      "correct": 85,
+      "accuracy": 0.5822,
+      "brier": 0.2447,
+      "log_loss": 0.6829,
+      "base_rate": 0.6164,
+      "majority_accuracy": 0.6164
     },
     "hn_fade": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
@@ -248,12 +248,12 @@
       "family": "btc_up",
       "variant": "model",
       "graded": 128,
-      "correct": 57,
-      "accuracy": 0.4453,
-      "brier": 0.2893,
-      "log_loss": 0.7915,
-      "base_rate": 0.4844,
-      "majority_accuracy": 0.5156
+      "correct": 58,
+      "accuracy": 0.4531,
+      "brier": 0.2891,
+      "log_loss": 0.7911,
+      "base_rate": 0.4766,
+      "majority_accuracy": 0.5234
     },
     "kp_storm_ml": {
       "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
@@ -261,12 +261,12 @@
       "family": "kp_storm",
       "variant": "model",
       "graded": 131,
-      "correct": 95,
-      "accuracy": 0.7252,
-      "brier": 0.202,
-      "log_loss": 0.6063,
-      "base_rate": 0.3435,
-      "majority_accuracy": 0.6565
+      "correct": 94,
+      "accuracy": 0.7176,
+      "brier": 0.2073,
+      "log_loss": 0.6196,
+      "base_rate": 0.3511,
+      "majority_accuracy": 0.6489
     },
     "quake_m5_ml": {
       "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
@@ -286,13 +286,13 @@
       "rule": "logistic regression",
       "family": "wiki_hold",
       "variant": "model",
-      "graded": 120,
+      "graded": 121,
       "correct": 70,
-      "accuracy": 0.5833,
-      "brier": 0.2587,
-      "log_loss": 0.7205,
-      "base_rate": 0.6,
-      "majority_accuracy": 0.6
+      "accuracy": 0.5785,
+      "brier": 0.2593,
+      "log_loss": 0.7215,
+      "base_rate": 0.595,
+      "majority_accuracy": 0.595
     },
     "hn_fade_ml": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
@@ -324,27 +324,27 @@
   "calibration": [
     {
       "label": "50\u201360%",
-      "n": 275,
-      "claimed": 0.5425,
-      "actual": 0.48
+      "n": 276,
+      "claimed": 0.5426,
+      "actual": 0.4855
     },
     {
       "label": "60\u201370%",
-      "n": 172,
-      "claimed": 0.6394,
-      "actual": 0.5465
+      "n": 173,
+      "claimed": 0.6393,
+      "actual": 0.5491
     },
     {
       "label": "70\u201380%",
       "n": 339,
       "claimed": 0.7367,
-      "actual": 0.6785
+      "actual": 0.6755
     },
     {
       "label": "80\u201390%",
       "n": 370,
       "claimed": 0.8451,
-      "actual": 0.8973
+      "actual": 0.8946
     },
     {
       "label": "90\u2013100%",
@@ -410,11 +410,11 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.526,
+      "call": true,
+      "confidence": 0.523,
       "basis": {
-        "today_usd": 48929,
-        "change_24h": -0.62
+        "today_usd": 48241,
+        "change_24h": 0.26
       },
       "made_on": "2026-12-29",
       "resolve_on": "2026-12-30"
@@ -425,10 +425,10 @@
       "rule": "persistence",
       "family": "kp_storm",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.78,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
-        "today_max_kp": 2.67
+        "today_max_kp": 4.0
       },
       "made_on": "2026-12-29",
       "resolve_on": "2026-12-30"
@@ -453,10 +453,10 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.62,
       "basis": {
-        "today_top": ".xxx"
+        "today_top": "Wikipedia:Featured_pictures"
       },
       "made_on": "2026-12-29",
       "resolve_on": "2026-12-30"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51093837,
-        "top_title": "Time to DeClaude"
+        "top_id": 51102198,
+        "top_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
       },
       "made_on": "2026-12-29",
       "resolve_on": "2026-12-30"
@@ -498,28 +498,28 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": true,
-      "confidence": 0.507,
+      "call": false,
+      "confidence": 0.505,
       "basis": {
-        "today_usd": 48929,
-        "change_24h": -0.62,
+        "today_usd": 48241,
+        "change_24h": 0.26,
         "model": {
-          "p_event": 0.5071,
+          "p_event": 0.495,
           "n_train": 153,
           "fallback": null,
           "features": [
-            -0.62,
-            -0.9774953452602597,
-            3.47678967960241,
-            2.6451792319473117
+            0.26,
+            -2.3698696672872943,
+            2.021782806386807,
+            2.635399705923045
           ],
           "weights": [
-            -0.0193,
-            -0.0147,
-            -0.055,
-            -0.0981
+            0.0141,
+            0.007,
+            -0.1108,
+            -0.1146
           ],
-          "bias": 0.0917
+          "bias": 0.0654
         }
       },
       "made_on": "2026-12-29",
@@ -532,26 +532,26 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.754,
+      "confidence": 0.537,
       "basis": {
-        "today_max_kp": 2.67,
+        "today_max_kp": 4.0,
         "model": {
-          "p_event": 0.2458,
+          "p_event": 0.4631,
           "n_train": 156,
           "fallback": null,
           "features": [
-            2.67,
-            2.3333333333333335,
-            3.7157142857142853,
+            4.0,
+            2.776666666666667,
+            3.9057142857142857,
             2.0
           ],
           "weights": [
-            0.9347,
-            -0.4507,
-            -0.1347,
-            0.3489
+            0.9166,
+            -0.4965,
+            -0.0536,
+            0.319
           ],
-          "bias": -0.7221
+          "bias": -0.683
         }
       },
       "made_on": "2026-12-29",
@@ -572,9 +572,9 @@
           "n_train": 156,
           "fallback": "laplace",
           "features": [
-            5.6,
-            231.0,
-            5.457142857142857,
+            5.3,
+            228.57142857142858,
+            5.414285714285714,
             1.0
           ]
         }
@@ -589,26 +589,26 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.569,
+      "confidence": 0.551,
       "basis": {
-        "today_top": ".xxx",
+        "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.5693,
-          "n_train": 145,
+          "p_event": 0.5505,
+          "n_train": 146,
           "fallback": null,
           "features": [
             1.0,
-            13.172512617611392,
-            0.4617143747594187,
+            13.209637719815522,
+            0.4779852969152057,
             1.0
           ],
           "weights": [
-            -0.1048,
-            -0.2107,
-            0.1651,
-            -0.2611
+            -0.1015,
+            -0.2017,
+            0.178,
+            -0.2844
           ],
-          "bias": 0.4986
+          "bias": 0.4812
         }
       },
       "made_on": "2026-12-29",
@@ -623,8 +623,8 @@
       "call": true,
       "confidence": 0.907,
       "basis": {
-        "top_id": 51093837,
-        "top_title": "Time to DeClaude",
+        "top_id": 51102198,
+        "top_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
         "model": {
           "p_event": 0.9073,
           "n_train": 156,
@@ -658,11 +658,11 @@
         "for_date": "2026-12-30",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9574,
+          "p_event": 0.9519,
           "n_train": 134,
           "fallback": null,
           "features": [
-            0.09999999999999787,
+            0.3000000000000007,
             1.6217274740226855,
             1.0,
             1.1999999999999993
@@ -22037,8 +22037,8 @@
       "resolve_on": "2026-12-29",
       "call": false,
       "confidence": 0.55,
-      "actual": true,
-      "correct": false
+      "actual": false,
+      "correct": true
     },
     {
       "id": "kp_storm",
@@ -22050,8 +22050,8 @@
       "resolve_on": "2026-12-29",
       "call": false,
       "confidence": 0.78,
-      "actual": false,
-      "correct": true
+      "actual": true,
+      "correct": false
     },
     {
       "id": "quake_m5",
@@ -22064,6 +22064,19 @@
       "call": true,
       "confidence": 0.95,
       "actual": true,
+      "correct": true
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29",
+      "call": false,
+      "confidence": 0.62,
+      "actual": false,
       "correct": true
     },
     {
@@ -22089,8 +22102,8 @@
       "resolve_on": "2026-12-29",
       "call": false,
       "confidence": 0.511,
-      "actual": true,
-      "correct": false
+      "actual": false,
+      "correct": true
     },
     {
       "id": "kp_storm_ml",
@@ -22102,8 +22115,8 @@
       "resolve_on": "2026-12-29",
       "call": false,
       "confidence": 0.852,
-      "actual": false,
-      "correct": true
+      "actual": true,
+      "correct": false
     },
     {
       "id": "quake_m5_ml",
@@ -22117,6 +22130,19 @@
       "confidence": 0.95,
       "actual": true,
       "correct": true
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-29",
+      "call": true,
+      "confidence": 0.568,
+      "actual": false,
+      "correct": false
     },
     {
       "id": "hn_fade_ml",
