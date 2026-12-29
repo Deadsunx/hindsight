@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T11:59:13.157362+00:00",
+  "updated": "2026-12-29T21:58:00.845910+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -118,49 +118,49 @@
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "shared_days": 108,
-      "rule_correct": 99,
-      "model_correct": 99,
-      "rule_accuracy": 0.9167,
-      "model_accuracy": 0.9167,
-      "rule_brier": 0.09,
-      "model_brier": 0.0751,
-      "rule_log_loss": 0.3387,
-      "model_log_loss": 0.2834,
+      "shared_days": 109,
+      "rule_correct": 100,
+      "model_correct": 100,
+      "rule_accuracy": 0.9174,
+      "model_accuracy": 0.9174,
+      "rule_brier": 0.0895,
+      "model_brier": 0.0749,
+      "rule_log_loss": 0.3376,
+      "model_log_loss": 0.2839,
       "coin_flip": {
-        "n": 108,
+        "n": 109,
         "accuracy": 0.5,
         "brier": 0.25,
         "log_loss": 0.6931
       },
       "base_rate": {
-        "n": 242,
-        "rate": 0.9215,
-        "majority_accuracy": 0.9215
+        "n": 244,
+        "rate": 0.9221,
+        "majority_accuracy": 0.9221
       }
     }
   },
   "totals": {
-    "graded": 1652,
-    "correct": 1265,
-    "accuracy": 0.7657,
-    "brier": 0.1466,
-    "log_loss": 0.446,
-    "open": 14,
+    "graded": 1654,
+    "correct": 1267,
+    "accuracy": 0.766,
+    "brier": 0.1465,
+    "log_loss": 0.4458,
+    "open": 12,
     "void": 57,
     "days": 157
   },
   "baselines": {
     "coin_flip": {
-      "n": 1652,
+      "n": 1654,
       "accuracy": 0.5,
       "brier": 0.25,
       "log_loss": 0.6931
     },
     "base_rate": {
-      "n": 1652,
-      "rate": 0.7149,
-      "majority_accuracy": 0.7149
+      "n": 1654,
+      "rate": 0.7152,
+      "majority_accuracy": 0.7152
     }
   },
   "by_predictor": {
@@ -234,13 +234,13 @@
       "rule": "trust the forecaster",
       "family": "forecast_hit",
       "variant": "rule",
-      "graded": 134,
-      "correct": 124,
-      "accuracy": 0.9254,
-      "brier": 0.0848,
-      "log_loss": 0.3266,
-      "base_rate": 0.9254,
-      "majority_accuracy": 0.9254
+      "graded": 135,
+      "correct": 125,
+      "accuracy": 0.9259,
+      "brier": 0.0844,
+      "log_loss": 0.3258,
+      "base_rate": 0.9259,
+      "majority_accuracy": 0.9259
     },
     "btc_up_ml": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -312,13 +312,13 @@
       "rule": "logistic regression",
       "family": "forecast_hit",
       "variant": "model",
-      "graded": 108,
-      "correct": 99,
-      "accuracy": 0.9167,
-      "brier": 0.0751,
-      "log_loss": 0.2834,
-      "base_rate": 0.9167,
-      "majority_accuracy": 0.9167
+      "graded": 109,
+      "correct": 100,
+      "accuracy": 0.9174,
+      "brier": 0.0749,
+      "log_loss": 0.2839,
+      "base_rate": 0.9174,
+      "majority_accuracy": 0.9174
     }
   },
   "calibration": [
@@ -342,79 +342,29 @@
     },
     {
       "label": "80\u201390%",
-      "n": 370,
-      "claimed": 0.8451,
-      "actual": 0.8946
+      "n": 373,
+      "claimed": 0.8448,
+      "actual": 0.8954
     },
     {
       "label": "90\u2013100%",
-      "n": 494,
+      "n": 493,
       "claimed": 0.9437,
-      "actual": 0.9636
+      "actual": 0.9635
     }
   ],
   "open_bets": [
-    {
-      "id": "forecast_hit",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "trust the forecaster",
-      "family": "forecast_hit",
-      "variant": "rule",
-      "call": true,
-      "confidence": 0.8,
-      "basis": {
-        "forecast_c": 17.0,
-        "for_date": "2026-12-29",
-        "city": "New Delhi"
-      },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-30"
-    },
-    {
-      "id": "forecast_hit_ml",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "logistic regression",
-      "family": "forecast_hit",
-      "variant": "model",
-      "call": true,
-      "confidence": 0.819,
-      "basis": {
-        "forecast_c": 17.0,
-        "for_date": "2026-12-29",
-        "city": "New Delhi",
-        "model": {
-          "p_event": 0.8186,
-          "n_train": 133,
-          "fallback": null,
-          "features": [
-            2.1999999999999993,
-            1.5563097378092832,
-            1.1999999999999993,
-            1.1999999999999993
-          ],
-          "weights": [
-            -0.6757,
-            0.2919,
-            -0.4631,
-            0.6674
-          ],
-          "bias": 2.823
-        }
-      },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-30"
-    },
     {
       "id": "btc_up",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.523,
+      "call": false,
+      "confidence": 0.532,
       "basis": {
-        "today_usd": 48241,
-        "change_24h": 0.26
+        "today_usd": 48062,
+        "change_24h": -1.17
       },
       "made_on": "2026-12-29",
       "resolve_on": "2026-12-30"
@@ -470,8 +420,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51102198,
-        "top_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+        "top_id": 51109070,
+        "top_title": "A 26-year-old glibc bug that gives you root without a password"
       },
       "made_on": "2026-12-29",
       "resolve_on": "2026-12-30"
@@ -485,8 +435,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 16.3,
-        "for_date": "2026-12-30",
+        "forecast_c": 17.0,
+        "for_date": "2026-12-31",
         "city": "New Delhi"
       },
       "made_on": "2026-12-29",
@@ -499,19 +449,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.505,
+      "confidence": 0.506,
       "basis": {
-        "today_usd": 48241,
-        "change_24h": 0.26,
+        "today_usd": 48062,
+        "change_24h": -1.17,
         "model": {
-          "p_event": 0.495,
+          "p_event": 0.4942,
           "n_train": 153,
           "fallback": null,
           "features": [
-            0.26,
-            -2.3698696672872943,
-            2.021782806386807,
-            2.635399705923045
+            -1.17,
+            -2.7321298470007305,
+            1.6432272390821678,
+            2.6453025638099015
           ],
           "weights": [
             0.0141,
@@ -573,7 +523,7 @@
           "fallback": "laplace",
           "features": [
             5.3,
-            228.57142857142858,
+            227.71428571428572,
             5.414285714285714,
             1.0
           ]
@@ -623,8 +573,8 @@
       "call": true,
       "confidence": 0.907,
       "basis": {
-        "top_id": 51102198,
-        "top_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "top_id": 51109070,
+        "top_title": "A 26-year-old glibc bug that gives you root without a password",
         "model": {
           "p_event": 0.9073,
           "n_train": 156,
@@ -652,28 +602,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.936,
       "basis": {
-        "forecast_c": 16.3,
-        "for_date": "2026-12-30",
+        "forecast_c": 17.0,
+        "for_date": "2026-12-31",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9519,
-          "n_train": 134,
+          "p_event": 0.9355,
+          "n_train": 135,
           "fallback": null,
           "features": [
-            0.3000000000000007,
-            1.6217274740226855,
             1.0,
+            2.260619384151167,
+            1.1999999999999993,
             1.1999999999999993
           ],
           "weights": [
-            -0.675,
-            0.2962,
-            -0.4612,
-            0.6713
+            -0.6634,
+            0.3067,
+            -0.4098,
+            0.6352
           ],
-          "bias": 2.8332
+          "bias": 2.8348
         }
       },
       "made_on": "2026-12-29",
@@ -21807,19 +21757,6 @@
       "correct": true
     },
     {
-      "id": "forecast_hit",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "trust the forecaster",
-      "family": "forecast_hit",
-      "variant": "rule",
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-28",
-      "call": true,
-      "confidence": 0.8,
-      "actual": true,
-      "correct": true
-    },
-    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -21881,19 +21818,6 @@
       "resolve_on": "2026-12-27",
       "call": true,
       "confidence": 0.94,
-      "actual": true,
-      "correct": true
-    },
-    {
-      "id": "forecast_hit_ml",
-      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
-      "rule": "logistic regression",
-      "family": "forecast_hit",
-      "variant": "model",
-      "made_on": "2026-12-26",
-      "resolve_on": "2026-12-28",
-      "call": true,
-      "confidence": 0.945,
       "actual": true,
       "correct": true
     },
@@ -21963,6 +21887,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-29",
+      "call": true,
+      "confidence": 0.8,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -22024,6 +21961,19 @@
       "resolve_on": "2026-12-28",
       "call": true,
       "confidence": 0.947,
+      "actual": true,
+      "correct": true
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-12-27",
+      "resolve_on": "2026-12-29",
+      "call": true,
+      "confidence": 0.819,
       "actual": true,
       "correct": true
     },
@@ -22093,6 +22043,19 @@
       "correct": true
     },
     {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-30",
+      "call": true,
+      "confidence": 0.8,
+      "actual": true,
+      "correct": true
+    },
+    {
       "id": "btc_up_ml",
       "question": "Bitcoin will be higher tomorrow than it is today.",
       "rule": "logistic regression",
@@ -22154,6 +22117,19 @@
       "resolve_on": "2026-12-29",
       "call": true,
       "confidence": 0.894,
+      "actual": true,
+      "correct": true
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "made_on": "2026-12-28",
+      "resolve_on": "2026-12-30",
+      "call": true,
+      "confidence": 0.819,
       "actual": true,
       "correct": true
     }

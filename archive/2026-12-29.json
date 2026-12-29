@@ -1,20 +1,20 @@
 {
   "date": "2026-12-29",
-  "fetched_at": "2026-12-29T11:59:11.443039+00:00",
+  "fetched_at": "2026-12-29T21:57:59.148450+00:00",
   "observations": {
     "btc": {
-      "usd": 48241,
-      "usd_24h_change": 0.26
+      "usd": 48062,
+      "usd_24h_change": -1.17
     },
     "kp": {
       "max_kp": 4.0,
-      "latest_kp": 4.0,
+      "latest_kp": 3.0,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.3,
-      "count": 197,
-      "strongest_place": "86 km SSW of Acajutla, El Salvador"
+      "count": 191,
+      "strongest_place": "48 km E of \u2018Ohonua, Tonga"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-28"
     },
     "hn": {
-      "top_id": 51102198,
-      "top_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+      "top_id": 51109070,
+      "top_title": "A 26-year-old glibc bug that gives you root without a password",
       "top10": [
-        51102198,
-        51101836,
-        51097445,
-        51097527,
-        51093131,
-        51090336,
-        51092981,
-        51101985,
-        51085018,
-        51097400
+        51109070,
+        51104011,
+        51109767,
+        51106419,
+        51109304,
+        51108394,
+        51105330,
+        51106023,
+        51106581,
+        51109261
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 19.0,
-      "actual_prev_date": "2026-12-28",
-      "today": 16.6,
-      "forecast_next": 16.3,
-      "forecast_next_date": "2026-12-30"
+      "actual_prev": 16.4,
+      "actual_prev_date": "2026-12-29",
+      "today": 16.0,
+      "forecast_next": 17.0,
+      "forecast_next_date": "2026-12-31"
     }
   },
   "predictions": [
@@ -53,11 +53,11 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.523,
+      "call": false,
+      "confidence": 0.532,
       "basis": {
-        "today_usd": 48241,
-        "change_24h": 0.26
+        "today_usd": 48062,
+        "change_24h": -1.17
       },
       "made_on": "2026-12-29",
       "resolve_on": "2026-12-30"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51102198,
-        "top_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of"
+        "top_id": 51109070,
+        "top_title": "A 26-year-old glibc bug that gives you root without a password"
       },
       "made_on": "2026-12-29",
       "resolve_on": "2026-12-30"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 16.3,
-        "for_date": "2026-12-30",
+        "forecast_c": 17.0,
+        "for_date": "2026-12-31",
         "city": "New Delhi"
       },
       "made_on": "2026-12-29",
@@ -142,19 +142,19 @@
       "family": "btc_up",
       "variant": "model",
       "call": false,
-      "confidence": 0.505,
+      "confidence": 0.506,
       "basis": {
-        "today_usd": 48241,
-        "change_24h": 0.26,
+        "today_usd": 48062,
+        "change_24h": -1.17,
         "model": {
-          "p_event": 0.495,
+          "p_event": 0.4942,
           "n_train": 153,
           "fallback": null,
           "features": [
-            0.26,
-            -2.3698696672872943,
-            2.021782806386807,
-            2.635399705923045
+            -1.17,
+            -2.7321298470007305,
+            1.6432272390821678,
+            2.6453025638099015
           ],
           "weights": [
             0.0141,
@@ -216,7 +216,7 @@
           "fallback": "laplace",
           "features": [
             5.3,
-            228.57142857142858,
+            227.71428571428572,
             5.414285714285714,
             1.0
           ]
@@ -266,8 +266,8 @@
       "call": true,
       "confidence": 0.907,
       "basis": {
-        "top_id": 51102198,
-        "top_title": "Sony updates PlayStation privacy policy with AI rules users can't opt out of",
+        "top_id": 51109070,
+        "top_title": "A 26-year-old glibc bug that gives you root without a password",
         "model": {
           "p_event": 0.9073,
           "n_train": 156,
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.936,
       "basis": {
-        "forecast_c": 16.3,
-        "for_date": "2026-12-30",
+        "forecast_c": 17.0,
+        "for_date": "2026-12-31",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9519,
-          "n_train": 134,
+          "p_event": 0.9355,
+          "n_train": 135,
           "fallback": null,
           "features": [
-            0.3000000000000007,
-            1.6217274740226855,
             1.0,
+            2.260619384151167,
+            1.1999999999999993,
             1.1999999999999993
           ],
           "weights": [
-            -0.675,
-            0.2962,
-            -0.4612,
-            0.6713
+            -0.6634,
+            0.3067,
+            -0.4098,
+            0.6352
           ],
-          "bias": 2.8332
+          "bias": 2.8348
         }
       },
       "made_on": "2026-12-29",
