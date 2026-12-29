@@ -1,20 +1,20 @@
 {
-  "date": "2026-12-28",
-  "fetched_at": "2026-12-28T12:47:30.104945+00:00",
+  "date": "2026-12-29",
+  "fetched_at": "2026-12-29T00:22:05.741952+00:00",
   "observations": {
     "btc": {
-      "usd": 48290,
-      "usd_24h_change": -3.01
+      "usd": 48929,
+      "usd_24h_change": -0.62
     },
     "kp": {
-      "max_kp": 2.0,
-      "latest_kp": 1.33,
+      "max_kp": 2.67,
+      "latest_kp": 2.33,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.8,
-      "count": 235,
-      "strongest_place": "234 km WSW of Kavieng, Papua New Guinea"
+      "max_mag": 5.6,
+      "count": 214,
+      "strongest_place": "295 km E of Levuka, Fiji"
     },
     "wiki": {
       "top": ".xxx",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-27"
     },
     "hn": {
-      "top_id": 51083345,
-      "top_title": "I'm Exhausted",
+      "top_id": 51093837,
+      "top_title": "Time to DeClaude",
       "top10": [
-        51083345,
-        51081074,
-        51080048,
-        51085372,
-        51084032,
-        51084462,
-        51081476,
-        51080837,
-        51085572,
-        51085553
+        51093837,
+        51093501,
+        51093851,
+        51093899,
+        51095595,
+        51090336,
+        51092981,
+        51090466,
+        51093131,
+        51093891
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 23.3,
-      "actual_prev_date": "2026-12-27",
-      "today": 19.2,
-      "forecast_next": 17.0,
-      "forecast_next_date": "2026-12-29"
+      "actual_prev": 19.0,
+      "actual_prev_date": "2026-12-28",
+      "today": 16.4,
+      "forecast_next": 16.3,
+      "forecast_next_date": "2026-12-30"
     }
   },
   "predictions": [
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.55,
+      "confidence": 0.526,
       "basis": {
-        "today_usd": 48290,
-        "change_24h": -3.01
+        "today_usd": 48929,
+        "change_24h": -0.62
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": false,
       "confidence": 0.78,
       "basis": {
-        "today_max_kp": 2.0
+        "today_max_kp": 2.67
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.62,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
         "today_top": ".xxx"
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51083345,
-        "top_title": "I'm Exhausted"
+        "top_id": 51093837,
+        "top_title": "Time to DeClaude"
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 17.0,
-        "for_date": "2026-12-29",
+        "forecast_c": 16.3,
+        "for_date": "2026-12-30",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "btc_up_ml",
@@ -141,32 +141,32 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": false,
-      "confidence": 0.511,
+      "call": true,
+      "confidence": 0.507,
       "basis": {
-        "today_usd": 48290,
-        "change_24h": -3.01,
+        "today_usd": 48929,
+        "change_24h": -0.62,
         "model": {
-          "p_event": 0.4892,
-          "n_train": 152,
+          "p_event": 0.5071,
+          "n_train": 153,
           "fallback": null,
           "features": [
-            -3.01,
-            -2.18161930034233,
-            7.106418843987039,
-            2.643437431636143
+            -0.62,
+            -0.9774953452602597,
+            3.47678967960241,
+            2.6451792319473117
           ],
           "weights": [
-            -0.0022,
-            -0.0036,
-            -0.0834,
-            -0.1067
+            -0.0193,
+            -0.0147,
+            -0.055,
+            -0.0981
           ],
-          "bias": 0.0791
+          "bias": 0.0917
         }
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.852,
+      "confidence": 0.754,
       "basis": {
-        "today_max_kp": 2.0,
+        "today_max_kp": 2.67,
         "model": {
-          "p_event": 0.1483,
-          "n_train": 155,
+          "p_event": 0.2458,
+          "n_train": 156,
           "fallback": null,
           "features": [
-            2.0,
-            2.4433333333333334,
-            3.62,
-            1.67
+            2.67,
+            2.3333333333333335,
+            3.7157142857142853,
+            2.0
           ],
           "weights": [
-            0.9327,
-            -0.4583,
-            -0.1221,
-            0.3441
+            0.9347,
+            -0.4507,
+            -0.1347,
+            0.3489
           ],
-          "bias": -0.7095
+          "bias": -0.7221
         }
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9936,
-          "n_train": 155,
+          "p_event": 0.9937,
+          "n_train": 156,
           "fallback": "laplace",
           "features": [
-            5.8,
-            223.14285714285714,
-            5.428571428571429,
+            5.6,
+            231.0,
+            5.457142857142857,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,17 +232,17 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.568,
+      "confidence": 0.569,
       "basis": {
         "today_top": ".xxx",
         "model": {
-          "p_event": 0.5681,
+          "p_event": 0.5693,
           "n_train": 145,
           "fallback": null,
           "features": [
             1.0,
             13.172512617611392,
-            0.4420776547338644,
+            0.4617143747594187,
             1.0
           ],
           "weights": [
@@ -254,8 +254,8 @@
           "bias": 0.4986
         }
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.894,
+      "confidence": 0.907,
       "basis": {
-        "top_id": 51083345,
-        "top_title": "I'm Exhausted",
+        "top_id": 51093837,
+        "top_title": "Time to DeClaude",
         "model": {
-          "p_event": 0.8939,
-          "n_train": 155,
+          "p_event": 0.9073,
+          "n_train": 156,
           "fallback": null,
           "features": [
             0.0,
             11.0,
-            0.0
+            1.0
           ],
           "weights": [
-            0.4555,
-            -0.244,
-            0.2609
+            0.454,
+            -0.2436,
+            0.2496
           ],
-          "bias": 2.7123
+          "bias": 2.7161
         }
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-29"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-30"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,32 +295,32 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.819,
+      "confidence": 0.95,
       "basis": {
-        "forecast_c": 17.0,
-        "for_date": "2026-12-29",
+        "forecast_c": 16.3,
+        "for_date": "2026-12-30",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.8186,
-          "n_train": 133,
+          "p_event": 0.9574,
+          "n_train": 134,
           "fallback": null,
           "features": [
-            2.1999999999999993,
-            1.5563097378092832,
-            1.1999999999999993,
+            0.09999999999999787,
+            1.6217274740226855,
+            1.0,
             1.1999999999999993
           ],
           "weights": [
-            -0.6757,
-            0.2919,
-            -0.4631,
-            0.6674
+            -0.675,
+            0.2962,
+            -0.4612,
+            0.6713
           ],
-          "bias": 2.823
+          "bias": 2.8332
         }
       },
-      "made_on": "2026-12-28",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-29",
+      "resolve_on": "2026-12-31"
     }
   ]
 }
