@@ -1,47 +1,47 @@
 {
-  "date": "2026-12-29",
-  "fetched_at": "2026-12-29T21:57:59.148450+00:00",
+  "date": "2026-12-30",
+  "fetched_at": "2026-12-30T11:32:19.927966+00:00",
   "observations": {
     "btc": {
-      "usd": 48062,
-      "usd_24h_change": -1.17
+      "usd": 48867,
+      "usd_24h_change": 1.23
     },
     "kp": {
-      "max_kp": 4.0,
-      "latest_kp": 3.0,
+      "max_kp": 4.33,
+      "latest_kp": 3.33,
       "samples": 8
     },
     "quakes": {
       "max_mag": 5.3,
-      "count": 191,
+      "count": 197,
       "strongest_place": "48 km E of \u2018Ohonua, Tonga"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 545597,
-      "for_date": "2026-12-28"
+      "views": 546488,
+      "for_date": "2026-12-29"
     },
     "hn": {
-      "top_id": 51109070,
-      "top_title": "A 26-year-old glibc bug that gives you root without a password",
+      "top_id": 51090202,
+      "top_title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
       "top10": [
+        51090202,
+        51117176,
         51109070,
-        51104011,
+        51115843,
+        51115249,
         51109767,
+        51114459,
         51106419,
-        51109304,
-        51108394,
-        51105330,
-        51106023,
-        51106581,
-        51109261
+        51111927,
+        51073518
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 16.4,
       "actual_prev_date": "2026-12-29",
-      "today": 16.0,
+      "today": 15.9,
       "forecast_next": 17.0,
       "forecast_next_date": "2026-12-31"
     }
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": false,
+      "call": true,
       "confidence": 0.532,
       "basis": {
-        "today_usd": 48062,
-        "change_24h": -1.17
+        "today_usd": 48867,
+        "change_24h": 1.23
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": true,
       "confidence": 0.7,
       "basis": {
-        "today_max_kp": 4.0
+        "today_max_kp": 4.33
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.62,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51109070,
-        "top_title": "A 26-year-old glibc bug that gives you root without a password"
+        "top_id": 51090202,
+        "top_title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?"
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "forecast_hit",
@@ -132,8 +132,8 @@
         "for_date": "2026-12-31",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-30",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "btc_up_ml",
@@ -141,32 +141,32 @@
       "rule": "logistic regression",
       "family": "btc_up",
       "variant": "model",
-      "call": false,
+      "call": true,
       "confidence": 0.506,
       "basis": {
-        "today_usd": 48062,
-        "change_24h": -1.17,
+        "today_usd": 48867,
+        "change_24h": 1.23,
         "model": {
-          "p_event": 0.4942,
-          "n_train": 153,
+          "p_event": 0.5057,
+          "n_train": 154,
           "fallback": null,
           "features": [
-            -1.17,
-            -2.7321298470007305,
-            1.6432272390821678,
-            2.6453025638099015
+            1.23,
+            -2.3909395973154335,
+            3.775828749814192,
+            2.2466349828819996
           ],
           "weights": [
-            0.0141,
-            0.007,
-            -0.1108,
-            -0.1146
+            0.0122,
+            -0.0061,
+            -0.0962,
+            -0.1079
           ],
-          "bias": 0.0654
+          "bias": 0.0781
         }
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.537,
+      "confidence": 0.514,
       "basis": {
-        "today_max_kp": 4.0,
+        "today_max_kp": 4.33,
         "model": {
-          "p_event": 0.4631,
-          "n_train": 156,
+          "p_event": 0.4856,
+          "n_train": 157,
           "fallback": null,
           "features": [
-            4.0,
-            2.776666666666667,
-            3.9057142857142857,
-            2.0
+            4.33,
+            3.4433333333333334,
+            3.857142857142857,
+            2.33
           ],
           "weights": [
-            0.9166,
-            -0.4965,
-            -0.0536,
-            0.319
+            0.9511,
+            -0.5445,
+            -0.004,
+            0.3017
           ],
-          "bias": -0.683
+          "bias": -0.6641
         }
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9937,
-          "n_train": 156,
+          "n_train": 157,
           "fallback": "laplace",
           "features": [
             5.3,
-            227.71428571428572,
+            217.71428571428572,
             5.414285714285714,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.551,
+      "confidence": 0.681,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.5505,
-          "n_train": 146,
+          "p_event": 0.6805,
+          "n_train": 147,
           "fallback": null,
           "features": [
-            1.0,
-            13.209637719815522,
-            0.4779852969152057,
-            1.0
+            2.0,
+            13.211269458308326,
+            0.48963808097080386,
+            0.0
           ],
           "weights": [
-            -0.1015,
-            -0.2017,
-            0.178,
-            -0.2844
+            -0.1036,
+            -0.2071,
+            0.1677,
+            -0.2675
           ],
-          "bias": 0.4812
+          "bias": 0.4918
         }
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.907,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 51109070,
-        "top_title": "A 26-year-old glibc bug that gives you root without a password",
+        "top_id": 51090202,
+        "top_title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
         "model": {
-          "p_event": 0.9073,
-          "n_train": 156,
+          "p_event": 0.9986,
+          "n_train": 157,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            1.0
+            0.3,
+            3.0,
+            2.0
           ],
           "weights": [
-            0.454,
-            -0.2436,
-            0.2496
+            0.4661,
+            -0.2462,
+            0.3087
           ],
-          "bias": 2.7161
+          "bias": 2.6464
         }
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-30"
+      "made_on": "2026-12-30",
+      "resolve_on": "2026-12-31"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,19 +295,19 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.936,
+      "confidence": 0.95,
       "basis": {
         "forecast_c": 17.0,
         "for_date": "2026-12-31",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9355,
+          "p_event": 0.9641,
           "n_train": 135,
           "fallback": null,
           "features": [
-            1.0,
-            2.260619384151167,
-            1.1999999999999993,
+            1.0999999999999996,
+            2.8565013565549036,
+            0.7666666666666669,
             1.1999999999999993
           ],
           "weights": [
@@ -319,8 +319,8 @@
           "bias": 2.8348
         }
       },
-      "made_on": "2026-12-29",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-30",
+      "resolve_on": "2027-01-01"
     }
   ]
 }
