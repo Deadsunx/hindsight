@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T11:32:21.301325+00:00",
+  "updated": "2026-12-30T21:44:19.223758+00:00",
   "head_to_head": {
     "btc_up": {
       "question": "Bitcoin will be higher tomorrow than it is today.",
@@ -96,14 +96,14 @@
     "hn_fade": {
       "question": "The current #1 story on Hacker News will fall out of the top 10.",
       "shared_days": 132,
-      "rule_correct": 122,
-      "model_correct": 122,
-      "rule_accuracy": 0.9242,
-      "model_accuracy": 0.9242,
-      "rule_brier": 0.072,
-      "model_brier": 0.0706,
-      "rule_log_loss": 0.2788,
-      "model_log_loss": 0.2726,
+      "rule_correct": 123,
+      "model_correct": 123,
+      "rule_accuracy": 0.9318,
+      "model_accuracy": 0.9318,
+      "rule_brier": 0.0662,
+      "model_brier": 0.0644,
+      "rule_log_loss": 0.2637,
+      "model_log_loss": 0.2554,
       "coin_flip": {
         "n": 132,
         "accuracy": 0.5,
@@ -112,8 +112,8 @@
       },
       "base_rate": {
         "n": 289,
-        "rate": 0.9239,
-        "majority_accuracy": 0.9239
+        "rate": 0.9308,
+        "majority_accuracy": 0.9308
       }
     },
     "forecast_hit": {
@@ -142,10 +142,10 @@
   },
   "totals": {
     "graded": 1664,
-    "correct": 1271,
-    "accuracy": 0.7638,
-    "brier": 0.1475,
-    "log_loss": 0.4484,
+    "correct": 1273,
+    "accuracy": 0.765,
+    "brier": 0.1465,
+    "log_loss": 0.4459,
     "open": 14,
     "void": 57,
     "days": 158
@@ -159,8 +159,8 @@
     },
     "base_rate": {
       "n": 1664,
-      "rate": 0.7157,
-      "majority_accuracy": 0.7157
+      "rate": 0.7169,
+      "majority_accuracy": 0.7169
     }
   },
   "by_predictor": {
@@ -222,12 +222,12 @@
       "family": "hn_fade",
       "variant": "rule",
       "graded": 157,
-      "correct": 145,
-      "accuracy": 0.9236,
-      "brier": 0.0725,
-      "log_loss": 0.2801,
-      "base_rate": 0.9236,
-      "majority_accuracy": 0.9236
+      "correct": 146,
+      "accuracy": 0.9299,
+      "brier": 0.0676,
+      "log_loss": 0.2674,
+      "base_rate": 0.9299,
+      "majority_accuracy": 0.9299
     },
     "forecast_hit": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
@@ -300,12 +300,12 @@
       "family": "hn_fade",
       "variant": "model",
       "graded": 132,
-      "correct": 122,
-      "accuracy": 0.9242,
-      "brier": 0.0706,
-      "log_loss": 0.2726,
-      "base_rate": 0.9242,
-      "majority_accuracy": 0.9242
+      "correct": 123,
+      "accuracy": 0.9318,
+      "brier": 0.0644,
+      "log_loss": 0.2554,
+      "base_rate": 0.9318,
+      "majority_accuracy": 0.9318
     },
     "forecast_hit_ml": {
       "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
@@ -344,13 +344,13 @@
       "label": "80\u201390%",
       "n": 374,
       "claimed": 0.8449,
-      "actual": 0.893
+      "actual": 0.8957
     },
     {
       "label": "90\u2013100%",
       "n": 496,
       "claimed": 0.9436,
-      "actual": 0.9617
+      "actual": 0.9637
     }
   ],
   "open_bets": [
@@ -411,10 +411,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.532,
+      "confidence": 0.538,
       "basis": {
-        "today_usd": 48867,
-        "change_24h": 1.23
+        "today_usd": 48861,
+        "change_24h": 1.82
       },
       "made_on": "2026-12-30",
       "resolve_on": "2026-12-31"
@@ -470,8 +470,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51090202,
-        "top_title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?"
+        "top_id": 51120999,
+        "top_title": "Ladybird is now available for Windows"
       },
       "made_on": "2026-12-30",
       "resolve_on": "2026-12-31"
@@ -485,8 +485,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 17.0,
-        "for_date": "2026-12-31",
+        "forecast_c": 18.5,
+        "for_date": "2027-01-01",
         "city": "New Delhi"
       },
       "made_on": "2026-12-30",
@@ -501,17 +501,17 @@
       "call": true,
       "confidence": 0.506,
       "basis": {
-        "today_usd": 48867,
-        "change_24h": 1.23,
+        "today_usd": 48861,
+        "change_24h": 1.82,
         "model": {
-          "p_event": 0.5057,
+          "p_event": 0.5064,
           "n_train": 154,
           "fallback": null,
           "features": [
-            1.23,
-            -2.3909395973154335,
-            3.775828749814192,
-            2.2466349828819996
+            1.82,
+            -2.4029242569511,
+            3.7630869205122153,
+            2.246174679104822
           ],
           "weights": [
             0.0122,
@@ -572,9 +572,9 @@
           "n_train": 157,
           "fallback": "laplace",
           "features": [
-            5.3,
-            217.71428571428572,
-            5.414285714285714,
+            6.0,
+            220.28571428571428,
+            5.514285714285714,
             1.0
           ]
         }
@@ -621,25 +621,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.918,
       "basis": {
-        "top_id": 51090202,
-        "top_title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "top_id": 51120999,
+        "top_title": "Ladybird is now available for Windows",
         "model": {
-          "p_event": 0.9986,
+          "p_event": 0.918,
           "n_train": 157,
           "fallback": null,
           "features": [
-            0.3,
-            3.0,
+            0.0,
+            11.0,
             2.0
           ],
           "weights": [
-            0.4661,
-            -0.2462,
-            0.3087
+            0.4525,
+            -0.2429,
+            0.2432
           ],
-          "bias": 2.6464
+          "bias": 2.721
         }
       },
       "made_on": "2026-12-30",
@@ -652,19 +652,19 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.937,
       "basis": {
-        "forecast_c": 17.0,
-        "for_date": "2026-12-31",
+        "forecast_c": 18.5,
+        "for_date": "2027-01-01",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9641,
+          "p_event": 0.9368,
           "n_train": 135,
           "fallback": null,
           "features": [
-            1.0999999999999996,
-            2.8565013565549036,
-            0.7666666666666669,
+            1.3999999999999986,
+            2.875917244984633,
+            1.1999999999999993,
             1.1999999999999993
           ],
           "weights": [
@@ -22245,8 +22245,8 @@
       "resolve_on": "2026-12-30",
       "call": true,
       "confidence": 0.88,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     },
     {
       "id": "btc_up_ml",
@@ -22310,8 +22310,8 @@
       "resolve_on": "2026-12-30",
       "call": true,
       "confidence": 0.907,
-      "actual": false,
-      "correct": false
+      "actual": true,
+      "correct": true
     }
   ]
 }

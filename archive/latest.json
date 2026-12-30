@@ -1,10 +1,10 @@
 {
   "date": "2026-12-30",
-  "fetched_at": "2026-12-30T11:32:19.927966+00:00",
+  "fetched_at": "2026-12-30T21:44:17.497902+00:00",
   "observations": {
     "btc": {
-      "usd": 48867,
-      "usd_24h_change": 1.23
+      "usd": 48861,
+      "usd_24h_change": 1.82
     },
     "kp": {
       "max_kp": 4.33,
@@ -12,9 +12,9 @@
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.3,
-      "count": 197,
-      "strongest_place": "48 km E of \u2018Ohonua, Tonga"
+      "max_mag": 6,
+      "count": 215,
+      "strongest_place": "50 km WNW of San Antonio de los Cobres, Argentina"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-29"
     },
     "hn": {
-      "top_id": 51090202,
-      "top_title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+      "top_id": 51120999,
+      "top_title": "Ladybird is now available for Windows",
       "top10": [
+        51120999,
+        51120884,
+        51123718,
         51090202,
-        51117176,
-        51109070,
-        51115843,
-        51115249,
-        51109767,
-        51114459,
-        51106419,
-        51111927,
-        51073518
+        51120843,
+        51121362,
+        51123175,
+        51122861,
+        51121955,
+        51123733
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 16.4,
-      "actual_prev_date": "2026-12-29",
-      "today": 15.9,
-      "forecast_next": 17.0,
-      "forecast_next_date": "2026-12-31"
+      "actual_prev": 16.3,
+      "actual_prev_date": "2026-12-30",
+      "today": 17.1,
+      "forecast_next": 18.5,
+      "forecast_next_date": "2027-01-01"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.532,
+      "confidence": 0.538,
       "basis": {
-        "today_usd": 48867,
-        "change_24h": 1.23
+        "today_usd": 48861,
+        "change_24h": 1.82
       },
       "made_on": "2026-12-30",
       "resolve_on": "2026-12-31"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51090202,
-        "top_title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?"
+        "top_id": 51120999,
+        "top_title": "Ladybird is now available for Windows"
       },
       "made_on": "2026-12-30",
       "resolve_on": "2026-12-31"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 17.0,
-        "for_date": "2026-12-31",
+        "forecast_c": 18.5,
+        "for_date": "2027-01-01",
         "city": "New Delhi"
       },
       "made_on": "2026-12-30",
@@ -144,17 +144,17 @@
       "call": true,
       "confidence": 0.506,
       "basis": {
-        "today_usd": 48867,
-        "change_24h": 1.23,
+        "today_usd": 48861,
+        "change_24h": 1.82,
         "model": {
-          "p_event": 0.5057,
+          "p_event": 0.5064,
           "n_train": 154,
           "fallback": null,
           "features": [
-            1.23,
-            -2.3909395973154335,
-            3.775828749814192,
-            2.2466349828819996
+            1.82,
+            -2.4029242569511,
+            3.7630869205122153,
+            2.246174679104822
           ],
           "weights": [
             0.0122,
@@ -215,9 +215,9 @@
           "n_train": 157,
           "fallback": "laplace",
           "features": [
-            5.3,
-            217.71428571428572,
-            5.414285714285714,
+            6.0,
+            220.28571428571428,
+            5.514285714285714,
             1.0
           ]
         }
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.918,
       "basis": {
-        "top_id": 51090202,
-        "top_title": "Ask HN: Is requiring Full Disk Access for a coding test normal now?",
+        "top_id": 51120999,
+        "top_title": "Ladybird is now available for Windows",
         "model": {
-          "p_event": 0.9986,
+          "p_event": 0.918,
           "n_train": 157,
           "fallback": null,
           "features": [
-            0.3,
-            3.0,
+            0.0,
+            11.0,
             2.0
           ],
           "weights": [
-            0.4661,
-            -0.2462,
-            0.3087
+            0.4525,
+            -0.2429,
+            0.2432
           ],
-          "bias": 2.6464
+          "bias": 2.721
         }
       },
       "made_on": "2026-12-30",
@@ -295,19 +295,19 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.937,
       "basis": {
-        "forecast_c": 17.0,
-        "for_date": "2026-12-31",
+        "forecast_c": 18.5,
+        "for_date": "2027-01-01",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9641,
+          "p_event": 0.9368,
           "n_train": 135,
           "fallback": null,
           "features": [
-            1.0999999999999996,
-            2.8565013565549036,
-            0.7666666666666669,
+            1.3999999999999986,
+            2.875917244984633,
+            1.1999999999999993,
             1.1999999999999993
           ],
           "weights": [
