@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-30",
-  "fetched_at": "2026-12-30T21:44:17.497902+00:00",
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T11:55:04.347088+00:00",
   "observations": {
     "btc": {
-      "usd": 48861,
-      "usd_24h_change": 1.82
+      "usd": 51044,
+      "usd_24h_change": 4.89
     },
     "kp": {
-      "max_kp": 4.33,
-      "latest_kp": 3.33,
+      "max_kp": 4.0,
+      "latest_kp": 2.33,
       "samples": 8
     },
     "quakes": {
       "max_mag": 6,
-      "count": 215,
-      "strongest_place": "50 km WNW of San Antonio de los Cobres, Argentina"
+      "count": 210,
+      "strongest_place": "144 km S of Boyolangu, Indonesia"
     },
     "wiki": {
-      "top": "Wikipedia:Featured_pictures",
-      "views": 546488,
-      "for_date": "2026-12-29"
+      "top": ".xxx",
+      "views": 729424,
+      "for_date": "2026-12-30"
     },
     "hn": {
-      "top_id": 51120999,
-      "top_title": "Ladybird is now available for Windows",
+      "top_id": 51130170,
+      "top_title": "Claude Sift Beacon Evidence",
       "top10": [
+        51130170,
+        51130763,
+        51130327,
+        51125724,
+        51129807,
         51120999,
-        51120884,
-        51123718,
-        51090202,
-        51120843,
-        51121362,
-        51123175,
-        51122861,
-        51121955,
-        51123733
+        51129845,
+        51129195,
+        51109579,
+        51127216
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 16.3,
       "actual_prev_date": "2026-12-30",
-      "today": 17.1,
-      "forecast_next": 18.5,
+      "today": 16.6,
+      "forecast_next": 18.6,
       "forecast_next_date": "2027-01-01"
     }
   },
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": true,
-      "confidence": 0.538,
+      "confidence": 0.569,
       "basis": {
-        "today_usd": 48861,
-        "change_24h": 1.82
+        "today_usd": 51044,
+        "change_24h": 4.89
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "kp_storm",
@@ -71,10 +71,10 @@
       "call": true,
       "confidence": 0.7,
       "basis": {
-        "today_max_kp": 4.33
+        "today_max_kp": 4.0
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.7,
+      "call": false,
+      "confidence": 0.62,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures"
+        "today_top": ".xxx"
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51120999,
-        "top_title": "Ladybird is now available for Windows"
+        "top_id": 51130170,
+        "top_title": "Claude Sift Beacon Evidence"
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 18.5,
+        "forecast_c": 18.6,
         "for_date": "2027-01-01",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2027-01-01"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.506,
+      "confidence": 0.511,
       "basis": {
-        "today_usd": 48861,
-        "change_24h": 1.82,
+        "today_usd": 51044,
+        "change_24h": 4.89,
         "model": {
-          "p_event": 0.5064,
-          "n_train": 154,
+          "p_event": 0.5107,
+          "n_train": 155,
           "fallback": null,
           "features": [
-            1.82,
-            -2.4029242569511,
-            3.7630869205122153,
-            2.246174679104822
+            4.89,
+            5.7030441085110795,
+            5.419248244527064,
+            2.1683907027210116
           ],
           "weights": [
-            0.0122,
-            -0.0061,
-            -0.0962,
-            -0.1079
+            0.0305,
+            -0.0326,
+            -0.0787,
+            -0.1051
           ],
-          "bias": 0.0781
+          "bias": 0.0905
         }
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.514,
+      "confidence": 0.607,
       "basis": {
-        "today_max_kp": 4.33,
+        "today_max_kp": 4.0,
         "model": {
-          "p_event": 0.4856,
-          "n_train": 157,
+          "p_event": 0.3934,
+          "n_train": 158,
           "fallback": null,
           "features": [
-            4.33,
-            3.4433333333333334,
-            3.857142857142857,
-            2.33
+            4.0,
+            4.11,
+            3.6185714285714283,
+            3.33
           ],
           "weights": [
-            0.9511,
-            -0.5445,
-            -0.004,
-            0.3017
+            0.9772,
+            -0.564,
+            0.029,
+            0.2864
           ],
-          "bias": -0.6641
+          "bias": -0.6451
         }
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "quake_m5_ml",
@@ -211,19 +211,19 @@
       "basis": {
         "base_rate": 1.0,
         "model": {
-          "p_event": 0.9937,
-          "n_train": 157,
+          "p_event": 0.9938,
+          "n_train": 158,
           "fallback": "laplace",
           "features": [
             6.0,
-            220.28571428571428,
-            5.514285714285714,
+            215.28571428571428,
+            5.6000000000000005,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.681,
+      "confidence": 0.576,
       "basis": {
-        "today_top": "Wikipedia:Featured_pictures",
+        "today_top": ".xxx",
         "model": {
-          "p_event": 0.6805,
-          "n_train": 147,
+          "p_event": 0.5761,
+          "n_train": 148,
           "fallback": null,
           "features": [
-            2.0,
-            13.211269458308326,
-            0.48963808097080386,
-            0.0
+            1.0,
+            13.500011831515717,
+            1.161168252651419,
+            1.0
           ],
           "weights": [
-            -0.1036,
-            -0.2071,
-            0.1677,
-            -0.2675
+            -0.0708,
+            -0.1905,
+            0.1673,
+            -0.2344
           ],
-          "bias": 0.4918
+          "bias": 0.4728
         }
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.918,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 51120999,
-        "top_title": "Ladybird is now available for Windows",
+        "top_id": 51130170,
+        "top_title": "Claude Sift Beacon Evidence",
         "model": {
-          "p_event": 0.918,
-          "n_train": 157,
+          "p_event": 0.9862,
+          "n_train": 158,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            2.0
+            0.1,
+            6.0,
+            3.0
           ],
           "weights": [
-            0.4525,
-            -0.2429,
-            0.2432
+            0.4669,
+            -0.2474,
+            0.2633
           ],
-          "bias": 2.721
+          "bias": 2.6421
         }
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2026-12-31"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,18 +295,18 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.937,
+      "confidence": 0.924,
       "basis": {
-        "forecast_c": 18.5,
+        "forecast_c": 18.6,
         "for_date": "2027-01-01",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9368,
+          "p_event": 0.9244,
           "n_train": 135,
           "fallback": null,
           "features": [
-            1.3999999999999986,
-            2.875917244984633,
+            2.0,
+            3.2884798919865696,
             1.1999999999999993,
             1.1999999999999993
           ],
@@ -319,8 +319,8 @@
           "bias": 2.8348
         }
       },
-      "made_on": "2026-12-30",
-      "resolve_on": "2027-01-01"
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-02"
     }
   ]
 }

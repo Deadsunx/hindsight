@@ -1,0 +1,326 @@
+{
+  "date": "2026-12-31",
+  "fetched_at": "2026-12-31T11:55:04.347088+00:00",
+  "observations": {
+    "btc": {
+      "usd": 51044,
+      "usd_24h_change": 4.89
+    },
+    "kp": {
+      "max_kp": 4.0,
+      "latest_kp": 2.33,
+      "samples": 8
+    },
+    "quakes": {
+      "max_mag": 6,
+      "count": 210,
+      "strongest_place": "144 km S of Boyolangu, Indonesia"
+    },
+    "wiki": {
+      "top": ".xxx",
+      "views": 729424,
+      "for_date": "2026-12-30"
+    },
+    "hn": {
+      "top_id": 51130170,
+      "top_title": "Claude Sift Beacon Evidence",
+      "top10": [
+        51130170,
+        51130763,
+        51130327,
+        51125724,
+        51129807,
+        51120999,
+        51129845,
+        51129195,
+        51109579,
+        51127216
+      ]
+    },
+    "weather": {
+      "city": "New Delhi",
+      "actual_prev": 16.3,
+      "actual_prev_date": "2026-12-30",
+      "today": 16.6,
+      "forecast_next": 18.6,
+      "forecast_next_date": "2027-01-01"
+    }
+  },
+  "predictions": [
+    {
+      "id": "btc_up",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "momentum",
+      "family": "btc_up",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.569,
+      "basis": {
+        "today_usd": 51044,
+        "change_24h": 4.89
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "kp_storm",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "persistence",
+      "family": "kp_storm",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.7,
+      "basis": {
+        "today_max_kp": 4.0
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "quake_m5",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "base rate",
+      "family": "quake_m5",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.62,
+      "basis": {
+        "today_top": ".xxx"
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "hn_fade",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "decay",
+      "family": "hn_fade",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.88,
+      "basis": {
+        "top_id": 51130170,
+        "top_title": "Claude Sift Beacon Evidence"
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.8,
+      "basis": {
+        "forecast_c": 18.6,
+        "for_date": "2027-01-01",
+        "city": "New Delhi"
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-02"
+    },
+    {
+      "id": "btc_up_ml",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "logistic regression",
+      "family": "btc_up",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.511,
+      "basis": {
+        "today_usd": 51044,
+        "change_24h": 4.89,
+        "model": {
+          "p_event": 0.5107,
+          "n_train": 155,
+          "fallback": null,
+          "features": [
+            4.89,
+            5.7030441085110795,
+            5.419248244527064,
+            2.1683907027210116
+          ],
+          "weights": [
+            0.0305,
+            -0.0326,
+            -0.0787,
+            -0.1051
+          ],
+          "bias": 0.0905
+        }
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "kp_storm_ml",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "logistic regression",
+      "family": "kp_storm",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.607,
+      "basis": {
+        "today_max_kp": 4.0,
+        "model": {
+          "p_event": 0.3934,
+          "n_train": 158,
+          "fallback": null,
+          "features": [
+            4.0,
+            4.11,
+            3.6185714285714283,
+            3.33
+          ],
+          "weights": [
+            0.9772,
+            -0.564,
+            0.029,
+            0.2864
+          ],
+          "bias": -0.6451
+        }
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "quake_m5_ml",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "logistic regression",
+      "family": "quake_m5",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0,
+        "model": {
+          "p_event": 0.9938,
+          "n_train": 158,
+          "fallback": "laplace",
+          "features": [
+            6.0,
+            215.28571428571428,
+            5.6000000000000005,
+            1.0
+          ]
+        }
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.576,
+      "basis": {
+        "today_top": ".xxx",
+        "model": {
+          "p_event": 0.5761,
+          "n_train": 148,
+          "fallback": null,
+          "features": [
+            1.0,
+            13.500011831515717,
+            1.161168252651419,
+            1.0
+          ],
+          "weights": [
+            -0.0708,
+            -0.1905,
+            0.1673,
+            -0.2344
+          ],
+          "bias": 0.4728
+        }
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "hn_fade_ml",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "logistic regression",
+      "family": "hn_fade",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "top_id": 51130170,
+        "top_title": "Claude Sift Beacon Evidence",
+        "model": {
+          "p_event": 0.9862,
+          "n_train": 158,
+          "fallback": null,
+          "features": [
+            0.1,
+            6.0,
+            3.0
+          ],
+          "weights": [
+            0.4669,
+            -0.2474,
+            0.2633
+          ],
+          "bias": 2.6421
+        }
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-01"
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.924,
+      "basis": {
+        "forecast_c": 18.6,
+        "for_date": "2027-01-01",
+        "city": "New Delhi",
+        "model": {
+          "p_event": 0.9244,
+          "n_train": 135,
+          "fallback": null,
+          "features": [
+            2.0,
+            3.2884798919865696,
+            1.1999999999999993,
+            1.1999999999999993
+          ],
+          "weights": [
+            -0.6634,
+            0.3067,
+            -0.4098,
+            0.6352
+          ],
+          "bias": 2.8348
+        }
+      },
+      "made_on": "2026-12-31",
+      "resolve_on": "2027-01-02"
+    }
+  ]
+}
