@@ -1,48 +1,48 @@
 {
-  "date": "2026-12-31",
-  "fetched_at": "2026-12-31T21:39:00.181919+00:00",
+  "date": "2027-01-01",
+  "fetched_at": "2027-01-01T12:09:25.932604+00:00",
   "observations": {
     "btc": {
-      "usd": 49377,
-      "usd_24h_change": 0.9
+      "usd": 49479,
+      "usd_24h_change": -2.94
     },
     "kp": {
       "max_kp": 3.67,
-      "latest_kp": 3.0,
+      "latest_kp": 2.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 6,
-      "count": 220,
-      "strongest_place": "144 km S of Boyolangu, Indonesia"
+      "max_mag": 5.1,
+      "count": 184,
+      "strongest_place": "Macquarie Island region"
     },
     "wiki": {
-      "top": ".xxx",
-      "views": 729424,
-      "for_date": "2026-12-30"
+      "top": "Wikipedia:Featured_pictures",
+      "views": 553866,
+      "for_date": "2026-12-31"
     },
     "hn": {
-      "top_id": 51136885,
-      "top_title": "River-1-Base: 2.66T-parameter open-weight model",
+      "top_id": 51143884,
+      "top_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
       "top10": [
+        51143884,
+        51137492,
+        51143406,
+        51144190,
         51136885,
-        51134890,
-        51138528,
-        51137603,
-        51133672,
-        51138194,
-        51135159,
-        51137522,
-        51133629,
-        51132881
+        51139671,
+        51114427,
+        51145206,
+        51139122,
+        51136895
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 17.0,
       "actual_prev_date": "2026-12-31",
-      "today": 18.8,
-      "forecast_next": 18.4,
+      "today": 18.3,
+      "forecast_next": 18.2,
       "forecast_next_date": "2027-01-02"
     }
   },
@@ -53,14 +53,14 @@
       "rule": "momentum",
       "family": "btc_up",
       "variant": "rule",
-      "call": true,
-      "confidence": 0.529,
+      "call": false,
+      "confidence": 0.549,
       "basis": {
-        "today_usd": 49377,
-        "change_24h": 0.9
+        "today_usd": 49479,
+        "change_24h": -2.94
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "kp_storm",
@@ -73,8 +73,8 @@
       "basis": {
         "today_max_kp": 3.67
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "wiki_hold",
@@ -99,10 +99,10 @@
       "call": false,
       "confidence": 0.62,
       "basis": {
-        "today_top": ".xxx"
+        "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51136885,
-        "top_title": "River-1-Base: 2.66T-parameter open-weight model"
+        "top_id": 51143884,
+        "top_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 18.4,
+        "forecast_c": 18.2,
         "for_date": "2027-01-02",
         "city": "New Delhi"
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.522,
+      "confidence": 0.52,
       "basis": {
-        "today_usd": 49377,
-        "change_24h": 0.9,
+        "today_usd": 49479,
+        "change_24h": -2.94,
         "model": {
-          "p_event": 0.5225,
-          "n_train": 155,
+          "p_event": 0.52,
+          "n_train": 156,
           "fallback": null,
           "features": [
-            0.9,
-            2.2509836405052885,
-            1.9764560099132522,
-            1.7689431274202612
+            -2.94,
+            2.948275144604895,
+            0.22687220207830983,
+            1.7439392786979349
           ],
           "weights": [
-            0.0305,
-            -0.0326,
-            -0.0787,
-            -0.1051
+            0.0312,
+            -0.027,
+            -0.0786,
+            -0.1081
           ],
-          "bias": 0.0905
+          "bias": 0.1029
         }
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.653,
+      "confidence": 0.648,
       "basis": {
         "today_max_kp": 3.67,
         "model": {
-          "p_event": 0.3467,
-          "n_train": 158,
+          "p_event": 0.3522,
+          "n_train": 159,
           "fallback": null,
           "features": [
             3.67,
-            4.0,
-            3.5714285714285716,
-            3.33
+            3.89,
+            3.2857142857142856,
+            3.0
           ],
           "weights": [
-            0.9772,
-            -0.564,
-            0.029,
-            0.2864
+            0.9654,
+            -0.5407,
+            0.043,
+            0.285
           ],
-          "bias": -0.6451
+          "bias": -0.6232
         }
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9938,
-          "n_train": 158,
+          "n_train": 159,
           "fallback": "laplace",
           "features": [
-            6.0,
-            216.71428571428572,
+            5.1,
+            210.14285714285714,
             5.6000000000000005,
             1.0
           ]
         }
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.576,
+      "confidence": 0.573,
       "basis": {
-        "today_top": ".xxx",
+        "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.5761,
-          "n_train": 148,
+          "p_event": 0.5732,
+          "n_train": 149,
           "fallback": null,
           "features": [
             1.0,
-            13.500011831515717,
-            1.161168252651419,
+            13.22467986470531,
+            0.9551968827129621,
             1.0
           ],
           "weights": [
-            -0.0708,
-            -0.1905,
-            0.1673,
-            -0.2344
+            -0.0644,
+            -0.1639,
+            0.1463,
+            -0.2514
           ],
-          "bias": 0.4728
+          "bias": 0.4558
         }
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.927,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 51136885,
-        "top_title": "River-1-Base: 2.66T-parameter open-weight model",
+        "top_id": 51143884,
+        "top_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
         "model": {
-          "p_event": 0.9271,
-          "n_train": 158,
+          "p_event": 0.9896,
+          "n_train": 159,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            3.0
+            0.1,
+            5.0,
+            4.0
           ],
           "weights": [
-            0.4508,
-            -0.2422,
-            0.2407
+            0.4677,
+            -0.2485,
+            0.2217
           ],
-          "bias": 2.7266
+          "bias": 2.64
         }
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-01"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-02"
     },
     {
       "id": "forecast_hit_ml",
@@ -297,17 +297,17 @@
       "call": true,
       "confidence": 0.95,
       "basis": {
-        "forecast_c": 18.4,
+        "forecast_c": 18.2,
         "for_date": "2027-01-02",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9709,
+          "p_event": 0.9869,
           "n_train": 136,
           "fallback": null,
           "features": [
-            0.40000000000000213,
-            3.1887301547794857,
-            1.1999999999999993,
+            0.10000000000000142,
+            3.357320360049068,
+            0.5999999999999996,
             1.1999999999999993
           ],
           "weights": [
@@ -319,8 +319,8 @@
           "bias": 2.8449
         }
       },
-      "made_on": "2026-12-31",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-01",
+      "resolve_on": "2027-01-03"
     }
   ]
 }
