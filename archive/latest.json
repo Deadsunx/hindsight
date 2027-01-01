@@ -1,20 +1,20 @@
 {
   "date": "2027-01-01",
-  "fetched_at": "2027-01-01T12:09:25.932604+00:00",
+  "fetched_at": "2027-01-01T21:53:22.878653+00:00",
   "observations": {
     "btc": {
-      "usd": 49479,
-      "usd_24h_change": -2.94
+      "usd": 47585,
+      "usd_24h_change": -3.63
     },
     "kp": {
-      "max_kp": 3.67,
-      "latest_kp": 2.0,
+      "max_kp": 4.0,
+      "latest_kp": 4.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.1,
-      "count": 184,
-      "strongest_place": "Macquarie Island region"
+      "max_mag": 5.2,
+      "count": 171,
+      "strongest_place": "117 km SSE of Pangai, Tonga"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
@@ -22,28 +22,28 @@
       "for_date": "2026-12-31"
     },
     "hn": {
-      "top_id": 51143884,
-      "top_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+      "top_id": 51148915,
+      "top_title": "TRELLIS.3",
       "top10": [
-        51143884,
-        51137492,
-        51143406,
-        51144190,
-        51136885,
-        51139671,
-        51114427,
-        51145206,
-        51139122,
-        51136895
+        51148915,
+        51146566,
+        51151577,
+        51146184,
+        51147917,
+        51150413,
+        51152038,
+        51152127,
+        51151467,
+        51148557
       ]
     },
     "weather": {
       "city": "New Delhi",
-      "actual_prev": 17.0,
-      "actual_prev_date": "2026-12-31",
-      "today": 18.3,
-      "forecast_next": 18.2,
-      "forecast_next_date": "2027-01-02"
+      "actual_prev": 19.0,
+      "actual_prev_date": "2027-01-01",
+      "today": 18.7,
+      "forecast_next": 23.4,
+      "forecast_next_date": "2027-01-03"
     }
   },
   "predictions": [
@@ -54,10 +54,10 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.549,
+      "confidence": 0.556,
       "basis": {
-        "today_usd": 49479,
-        "change_24h": -2.94
+        "today_usd": 47585,
+        "change_24h": -3.63
       },
       "made_on": "2027-01-01",
       "resolve_on": "2027-01-02"
@@ -71,7 +71,7 @@
       "call": true,
       "confidence": 0.7,
       "basis": {
-        "today_max_kp": 3.67
+        "today_max_kp": 4.0
       },
       "made_on": "2027-01-01",
       "resolve_on": "2027-01-02"
@@ -113,8 +113,8 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51143884,
-        "top_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled"
+        "top_id": 51148915,
+        "top_title": "TRELLIS.3"
       },
       "made_on": "2027-01-01",
       "resolve_on": "2027-01-02"
@@ -128,8 +128,8 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 18.2,
-        "for_date": "2027-01-02",
+        "forecast_c": 23.4,
+        "for_date": "2027-01-03",
         "city": "New Delhi"
       },
       "made_on": "2027-01-01",
@@ -142,27 +142,27 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.52,
+      "confidence": 0.517,
       "basis": {
-        "today_usd": 49479,
-        "change_24h": -2.94,
+        "today_usd": 47585,
+        "change_24h": -3.63,
         "model": {
-          "p_event": 0.52,
+          "p_event": 0.5174,
           "n_train": 156,
           "fallback": null,
           "features": [
-            -2.94,
-            2.948275144604895,
-            0.22687220207830983,
-            1.7439392786979349
+            -3.63,
+            -0.9924680620864712,
+            -3.6096987866388486,
+            2.1912712810083574
           ],
           "weights": [
-            0.0312,
-            -0.027,
-            -0.0786,
-            -0.1081
+            0.0297,
+            -0.0386,
+            -0.0785,
+            -0.1011
           ],
-          "bias": 0.1029
+          "bias": 0.0771
         }
       },
       "made_on": "2027-01-01",
@@ -175,17 +175,17 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.648,
+      "confidence": 0.6,
       "basis": {
-        "today_max_kp": 3.67,
+        "today_max_kp": 4.0,
         "model": {
-          "p_event": 0.3522,
+          "p_event": 0.3996,
           "n_train": 159,
           "fallback": null,
           "features": [
-            3.67,
-            3.89,
-            3.2857142857142856,
+            4.0,
+            4.0,
+            3.3328571428571427,
             3.0
           ],
           "weights": [
@@ -215,9 +215,9 @@
           "n_train": 159,
           "fallback": "laplace",
           "features": [
-            5.1,
-            210.14285714285714,
-            5.6000000000000005,
+            5.2,
+            208.28571428571428,
+            5.614285714285714,
             1.0
           ]
         }
@@ -264,25 +264,25 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.935,
       "basis": {
-        "top_id": 51143884,
-        "top_title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+        "top_id": 51148915,
+        "top_title": "TRELLIS.3",
         "model": {
-          "p_event": 0.9896,
+          "p_event": 0.9353,
           "n_train": 159,
           "fallback": null,
           "features": [
-            0.1,
-            5.0,
+            0.0,
+            11.0,
             4.0
           ],
           "weights": [
-            0.4677,
-            -0.2485,
-            0.2217
+            0.4491,
+            -0.2414,
+            0.2416
           ],
-          "bias": 2.64
+          "bias": 2.7329
         }
       },
       "made_on": "2027-01-01",
@@ -295,28 +295,28 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.95,
+      "confidence": 0.706,
       "basis": {
-        "forecast_c": 18.2,
-        "for_date": "2027-01-02",
+        "forecast_c": 23.4,
+        "for_date": "2027-01-03",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.9869,
-          "n_train": 136,
+          "p_event": 0.7057,
+          "n_train": 137,
           "fallback": null,
           "features": [
-            0.10000000000000142,
-            3.357320360049068,
-            0.5999999999999996,
+            4.699999999999999,
+            3.1874127439037454,
+            1.1999999999999993,
             1.1999999999999993
           ],
           "weights": [
-            -0.6643,
-            0.3155,
-            -0.3947,
-            0.6201
+            -0.6633,
+            0.3322,
+            -0.382,
+            0.6054
           ],
-          "bias": 2.8449
+          "bias": 2.8549
         }
       },
       "made_on": "2027-01-01",
