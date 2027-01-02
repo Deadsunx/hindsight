@@ -1,0 +1,326 @@
+{
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T11:04:22.377832+00:00",
+  "observations": {
+    "btc": {
+      "usd": 47146,
+      "usd_24h_change": -4.9
+    },
+    "kp": {
+      "max_kp": 4.0,
+      "latest_kp": 2.0,
+      "samples": 8
+    },
+    "quakes": {
+      "max_mag": 5.4,
+      "count": 175,
+      "strongest_place": "80 km WNW of Kirakira, Solomon Islands"
+    },
+    "wiki": {
+      "top": "Wikipedia:Featured_pictures",
+      "views": 542006,
+      "for_date": "2027-01-01"
+    },
+    "hn": {
+      "top_id": 51155532,
+      "top_title": "Stewart Brand has died",
+      "top10": [
+        51155532,
+        51156787,
+        51157653,
+        51147014,
+        51156201,
+        51122560,
+        51154827,
+        51130398,
+        51148915,
+        51126426
+      ]
+    },
+    "weather": {
+      "city": "New Delhi",
+      "actual_prev": 19.0,
+      "actual_prev_date": "2027-01-01",
+      "today": 19.1,
+      "forecast_next": 22.3,
+      "forecast_next_date": "2027-01-03"
+    }
+  },
+  "predictions": [
+    {
+      "id": "btc_up",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "momentum",
+      "family": "btc_up",
+      "variant": "rule",
+      "call": false,
+      "confidence": 0.569,
+      "basis": {
+        "today_usd": 47146,
+        "change_24h": -4.9
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "kp_storm",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "persistence",
+      "family": "kp_storm",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.7,
+      "basis": {
+        "today_max_kp": 4.0
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "quake_m5",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "base rate",
+      "family": "quake_m5",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "wiki_hold",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "persistence",
+      "family": "wiki_hold",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.7,
+      "basis": {
+        "today_top": "Wikipedia:Featured_pictures"
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "hn_fade",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "decay",
+      "family": "hn_fade",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.88,
+      "basis": {
+        "top_id": 51155532,
+        "top_title": "Stewart Brand has died"
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "forecast_hit",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "trust the forecaster",
+      "family": "forecast_hit",
+      "variant": "rule",
+      "call": true,
+      "confidence": 0.8,
+      "basis": {
+        "forecast_c": 22.3,
+        "for_date": "2027-01-03",
+        "city": "New Delhi"
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-04"
+    },
+    {
+      "id": "btc_up_ml",
+      "question": "Bitcoin will be higher tomorrow than it is today.",
+      "rule": "logistic regression",
+      "family": "btc_up",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.514,
+      "basis": {
+        "today_usd": 47146,
+        "change_24h": -4.9,
+        "model": {
+          "p_event": 0.5139,
+          "n_train": 157,
+          "fallback": null,
+          "features": [
+            -4.9,
+            -3.5099568162747397,
+            -4.585930543187889,
+            1.988026821774715
+          ],
+          "weights": [
+            0.0538,
+            -0.0551,
+            -0.073,
+            -0.1002
+          ],
+          "bias": 0.0638
+        }
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "kp_storm_ml",
+      "question": "Geomagnetic Kp will exceed 3 within the next 24 hours.",
+      "rule": "logistic regression",
+      "family": "kp_storm",
+      "variant": "model",
+      "call": false,
+      "confidence": 0.549,
+      "basis": {
+        "today_max_kp": 4.0,
+        "model": {
+          "p_event": 0.4511,
+          "n_train": 160,
+          "fallback": null,
+          "features": [
+            4.0,
+            3.89,
+            3.4757142857142855,
+            3.33
+          ],
+          "weights": [
+            0.9669,
+            -0.5169,
+            0.0429,
+            0.2757
+          ],
+          "bias": -0.6024
+        }
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "quake_m5_ml",
+      "question": "A magnitude 5.0+ earthquake will strike somewhere tomorrow.",
+      "rule": "logistic regression",
+      "family": "quake_m5",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "base_rate": 1.0,
+        "model": {
+          "p_event": 0.9938,
+          "n_train": 160,
+          "fallback": "laplace",
+          "features": [
+            5.4,
+            205.42857142857142,
+            5.6000000000000005,
+            1.0
+          ]
+        }
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "wiki_hold_ml",
+      "question": "Today's most-read Wikipedia article will still be #1 tomorrow.",
+      "rule": "logistic regression",
+      "family": "wiki_hold",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.693,
+      "basis": {
+        "today_top": "Wikipedia:Featured_pictures",
+        "model": {
+          "p_event": 0.6929,
+          "n_train": 150,
+          "fallback": null,
+          "features": [
+            2.0,
+            13.203034195467534,
+            0.9525536138138329,
+            0.0
+          ],
+          "weights": [
+            -0.0714,
+            -0.1939,
+            0.1663,
+            -0.2404
+          ],
+          "bias": 0.4665
+        }
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "hn_fade_ml",
+      "question": "The current #1 story on Hacker News will fall out of the top 10.",
+      "rule": "logistic regression",
+      "family": "hn_fade",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.95,
+      "basis": {
+        "top_id": 51155532,
+        "top_title": "Stewart Brand has died",
+        "model": {
+          "p_event": 0.9816,
+          "n_train": 160,
+          "fallback": null,
+          "features": [
+            0.1,
+            9.0,
+            5.0
+          ],
+          "weights": [
+            0.4686,
+            -0.2494,
+            0.1833
+          ],
+          "bias": 2.6398
+        }
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
+    },
+    {
+      "id": "forecast_hit_ml",
+      "question": "Tomorrow's high in New Delhi will land within 2\u00b0C of today's forecast.",
+      "rule": "logistic regression",
+      "family": "forecast_hit",
+      "variant": "model",
+      "call": true,
+      "confidence": 0.895,
+      "basis": {
+        "forecast_c": 22.3,
+        "for_date": "2027-01-03",
+        "city": "New Delhi",
+        "model": {
+          "p_event": 0.8951,
+          "n_train": 137,
+          "fallback": null,
+          "features": [
+            3.1999999999999993,
+            3.223910668737582,
+            0.8499999999999996,
+            1.1999999999999993
+          ],
+          "weights": [
+            -0.6633,
+            0.3322,
+            -0.382,
+            0.6054
+          ],
+          "bias": 2.8549
+        }
+      },
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-04"
+    }
+  ]
+}

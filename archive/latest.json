@@ -1,48 +1,48 @@
 {
-  "date": "2027-01-01",
-  "fetched_at": "2027-01-01T21:53:22.878653+00:00",
+  "date": "2027-01-02",
+  "fetched_at": "2027-01-02T11:04:22.377832+00:00",
   "observations": {
     "btc": {
-      "usd": 47585,
-      "usd_24h_change": -3.63
+      "usd": 47146,
+      "usd_24h_change": -4.9
     },
     "kp": {
       "max_kp": 4.0,
-      "latest_kp": 4.0,
+      "latest_kp": 2.0,
       "samples": 8
     },
     "quakes": {
-      "max_mag": 5.2,
-      "count": 171,
-      "strongest_place": "117 km SSE of Pangai, Tonga"
+      "max_mag": 5.4,
+      "count": 175,
+      "strongest_place": "80 km WNW of Kirakira, Solomon Islands"
     },
     "wiki": {
       "top": "Wikipedia:Featured_pictures",
-      "views": 553866,
-      "for_date": "2026-12-31"
+      "views": 542006,
+      "for_date": "2027-01-01"
     },
     "hn": {
-      "top_id": 51148915,
-      "top_title": "TRELLIS.3",
+      "top_id": 51155532,
+      "top_title": "Stewart Brand has died",
       "top10": [
+        51155532,
+        51156787,
+        51157653,
+        51147014,
+        51156201,
+        51122560,
+        51154827,
+        51130398,
         51148915,
-        51146566,
-        51151577,
-        51146184,
-        51147917,
-        51150413,
-        51152038,
-        51152127,
-        51151467,
-        51148557
+        51126426
       ]
     },
     "weather": {
       "city": "New Delhi",
       "actual_prev": 19.0,
       "actual_prev_date": "2027-01-01",
-      "today": 18.7,
-      "forecast_next": 23.4,
+      "today": 19.1,
+      "forecast_next": 22.3,
       "forecast_next_date": "2027-01-03"
     }
   },
@@ -54,13 +54,13 @@
       "family": "btc_up",
       "variant": "rule",
       "call": false,
-      "confidence": 0.556,
+      "confidence": 0.569,
       "basis": {
-        "today_usd": 47585,
-        "change_24h": -3.63
+        "today_usd": 47146,
+        "change_24h": -4.9
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "kp_storm",
@@ -73,8 +73,8 @@
       "basis": {
         "today_max_kp": 4.0
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "quake_m5",
@@ -87,8 +87,8 @@
       "basis": {
         "base_rate": 1.0
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "wiki_hold",
@@ -96,13 +96,13 @@
       "rule": "persistence",
       "family": "wiki_hold",
       "variant": "rule",
-      "call": false,
-      "confidence": 0.62,
+      "call": true,
+      "confidence": 0.7,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures"
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "hn_fade",
@@ -113,11 +113,11 @@
       "call": true,
       "confidence": 0.88,
       "basis": {
-        "top_id": 51148915,
-        "top_title": "TRELLIS.3"
+        "top_id": 51155532,
+        "top_title": "Stewart Brand has died"
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "forecast_hit",
@@ -128,12 +128,12 @@
       "call": true,
       "confidence": 0.8,
       "basis": {
-        "forecast_c": 23.4,
+        "forecast_c": 22.3,
         "for_date": "2027-01-03",
         "city": "New Delhi"
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-03"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-04"
     },
     {
       "id": "btc_up_ml",
@@ -142,31 +142,31 @@
       "family": "btc_up",
       "variant": "model",
       "call": true,
-      "confidence": 0.517,
+      "confidence": 0.514,
       "basis": {
-        "today_usd": 47585,
-        "change_24h": -3.63,
+        "today_usd": 47146,
+        "change_24h": -4.9,
         "model": {
-          "p_event": 0.5174,
-          "n_train": 156,
+          "p_event": 0.5139,
+          "n_train": 157,
           "fallback": null,
           "features": [
-            -3.63,
-            -0.9924680620864712,
-            -3.6096987866388486,
-            2.1912712810083574
+            -4.9,
+            -3.5099568162747397,
+            -4.585930543187889,
+            1.988026821774715
           ],
           "weights": [
-            0.0297,
-            -0.0386,
-            -0.0785,
-            -0.1011
+            0.0538,
+            -0.0551,
+            -0.073,
+            -0.1002
           ],
-          "bias": 0.0771
+          "bias": 0.0638
         }
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "kp_storm_ml",
@@ -175,30 +175,30 @@
       "family": "kp_storm",
       "variant": "model",
       "call": false,
-      "confidence": 0.6,
+      "confidence": 0.549,
       "basis": {
         "today_max_kp": 4.0,
         "model": {
-          "p_event": 0.3996,
-          "n_train": 159,
+          "p_event": 0.4511,
+          "n_train": 160,
           "fallback": null,
           "features": [
             4.0,
-            4.0,
-            3.3328571428571427,
-            3.0
+            3.89,
+            3.4757142857142855,
+            3.33
           ],
           "weights": [
-            0.9654,
-            -0.5407,
-            0.043,
-            0.285
+            0.9669,
+            -0.5169,
+            0.0429,
+            0.2757
           ],
-          "bias": -0.6232
+          "bias": -0.6024
         }
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "quake_m5_ml",
@@ -212,18 +212,18 @@
         "base_rate": 1.0,
         "model": {
           "p_event": 0.9938,
-          "n_train": 159,
+          "n_train": 160,
           "fallback": "laplace",
           "features": [
-            5.2,
-            208.28571428571428,
-            5.614285714285714,
+            5.4,
+            205.42857142857142,
+            5.6000000000000005,
             1.0
           ]
         }
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "wiki_hold_ml",
@@ -232,30 +232,30 @@
       "family": "wiki_hold",
       "variant": "model",
       "call": true,
-      "confidence": 0.573,
+      "confidence": 0.693,
       "basis": {
         "today_top": "Wikipedia:Featured_pictures",
         "model": {
-          "p_event": 0.5732,
-          "n_train": 149,
+          "p_event": 0.6929,
+          "n_train": 150,
           "fallback": null,
           "features": [
-            1.0,
-            13.22467986470531,
-            0.9551968827129621,
-            1.0
+            2.0,
+            13.203034195467534,
+            0.9525536138138329,
+            0.0
           ],
           "weights": [
-            -0.0644,
-            -0.1639,
-            0.1463,
-            -0.2514
+            -0.0714,
+            -0.1939,
+            0.1663,
+            -0.2404
           ],
-          "bias": 0.4558
+          "bias": 0.4665
         }
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "hn_fade_ml",
@@ -264,29 +264,29 @@
       "family": "hn_fade",
       "variant": "model",
       "call": true,
-      "confidence": 0.935,
+      "confidence": 0.95,
       "basis": {
-        "top_id": 51148915,
-        "top_title": "TRELLIS.3",
+        "top_id": 51155532,
+        "top_title": "Stewart Brand has died",
         "model": {
-          "p_event": 0.9353,
-          "n_train": 159,
+          "p_event": 0.9816,
+          "n_train": 160,
           "fallback": null,
           "features": [
-            0.0,
-            11.0,
-            4.0
+            0.1,
+            9.0,
+            5.0
           ],
           "weights": [
-            0.4491,
-            -0.2414,
-            0.2416
+            0.4686,
+            -0.2494,
+            0.1833
           ],
-          "bias": 2.7329
+          "bias": 2.6398
         }
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-02"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-03"
     },
     {
       "id": "forecast_hit_ml",
@@ -295,19 +295,19 @@
       "family": "forecast_hit",
       "variant": "model",
       "call": true,
-      "confidence": 0.706,
+      "confidence": 0.895,
       "basis": {
-        "forecast_c": 23.4,
+        "forecast_c": 22.3,
         "for_date": "2027-01-03",
         "city": "New Delhi",
         "model": {
-          "p_event": 0.7057,
+          "p_event": 0.8951,
           "n_train": 137,
           "fallback": null,
           "features": [
-            4.699999999999999,
-            3.1874127439037454,
-            1.1999999999999993,
+            3.1999999999999993,
+            3.223910668737582,
+            0.8499999999999996,
             1.1999999999999993
           ],
           "weights": [
@@ -319,8 +319,8 @@
           "bias": 2.8549
         }
       },
-      "made_on": "2027-01-01",
-      "resolve_on": "2027-01-03"
+      "made_on": "2027-01-02",
+      "resolve_on": "2027-01-04"
     }
   ]
 }
